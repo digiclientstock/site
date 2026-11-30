@@ -1,7 +1,7 @@
 {
-  "version": "1.25.3",
-  "message": "Nouvelle version de DigiGestion : les « / » se mettent tout seuls quand on tape une date, et l'onglet Opérations affiche un total par type (livré, payé, encaissé…).",
+  "version": "1.26.0",
+  "message": "Nouvelle version de DigiGestion : ICE et IF sur les fiches clients et fournisseurs, mode comptable (numéros de BL verrouillés) et export comptable du mois pour votre comptable (Outils > Export comptable du mois).",
   "lien": "https://digiclientstock.com",
   "installateur": "https://github.com/digiclientstock/DigiClient/releases/latest/download/Installer_Digi.exe",
-  "sha256": "dba5f3e544a4ef0d3f5622168c8f977207c22bcd65eb977c221d484c7fb688bc"
+  "sha256": "47c7058747940a07f0f34cf4c9cdfbdbcf8b99a3fe4413e8383ebf46b78681fa"
 }
