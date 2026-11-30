@@ -16,7 +16,7 @@
 <meta name="twitter:image" content="https://digiclientstock.com/img/og.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"SoftwareApplication","name":"DigiGestion","alternateName":["Digi","DigiClient","DigiStock"],"applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.25.3","inLanguage":"fr","url":"https://digiclientstock.com/","downloadUrl":"https://github.com/digiclientstock/DigiClient/releases/latest/download/Installer_Digi.exe","image":"https://digiclientstock.com/img/og.jpg","description":"Gestion des clients, bons de livraison, chèques, effets, échéancier, factures et stock par dépôt pour grossistes et négociants au Maroc. Scan des chèques par téléphone, multi-postes, fonctionne sans internet.","offers":[{"@type":"Offer","price":"0","priceCurrency":"MAD","description":"Essai gratuit 7 jours"},{"@type":"Offer","price":"150","priceCurrency":"MAD","description":"Licence mensuelle"},{"@type":"Offer","price":"400","priceCurrency":"MAD","description":"Licence 3 mois"},{"@type":"Offer","price":"1500","priceCurrency":"MAD","description":"Licence annuelle"},{"@type":"Offer","price":"5500","priceCurrency":"MAD","description":"Licence permanente"}],"areaServed":"MA"},
+ {"@type":"SoftwareApplication","name":"DigiGestion","alternateName":["Digi","DigiClient","DigiStock"],"applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.26.0","inLanguage":"fr","url":"https://digiclientstock.com/","downloadUrl":"https://github.com/digiclientstock/DigiClient/releases/latest/download/Installer_Digi.exe","image":"https://digiclientstock.com/img/og.jpg","description":"Gestion des clients, bons de livraison, chèques, effets, échéancier, factures et stock par dépôt pour grossistes et négociants au Maroc. Export comptable du mois pour le comptable (plan comptable marocain), scan des chèques par téléphone, multi-postes, fonctionne sans internet.","offers":[{"@type":"Offer","price":"0","priceCurrency":"MAD","description":"Essai gratuit 7 jours"},{"@type":"Offer","price":"150","priceCurrency":"MAD","description":"Licence mensuelle"},{"@type":"Offer","price":"400","priceCurrency":"MAD","description":"Licence 3 mois"},{"@type":"Offer","price":"1500","priceCurrency":"MAD","description":"Licence annuelle"},{"@type":"Offer","price":"5500","priceCurrency":"MAD","description":"Licence permanente"}],"areaServed":"MA"},
  {"@type":"Organization","name":"DigiGestion","url":"https://digiclientstock.com/","email":"digiclientstock@gmail.com","telephone":"+212678651359"}
 ]}
 </script>
@@ -640,7 +640,7 @@ table.bl.bc{min-width:560px}
 @media (max-width:1000px){.flips{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.flips{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;grid-template-rows:auto auto;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}.flip{scroll-snap-align:start}.flip-in{height:220px}}
 .flip{--c:var(--teal);display:grid;gap:8px;scroll-margin-top:110px}
-.flip.c1{--c:#0a8aa3}.flip.c2{--c:#1e8a4c}.flip.c3{--c:#7b4fc4}.flip.c4{--c:#c97c12}.flip.c5{--c:#b8456b}.flip.c6{--c:#3b6fd1}.flip.c7{--c:#0f9d8c}.flip.c8{--c:#6b7a86}
+.flip.c1{--c:#0a8aa3}.flip.c2{--c:#1e8a4c}.flip.c3{--c:#7b4fc4}.flip.c4{--c:#c97c12}.flip.c5{--c:#b8456b}.flip.c6{--c:#3b6fd1}.flip.c7{--c:#0f9d8c}.flip.c8{--c:#6b7a86}.flip.c9{--c:#9a5b2b}
 .flip-in{all:unset;cursor:pointer;position:relative;display:block;height:220px;perspective:1100px;border-radius:18px}
 .flip-in:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
 .flip-f,.flip-b{position:absolute;inset:0;border-radius:18px;padding:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .6s cubic-bezier(.3,.7,.2,1);display:flex;flex-direction:column}
@@ -1109,24 +1109,24 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
     <div class="wrap">
       <div class="sec-head rv">
         <span class="eyebrow">Les nouveautés</span>
-        <h2>Vos chèques scannés avec le téléphone. Des mises à jour qui s'installent toutes seules.</h2>
-        <p class="lead">Scan des chèques, effets et bons de livraison, mise à jour automatique, BL annulé sans trou dans les numéros, clôture des mois et un nouvel onglet Informations. Et toujours la sauvegarde Google Drive, les devis et les livraisons partielles.</p>
+        <h2>Vos chiffres prêts pour le comptable. Vos chèques scannés avec le téléphone.</h2>
+        <p class="lead">Nouveau : le mode comptable et l'export comptable du mois, l'ICE sur les factures. Et toujours le scan des chèques, effets et BL, la mise à jour automatique, le BL annulé sans trou dans les numéros et l'onglet Informations.</p>
       </div>
       <div class="news">
+        <a class="nw big rv" href="#astuces" data-astuce="as-export-comptable">
+          <img data-shot="doc_export_comptable" src="img/doc_export_comptable.webp" alt="Export comptable du mois : une ligne par écriture, compte, client, ICE, débit et crédit" loading="lazy" width="1728" height="771">
+          <div><span class="nw-tag">Nouveau · Export comptable</span><h3>Le mois envoyé au comptable en un clic</h3><p>Ventes, encaissements, achats et stock dans un seul fichier Excel, au plan comptable marocain. Le comptable le lit tel quel ou l'importe dans son logiciel.</p></div>
+        </a>
         <a class="nw big rv" href="#scan">
           <img data-shot="dlg_scan_cheque" src="img/dlg_scan_cheque.webp" alt="Chèque scanné par téléphone : l'image à gauche, les champs déjà remplis à droite" loading="lazy" width="1550" height="900">
           <div><span class="nw-tag">Scan par téléphone</span><h3>Le téléphone devient votre scanner</h3><p>Photographiez un chèque, un effet ou un BL : tout se remplit seul dans DigiClient. Vous vérifiez, vous cliquez « Valider ».</p></div>
         </a>
-        <a class="nw big rv" href="#astuces" data-astuce="as-maj">
-          <img data-shot="bienvenue" src="img/bienvenue.webp" alt="Écran d'accueil avec le bandeau « La version est prête : Installer maintenant · À la fermeture »" loading="lazy" width="1800" height="1075">
-          <div><span class="nw-tag">Mises à jour automatiques</span><h3>Toujours la dernière version, sans rien faire</h3><p>DigiGestion télécharge la nouvelle version en arrière-plan, la vérifie, puis l'installe maintenant ou à la fermeture. Vos données ne sont jamais touchées.</p></div>
-        </a>
         <a class="nw rv" href="#astuces" data-astuce="as-annuler-bl"><svg><use href="#i-ban"/></svg><h3>Annuler un BL</h3><p>Le client se désiste ? Le BL garde son numéro, ne compte plus, la marchandise revient en stock.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-informations"><svg><use href="#i-bulb"/></svg><h3>Onglet Informations</h3><p>Clients à relancer, clients à risque, stock qui dort, marge par article, comparaison avec l'an dernier.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-impaye"><svg><use href="#i-warn"/></svg><h3>Total impayé</h3><p>En haut de chaque fiche client, en rouge, avec le nombre de chèques et d'effets revenus impayés.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-excel"><svg><use href="#i-excel"/></svg><h3>Tout vers Excel</h3><p>N'importe quel tableau part vers Excel, tel qu'il est à l'écran (Ctrl+E). Montants en vrais nombres.</p></a>
+        <a class="nw rv" href="#astuces" data-astuce="as-mode-comptable"><svg><use href="#i-lock"/></svg><h3>Mode comptable</h3><p>Numéros de factures donnés par Digi, sans trou ni doublon. Un BL s'annule, il ne se supprime plus.</p></a>
+        <a class="nw rv" href="#astuces" data-astuce="as-maj"><svg><use href="#i-refresh"/></svg><h3>Mises à jour automatiques</h3><p>La nouvelle version se télécharge seule et s'installe maintenant ou à la fermeture. Vos données ne bougent pas.</p></a>
       </div>
-      <p class="news-also rv">Toujours inclus : sauvegarde automatique sur Google Drive, page Articles, devis et bons de commande, livraisons partielles, plusieurs commandes dans un BL, suivi fournisseurs, codes-barres, transferts entre dépôts, synchronisation toutes les 15 secondes. <a href="#digiclient">Tout DigiClient</a> · <a href="#digistock">Tout DigiStock</a> · <a href="#astuces">Toutes les astuces</a></p>
+      <p class="news-also rv">Toujours inclus : ICE et IF sur les fiches clients et fournisseurs, total impayé dans la fiche client, tout tableau vers Excel (Ctrl+E), sauvegarde automatique sur Google Drive, page Articles, devis et bons de commande, livraisons partielles, plusieurs commandes dans un BL, suivi fournisseurs, codes-barres, transferts entre dépôts, synchronisation toutes les 15 secondes. <a href="#digiclient">Tout DigiClient</a> · <a href="#digistock">Tout DigiStock</a> · <a href="#astuces">Toutes les astuces</a></p>
     </div>
   </section>
 
@@ -1392,6 +1392,28 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </div>
       </div>
       <div class="win rv"><img class="shot zoomable" id="infoShot" data-shot="dc_informations" src="img/dc_informations.webp" alt="Onglet Informations : clients qui ne commandent plus, clients à risque, concentration du chiffre d'affaires" loading="lazy" width="1800" height="1075"></div>
+    </div>
+
+    <div class="feat flip" id="comptable">
+      <div class="txt rv">
+        <span class="eyebrow">Nouveau · Mode comptable et export du mois</span>
+        <h2>Vos chiffres du mois, prêts pour votre comptable</h2>
+        <p>Outils › « Export comptable du mois… » : un fichier Excel au <b>plan comptable marocain</b>, une ligne par écriture. Le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel (Sage ou un autre). Le mode comptable, lui, garantit une suite de factures propre.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span><b>5 onglets</b> : Récap, Ventes, Encaissements, Achats et fournisseurs, Stock fin de mois</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Chaque BL = une facture : client 3421, ventes 7111 en HT, TVA 4455 ; chèques et effets 3425, banque 5141, caisse 5161, achats 6111, fournisseurs 4411</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Équilibré</b> : chaque onglet vérifie que le débit est égal au crédit</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Numéros de factures <b>donnés par Digi</b>, sans trou ni doublon ; un BL s'annule (il garde son numéro), il ne se supprime plus</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>ICE et IF</b> sur les fiches clients et fournisseurs, imprimés sur la facture ; comptes modifiables si votre comptable en veut d'autres</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Désactivé par défaut : sans comptable, Digi marche exactement comme avant</span></li>
+        </ul>
+        <div class="seg seg-sub" role="group" aria-label="Écran du mode comptable">
+          <button type="button" data-compta-shot="doc_export_comptable" aria-pressed="true">Le fichier Excel</button>
+          <button type="button" data-compta-shot="dlg_mode_comptable" aria-pressed="false">Les réglages</button>
+        </div>
+        <a class="btn btn-solid btn-sm" href="#astuces" data-astuce="as-export-comptable" style="justify-self:start">Voir pas à pas <svg><use href="#i-right"/></svg></a>
+      </div>
+      <div class="win rv"><img class="shot zoomable" id="comptaShot" data-shot="doc_export_comptable" src="img/doc_export_comptable.webp" alt="Export comptable du mois : onglet Ventes, une ligne par écriture avec compte, client, ICE, débit et crédit" loading="lazy" width="1728" height="771"></div>
     </div>
   </div>
 
@@ -2176,7 +2198,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
     <div class="as-more">
       <div>
         <h3>Votre question n'est pas là ?</h3>
-        <p>L'assistant connaît plus de 60 situations : scan, fournisseurs, inventaire, comptes, sauvegardes, imports…</p>
+        <p>L'assistant connaît plus de 70 situations : export comptable, scan, fournisseurs, inventaire, comptes, sauvegardes, imports…</p>
       </div>
       <button class="btn btn-primary" type="button" data-open-assistant><svg><use href="#i-bolt"/></svg>Demander à l'assistant</button>
     </div>
@@ -2368,6 +2390,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <details><summary>Où sont stockées mes données ?</summary><p>Chez vous, sur le poste principal. Vos clients, opérations et stock ne sont envoyés sur aucun serveur extérieur. Seules exceptions, si vous les activez : la copie sur votre propre Google Drive, et les images scannées, envoyées pour être lues puis gardées seulement sur votre PC. Sauvegarde automatique chaque jour, copie sur clé USB, export complet vers Excel à tout moment.</p></details>
         <details><summary>Je travaille avec Excel. Puis-je reprendre mes fichiers ?</summary><p>Oui : import des clients (avec leur solde et instance de départ), des échéances, des tarifs, de la correspondance article/activité et du stock initial. L'aperçu signale chaque ligne illisible avant l'import.</p></details>
         <details><summary>Je vends au mètre et à la pièce. Ça marche ?</summary><p>Oui. Chaque article de DigiStock a son unité (mètre ou unité), et chaque ligne du bon de livraison affiche la sienne, « m » ou « u. », sous une colonne « Quantité ». Un réglage global change aussi le libellé sur tous les documents.</p></details>
+        <details><summary>Mon comptable peut-il récupérer mes chiffres ?</summary><p>Oui. Activez le mode comptable (Outils › « Mode comptable… »), puis chaque mois : Outils › « Export comptable du mois… ». Vous obtenez un fichier Excel au plan comptable marocain (ventes, encaissements, achats, stock), une ligne par écriture avec le compte, le client, son ICE, le débit et le crédit. Le comptable le lit tel quel ou l'importe dans son logiciel. Inclus dans toutes les licences.</p></details>
         <details><summary>Comment se font les mises à jour ?</summary><p>Toutes seules, depuis la version 1.24. DigiGestion vérifie au démarrage s'il existe une nouvelle version, la télécharge en arrière-plan et contrôle le fichier. Vous choisissez « Installer maintenant » ou « À la fermeture ». Les bases sont mises à jour automatiquement, avec une copie de sécurité juste avant. Le poste principal passe en premier, les autres suivent. Pour une version plus ancienne que la 1.24 : lancez le nouvel installateur par-dessus l'ancien.</p></details>
         <details><summary>Je me suis trompé dans un vieux bon de livraison.</summary><p>Corrigez-le normalement. Si vous avez clôturé ce mois (Outils › Clôture de période), rouvrez-le d'abord, corrigez, puis clôturez-le de nouveau. Un BL que le client a annulé se marque « Annuler ce BL » : il garde son numéro et ne compte plus.</p></details>
         <details><summary>J'ai perdu le mot de passe administrateur.</summary><p>Utilisez votre numéro de secours depuis l'écran de connexion. Si vous l'avez perdu aussi, un code de déblocage vous est fourni par l'assistance.</p></details>
@@ -2485,10 +2508,118 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 </section>
 
 <script>
-/* Base de connaissances DigiGestion 1.24.0 : sert à l'onglet Astuces ET à l'assistant.
+/* Base de connaissances DigiGestion 1.26.0 : sert à l'onglet Astuces ET à l'assistant.
    id, cat, t (titre), k (mots-clés), a (réponse), s (étapes), p (où), img (capture), n (bon à savoir),
    q / ic / b : carte ludique (question courte, icône, 3 étapes courtes). */
 window.DIGI_KB = [
+{id:"as-export-comptable",
+ cat:"Comptabilité",
+ t:"Envoyer les chiffres du mois au comptable (export comptable)",
+ k:"comptable comptabilite compta export comptable exporter mois fichier excel cgnc plan comptable marocain journal ecritures ventes achats tva declaration bilan fiduciaire expert comptable envoyer donner chiffres compatible",
+ a:"Outils › « Export comptable du mois… » crée un fichier Excel au plan comptable marocain, avec une ligne par écriture : date, journal, n° de pièce, compte, client ou fournisseur, ICE, libellé, débit, crédit. C'est le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel.",
+ s:["Une seule fois : activez le mode comptable (Outils › « Mode comptable… », administrateur).","Chaque mois : Outils › « Export comptable du mois… ». Le mois dernier est proposé ; changez le mois ou l'année si besoin.","« Créer le fichier… », choisissez où l'enregistrer, puis « Ouvrir le fichier ».","Envoyez le fichier à votre comptable (e-mail, WhatsApp, clé USB)."],
+ p:"DigiClient › Outils › Export comptable du mois",
+ img:"doc_export_comptable",
+ n:"5 onglets : Récap, Ventes, Encaissements, Achats et fournisseurs, Stock fin de mois. Chaque onglet finit par « Équilibré (Débit = Crédit) ? OUI ». Le Récap signale aussi les clients facturés sans ICE. Rien ne change dans vos soldes ni vos stocks : c'est une copie pour le comptable.",
+ q:"Envoyer le mois au comptable ?",
+ ic:"i-excel",
+ b:["Outils › « Export comptable du mois… »","Choisissez le mois","Envoyez le fichier Excel au comptable"]},
+{id:"as-mode-comptable",
+ cat:"Comptabilité",
+ t:"Activer le mode comptable",
+ k:"mode comptable activer desactiver comptabilite compta numerotation factures verrouiller numero bl suite sans trou doublon reglage parametre",
+ a:"Le mode comptable est pour les entreprises qui donnent leurs chiffres à un comptable. Activé, Digi donne lui-même le numéro de chaque BL (= numéro de facture) et on ne peut plus le modifier, un BL s'annule au lieu de se supprimer, et l'export comptable du mois devient disponible.",
+ s:["Outils › « Mode comptable… » (compte administrateur).","Cochez « Activer le mode comptable sur ce poste ».","Renseignez l'ICE et l'IF de votre entreprise ; vérifiez le « Prochain numéro de BL ».","« Enregistrer ». Faites de même sur chaque poste qui fait des BL."],
+ p:"DigiClient › Outils › Mode comptable",
+ img:"dlg_mode_comptable",
+ n:"Désactivé par défaut : sans comptable, Digi marche exactement comme avant (BL modifiables et supprimables). Le réglage se fait poste par poste. On peut le désactiver à tout moment.",
+ q:"Activer le mode comptable ?",
+ ic:"i-lock",
+ b:["Outils › « Mode comptable… »","Cochez « Activer le mode comptable »","ICE de l'entreprise, puis « Enregistrer »"]},
+{id:"as-ice",
+ cat:"Comptabilité",
+ t:"Mettre l'ICE et l'IF d'un client ou d'un fournisseur",
+ k:"ice if identifiant commun entreprise identifiant fiscal numero ice client fournisseur facture rc patente 15 chiffres",
+ a:"Chaque fiche client a maintenant deux cases « ICE » et « IF (identifiant fiscal) ». L'ICE s'imprime sur la facture (« ICE : 0012… ») et part dans l'export comptable. Les fiches fournisseurs de DigiStock ont les mêmes cases.",
+ s:["Client : Clients › double-clic sur le client (ou « Modifier ») › cases « ICE » et « IF ».","Fournisseur : DigiStock › Fournisseurs › « Modifier… » › « ICE » et « IF ».","Votre propre entreprise : Outils › « Mode comptable… » › « ICE de l'entreprise » et « IF de l'entreprise »."],
+ p:"DigiClient › Clients › Modifier le client",
+ img:"dc_clients",
+ n:"Les deux cases sont facultatives. Le Récap de l'export comptable liste les clients facturés dans le mois sans ICE, pour les compléter. Les ICE se synchronisent entre les postes.",
+ q:"Mettre l'ICE d'un client ?",
+ ic:"i-users",
+ b:["Clients › modifier le client","Cases « ICE » et « IF »","Imprimé sur la facture"]},
+{id:"as-numero-facture",
+ cat:"Comptabilité",
+ t:"Numéros de factures : continuer la suite que j'avais avant Digi",
+ k:"numero facture numerotation suite continuer derniere facture premier numero prochain numero commencer a partir de bl ancien logiciel nouveau client changer numero depart",
+ a:"Dans Digi, le numéro de facture est le numéro du BL : automatique (année + compteur, 2600001, 2600002…), sans doublon. Si vous aviez déjà des factures avant Digi, indiquez le numéro qui suit votre dernière facture : Digi continue ensuite tout seul.",
+ s:["Outils › « Mode comptable… ».","« Prochain numéro de BL » : tapez le numéro qui suit votre dernière facture, par exemple 2600351.","« Enregistrer » : le prochain BL prendra ce numéro, puis 2600352, etc."],
+ p:"DigiClient › Outils › Mode comptable › Prochain numéro de BL",
+ img:"dlg_mode_comptable",
+ n:"Le numéro commence toujours par l'année sur 2 chiffres (26 pour 2026), suivie de 5 chiffres. On ne peut jamais revenir en arrière (sinon deux factures auraient le même numéro). Le compteur repart à 00001 chaque 1er janvier.",
+ q:"Continuer ma suite de factures ?",
+ ic:"i-list",
+ b:["Outils › « Mode comptable… »","« Prochain numéro de BL » : ex. 2600351","Digi continue tout seul"]},
+{id:"as-compta-bl-bloque",
+ cat:"Comptabilité",
+ t:"Mode comptable : je ne peux plus supprimer un BL ni changer son numéro",
+ k:"supprimer bl impossible refuse bloque numero bl grise modifier numero mode comptable erreur bl supprimer client facture trou suite",
+ a:"C'est voulu : en mode comptable, la suite des numéros de factures doit rester complète, sans trou ni doublon. Le numéro est donné par Digi et ne se modifie pas. Un BL ne se supprime pas : on l'annule, il garde son numéro avec la mention « annulé ».",
+ s:["Erreur sur une ligne : fiche du client › cliquez sur le BL › « Bon de livraison ▾ » › « Modifier le BL » (on peut retirer une ligne, changer une quantité ou un prix).","Tout le BL est faux ou le client se désiste : « Bon de livraison ▾ » › « Annuler ce BL », puis refaites un BL (il prendra le numéro suivant).","Un client qui a des BL ne se supprime pas non plus : utilisez « Archiver »."],
+ p:"DigiClient › Fiche client › Bon de livraison ▾",
+ img:"dc_fiche",
+ n:"Dans l'export comptable, un BL annulé apparaît en gris avec 0 : le comptable voit la suite complète. Un BL scanné prend aussi le numéro de Digi (pas celui écrit sur le papier). Pas de comptable ? Désactivez le mode comptable : tout redevient modifiable.",
+ q:"BL impossible à supprimer ?",
+ ic:"i-ban",
+ b:["C'est le mode comptable","Erreur : « Modifier le BL »","Tout faux : « Annuler ce BL »"]},
+{id:"as-compta-lire",
+ cat:"Comptabilité",
+ t:"Comprendre le fichier de l'export comptable",
+ k:"comprendre lire fichier export comptable debit credit journal vt bq ca ac onglet recap ventes encaissements achats stock equilibre compte 3421 7111 4455 3425 5141 5161 6111 3455 4411 4415 7119 ecriture",
+ a:"Une ligne = une écriture comptable. Journaux : VT (ventes), BQ (banque), CA (caisse), AC (achats). Chaque facture (BL) fait 3 lignes : client 3421 au débit en TTC, ventes 7111 au crédit en HT, TVA facturée 4455 au crédit.",
+ s:["Ventes : les factures (= BL), les bons de retour et avoirs en sens inverse, les BL annulés en gris à 0.","Encaissements : chèque ou effet reçu (3425), encaissé (banque 5141), revenu impayé (retour au client 3421) ; espèces en caisse 5161, virements et versements en banque.","Achats et fournisseurs : achats de DigiStock (6111 en HT, TVA récupérable 3455, fournisseur 4411) et paiements aux fournisseurs (effet remis : 4415, puis banque quand il est débité).","Stock fin de mois : quantité de tous les dépôts × prix de revient de chaque article.","Récap : les totaux du mois, la TVA du mois (collectée − récupérable) et des remarques à vérifier."],
+ p:"Fichier « Export comptable AAAA-MM … .xlsx »",
+ img:"doc_export_comptable",
+ n:"Les prix de vente de Digi sont TTC : le HT et la TVA sont calculés comme sur la facture imprimée, au centime près. Les paiements en espèces ou virement encore « En attente » ne sont pas comptés (signalés dans le Récap). La TVA du mois est indicative : c'est le comptable qui fait la déclaration.",
+ q:"Lire l'export comptable ?",
+ ic:"i-file",
+ b:["Une ligne = une écriture","VT ventes, BQ banque, CA caisse, AC achats","Chaque onglet : Équilibré ? OUI"]},
+{id:"as-compta-comptes",
+ cat:"Comptabilité",
+ t:"Changer les numéros de comptes de l'export (compte par client, demande du comptable)",
+ k:"changer numero compte comptes plan comptable compte client par client 34211 compte banque autre banque compte caisse personnaliser comptable demande comptes par defaut",
+ a:"Les comptes de l'export suivent le plan comptable marocain (3421 clients, 7111 ventes, 4455 TVA, 5141 banque…). Si votre comptable utilise d'autres numéros, changez-les une fois : tous les exports suivants les utilisent.",
+ s:["Outils › « Mode comptable… » › « Numéros de comptes ».","Tapez le numéro voulu à côté de chaque compte (chiffres seulement).","« Enregistrer ». « Remettre les comptes par défaut » revient au plan comptable marocain."],
+ p:"DigiClient › Outils › Mode comptable › Numéros de comptes",
+ img:"dlg_mode_comptable",
+ n:"Comptes réglables : clients, chèques et effets à recevoir, ventes, rabais et remises, TVA facturée, banque, caisse, achats, TVA récupérable, fournisseurs, effets à payer. Un compte par client n'est pas prévu : le nom et l'ICE du client sont sur chaque ligne, le comptable peut s'en servir pour son lettrage.",
+ q:"Changer les comptes de l'export ?",
+ ic:"i-tag",
+ b:["Outils › « Mode comptable… »","Numéros de comptes : tapez les vôtres","« Enregistrer »"]},
+{id:"as-compta-achats",
+ cat:"Comptabilité",
+ t:"Achats fournisseurs : prix HT ou TTC, TVA récupérable",
+ k:"achat achats fournisseur ht ttc tva recuperable taux tva achat 20 14 10 7 prix d achat hors taxe toutes taxes export comptable digistock",
+ a:"Dans DigiStock, un achat a un seul prix. Pour l'export comptable, Digi considère par défaut que ce prix est TTC avec 20 % de TVA, et sépare tout seul le HT et la TVA récupérable. Si vous saisissez vos prix d'achat hors taxe, ou avec un autre taux, changez-le une fois.",
+ s:["Outils › « Mode comptable… » › « Achats fournisseurs (DigiStock) ».","« Les prix d'achat saisis sont » : TTC (TVA comprise) ou HT (hors taxe).","« TVA sur les achats » : 20 %, 14 %, 10 %, 7 %…, puis « Enregistrer »."],
+ p:"DigiClient › Outils › Mode comptable › Achats fournisseurs",
+ img:"dlg_mode_comptable",
+ n:"Ce réglage sert seulement à l'export : les soldes fournisseurs de DigiStock ne changent pas. Les achats d'une même facture fournisseur (même fournisseur, même date, même référence) sont regroupés en une seule pièce.",
+ q:"Mes achats sont HT ou TTC ?",
+ ic:"i-cart",
+ b:["Outils › « Mode comptable… »","Prix d'achat : TTC ou HT","Taux de TVA, puis « Enregistrer »"]},
+{id:"as-compta-logiciel",
+ cat:"Comptabilité",
+ t:"Importer l'export dans le logiciel du comptable (Sage ou autre)",
+ k:"sage importer import logiciel comptable ciel saari quickbooks odoo compatible format fichier colonne import ecritures fiduciaire cabinet",
+ a:"L'export est un format général, le même pour tous les comptables : une ligne par écriture avec Date, Journal, N° pièce, Compte, Intitulé, Tiers, ICE, Libellé, Débit, Crédit. Presque tous les logiciels comptables (Sage et les autres) savent importer ce genre de fichier Excel.",
+ s:["Envoyez le fichier au comptable.","La première fois, il règle l'import de son logiciel en indiquant quelle colonne est quoi (date, compte, débit, crédit…).","Les mois suivants, l'import se fait en un clic avec le même réglage."],
+ p:"Outils › Export comptable du mois",
+ img:"doc_export_comptable",
+ n:"Le comptable peut aussi simplement lire le fichier et saisir lui-même. Si son logiciel demande d'autres numéros de comptes, changez-les dans Outils › « Mode comptable… ».",
+ q:"Compatible avec le logiciel du comptable ?",
+ ic:"i-import",
+ b:["Format général : une ligne par écriture","Le comptable règle son import une fois","Ensuite : un clic par mois"]},
 {id:"as-scan",
  cat:"Paiements & chèques",
  t:"Scanner un chèque, un effet ou un BL avec le téléphone",
@@ -2575,7 +2706,7 @@ window.DIGI_KB = [
 {id:"as-excel",
  cat:"Confort & affichage",
  t:"Exporter un tableau vers Excel",
- k:"excel exporter export tableau xlsx comptable copier liste ctrl+e",
+ k:"excel exporter export tableau xlsx copier liste ctrl+e",
  a:"Fichier › « Exporter le tableau vers Excel… » (Ctrl+E) : le tableau de la page affichée, tel qu'il est à l'écran (colonnes, filtres, tri). Montants en vrais nombres, dates en vraies dates.",
  s:["Ouvrez la page et réglez filtres et tri.","Ctrl+E, ou clic droit sur l'en-tête du tableau › « Exporter ce tableau vers Excel… ».","« Ouvrir dans Excel »."],
  p:"Fichier › Exporter le tableau vers Excel",
@@ -3090,7 +3221,7 @@ window.DIGI_KB = [
 {id:"as-export",
  cat:"Sauvegardes",
  t:"Récupérer toutes mes données dans Excel",
- k:"export exporter excel toutes les donnees recuperer comptable fichier",
+ k:"export exporter excel toutes les donnees recuperer fichier arreter quitter",
  a:"Fichier › « Exporter toutes les données… » : clients, opérations, échéancier, tarifs dans un seul fichier Excel lisible sans le logiciel.",
  s:["Fichier › « Exporter toutes les données… » › choisissez où l'enregistrer."],
  p:"DigiClient › Fichier"},
@@ -3437,10 +3568,10 @@ var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySel
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 var KB = window.DIGI_KB || [];
 var byId = {}; KB.forEach(function(x){ byId[x.id]=x; });
-var ORDER=["as-scan","as-annuler-bl","as-representer","as-maj","as-informations","as-cloture","as-en-attente","as-masquer","as-excel","as-partiel","as-regrouper","as-drive","as-articles","as-devis","as-encaisser","as-impaye","as-paiements","as-retour","as-transfert","as-douchette","as-etiquettes","as-note","as-annee","as-comptes","as-horsligne","as-four","as-reglement-four","as-numero","as-design"];
+var ORDER=["as-export-comptable","as-mode-comptable","as-compta-bl-bloque","as-numero-facture","as-ice","as-compta-logiciel","as-compta-achats","as-compta-comptes","as-compta-lire","as-scan","as-annuler-bl","as-representer","as-maj","as-informations","as-cloture","as-en-attente","as-masquer","as-excel","as-partiel","as-regrouper","as-drive","as-articles","as-devis","as-encaisser","as-impaye","as-paiements","as-retour","as-transfert","as-douchette","as-etiquettes","as-note","as-annee","as-comptes","as-horsligne","as-four","as-reglement-four","as-numero","as-design"];
 var CARDS = KB.filter(function(x){ return x.q; }).sort(function(a,b){ var i=ORDER.indexOf(a.id), j=ORDER.indexOf(b.id); return (i<0?99:i)-(j<0?99:j); });
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-var CAT_COL = {"Commandes & livraisons":"c1","Paiements & chèques":"c2","Clients & soldes":"c3","Stock & articles":"c4","Fournisseurs":"c5","Réseau & comptes":"c6","Sauvegardes":"c7","Confort & affichage":"c8"};
+var CAT_COL = {"Commandes & livraisons":"c1","Paiements & chèques":"c2","Clients & soldes":"c3","Stock & articles":"c4","Fournisseurs":"c5","Réseau & comptes":"c6","Sauvegardes":"c7","Confort & affichage":"c8","Comptabilité":"c9"};
 function shot(name){ var dark=document.querySelector('[data-shot-theme="dark"][aria-pressed="true"]'); return "img/"+name+(dark && name.indexOf("doc_")!==0 ? "_dark":"")+".webp"; }
 function zoom(name, title){ var img=document.createElement("img"); img.className="zoomable"; img.src=shot(name); img.alt=title||""; img.style.display="none"; var host=$("#p-astuces"); host.appendChild(img); img.click(); setTimeout(function(){ img.remove(); },50); }
 
@@ -3608,13 +3739,15 @@ function intents(n){
   if(/\b(mac|macbook|imac|apple|macos|linux|chromebook|tablette|ipad|android|iphone|smartphone|portable|telephone|mobile)\b/.test(n) && /\b(marche|fonctionne|compatible|installer|utiliser|tourne|existe|version|sur|avec|application|appli|app)\b/.test(n) && !/\b(numero|appeler|joindre|scanner (un|le|les|mon)|whatsapp)\b/.test(n)) return "DigiGestion s'installe sur un ordinateur <b>Windows 10 ou 11</b>. Il n'existe pas de version Mac ni d'application à installer sur le téléphone. Le téléphone sert au <b>scan des chèques, effets et BL</b> : il envoie la photo au PC, qui remplit tout seul les champs. <button type=\"button\" class=\"linklike\" data-goto-page=\"scan\">Voir le scan →</button>";
   if(/\b(sans internet|sans connexion|hors connexion|pas d internet|pas de connexion|besoin d internet|faut internet|internet obligatoire|marche sans|fonctionne sans|internet coupe|coupure internet)\b/.test(n)) return "<p>Oui. DigiGestion fonctionne <b>sans internet</b> pour tout le travail de tous les jours : il est installé sur votre ordinateur, vos postes se synchronisent sur votre réseau local, et la licence se vérifie sans connexion.</p><p>Internet sert seulement au scan des chèques par téléphone, aux mises à jour automatiques, à la copie sur Google Drive et au VPN entre deux agences. Si internet coupe, tout le reste continue normalement.</p>";
   if(/\b(prix|tarif|tarifs|combien|cout|coute|couter|abonnement|cher|payer|paye|payant|gratuit)\b/.test(n) && !/\b(article|articles|client|clients|bl|bon|remise|special|revient|achat|moyen|tva|ttc|ht|modifier|changer|poste|postes|depot|depots|cheque|cheques|effet|effets|fournisseur|fournisseurs|livraison|facture|imprimer|scan|scanner)\b/.test(n)) return "<p class=\"ai-t\">Tarifs DigiGestion</p><ul><li><b>Essai gratuit 7 jours</b>, toutes les fonctions</li><li><b>150 DH</b> par mois, sans engagement</li><li><b>400 DH</b> les 3 mois (133 DH/mois)</li><li><b>1 500 DH</b> par an (125 DH/mois, 2 mois offerts)</li><li><b>5 500 DH</b> une seule fois : licence permanente</li></ul><p>Chaque licence comprend DigiClient + DigiStock, le multi-postes et l'assistance par WhatsApp.</p>"+waLink(WA_ESSAI,"Commencer l'essai gratuit")+" <button type=\"button\" class=\"linklike\" data-goto-page=\"tarifs\">Voir la page Tarifs →</button>";
-  if(/\b(essai|essayer|tester|test|demo|demonstration|commencer|demarrer|acheter|commander|souscrire|interesse)\b/.test(n) && !/\b(scan|scanner|imprimante|impression|cheque|cheques|bl|article|client)\b/.test(n)) return "<p>L'essai est <b>gratuit pendant 7 jours</b>, avec toutes les fonctions et vos vraies données. Si vous continuez, vous gardez tout, rien à ressaisir.</p><ol><li>Téléchargez l'installateur sur un PC Windows.</li><li>Envoyez le code machine affiché par WhatsApp.</li><li>Vous recevez votre fichier de licence et c'est parti.</li></ol><p>Vous êtes sur téléphone ? Écrivez-nous : on vous envoie le lien et on vous aide à installer.</p>"+waLink(WA_ESSAI,"Demander l'essai sur WhatsApp");
-  if(/\b(sage|soft|odoo|logiciel actuel|deja un logiciel|autre logiciel|ancien logiciel|changer de logiciel|excel|cahier|carnet|papier)\b/.test(n) && !/\b(import|importer|export|exporter|fichier|modele|colonne|ctrl)\b/.test(n)) return "<p>Beaucoup de nos clients partaient d'un cahier, d'Excel ou d'un autre logiciel. DigiGestion reprend vos clients, leurs soldes, vos échéances et votre stock <b>depuis Excel</b> : rien à ressaisir à la main.</p><p>Un de nos premiers clients avait déjà un logiciel de gestion : il a utilisé les deux en parallèle pendant un mois, puis il a gardé uniquement DigiGestion. Faites le même test avec l'essai gratuit de 7 jours.</p>"+waLink("Bonjour, j'utilise actuellement : … Je voudrais comparer avec DigiGestion.","Comparer avec mon outil actuel")+" <button type=\"button\" class=\"linklike\" data-goto-page=\"guide\">Voir le guide des imports →</button>";
+  if(/\b(essai|essayer|tester|test|demo|demonstration|commencer|demarrer|acheter|commander|souscrire|interesse)\b/.test(n) && !/\b(scan|scanner|imprimante|impression|cheque|cheques|bl|article|client|facture|factures|numero|numeros|numerotation|comptable|compta)\b/.test(n)) return "<p>L'essai est <b>gratuit pendant 7 jours</b>, avec toutes les fonctions et vos vraies données. Si vous continuez, vous gardez tout, rien à ressaisir.</p><ol><li>Téléchargez l'installateur sur un PC Windows.</li><li>Envoyez le code machine affiché par WhatsApp.</li><li>Vous recevez votre fichier de licence et c'est parti.</li></ol><p>Vous êtes sur téléphone ? Écrivez-nous : on vous envoie le lien et on vous aide à installer.</p>"+waLink(WA_ESSAI,"Demander l'essai sur WhatsApp");
+  /* 1.26.0 : comptabilité — question générale ; les questions précises passent par la base (as-export-comptable, as-ice…) */
+  if(/\b(comptable|comptables|comptabilite|compta|cgnc|plan comptable|fiduciaire|expert comptable|bilan comptable)\b/.test(n) && !/\b(ice|if|identifiant|achat|achats|ht|ttc|tva|compte|comptes|numero|numeros|numerotation|suite|supprimer|supprime|modifier|bloque|grise|sage|importer|import|importe|importation|logiciel du|son logiciel|lire|comprendre|debit|credit|journal|onglet|activer|desactiver|mode|cloture|cloturer|perte|pertes|inventaire|stock)\b/.test(n)) return "<p><b>Oui, DigiGestion est fait pour travailler avec votre comptable.</b> Chaque mois, Outils › « Export comptable du mois… » crée un fichier Excel au <b>plan comptable marocain (CGNC)</b> : ventes (chaque BL = une facture, HT + TVA), encaissements (chèques, effets, espèces, virements, impayés), achats et paiements fournisseurs, valeur du stock. Une ligne par écriture avec le compte, le client ou fournisseur, son <b>ICE</b>, le débit et le crédit.</p><p>Le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel (Sage ou un autre). Il faut d'abord activer le <b>mode comptable</b> : numéros de factures donnés par Digi, sans trou ni doublon. Inclus dans toutes les licences.</p><p class=\"ai-alt\"><button type=\"button\" class=\"linklike\" data-ask-id=\"as-export-comptable\">Faire l'export du mois</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-mode-comptable\">Activer le mode comptable</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-compta-logiciel\">Importer dans le logiciel du comptable</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-ice\">Mettre l'ICE des clients</button></p>";
+  if(/\b(sage|soft|odoo|logiciel actuel|deja un logiciel|autre logiciel|ancien logiciel|changer de logiciel|excel|cahier|carnet|papier)\b/.test(n) && !/\b(import|importer|export|exporter|fichier|modele|colonne|ctrl|comptable|comptables|comptabilite|compta|fiduciaire)\b/.test(n)) return "<p>Beaucoup de nos clients partaient d'un cahier, d'Excel ou d'un autre logiciel. DigiGestion reprend vos clients, leurs soldes, vos échéances et votre stock <b>depuis Excel</b> : rien à ressaisir à la main.</p><p>Un de nos premiers clients avait déjà un logiciel de gestion : il a utilisé les deux en parallèle pendant un mois, puis il a gardé uniquement DigiGestion. Faites le même test avec l'essai gratuit de 7 jours.</p>"+waLink("Bonjour, j'utilise actuellement : … Je voudrais comparer avec DigiGestion.","Comparer avec mon outil actuel")+" <button type=\"button\" class=\"linklike\" data-goto-page=\"guide\">Voir le guide des imports →</button>";
   if(/\b(adapte|convient|metier|activite|secteur|commerce|grossiste|negociant|fabricant|distributeur|quincaillerie|textile|tissu|alimentaire|materiaux|pharmacie|boutique|magasin de detail|epicerie)\b/.test(n) && /\b(pour|adapte|convient|marche|utiliser|est ce|bon pour)\b/.test(n)) return "<p>DigiGestion est pensé pour les entreprises qui <b>livrent des clients avec des bons de livraison</b> et sont payées en chèques, effets, virements ou espèces : grossistes, négociants, distributeurs et fabricants. Il gère aussi le stock par dépôt, au mètre ou à la pièce.</p><p>Dites-nous votre activité : on vous dit franchement si DigiGestion vous convient.</p>"+waLink("Bonjour, mon activité : … Est-ce que DigiGestion me convient ?","Décrire mon activité sur WhatsApp");
   if(/\b(formation|former|apprendre|accompagnement|accompagner|aide a l installation|installer chez|difficile|complique|facile)\b/.test(n)) return "<p>DigiGestion est fait pour être pris en main vite : les écrans sont en français, avec les mots du métier (BL, chèque, effet, instance). L'onglet <b>Aide</b> de ce site répond à plus de 60 situations, et l'assistance répond directement sur WhatsApp, y compris pour l'installation et l'import de vos fichiers.</p>"+waLink("Bonjour, j'aimerais de l'aide pour démarrer avec DigiGestion.","Demander de l'aide");
   if(/\b(telecharger|telechargement|installer|installation|installateur|download)\b/.test(n) && !/\b(poste|deuxieme|plusieurs|autre pc|secondaire|google|version|mise a jour|maj|maintenant|fermeture)\b/.test(n)) return "Téléchargez l'installateur ici : <a href=\""+DL+"\" target=\"_blank\" rel=\"noopener\">Télécharger DigiGestion pour Windows</a>. Double-clic, Suivant, Terminer. Au premier lancement, envoyez le code machine affiché à l'éditeur ("+CONTACT_HTML+") pour recevoir votre licence.";
-  if(/\b(nouveau|nouveaute|nouveautes|quoi de neuf|derniere version)\b/.test(n) && !/\b(client|article|bon|devis|compte|paiement|operation)\b/.test(n)) return "Dernières nouveautés de DigiGestion : scan des chèques, effets et BL avec le téléphone, mises à jour automatiques (« Installer maintenant » ou « À la fermeture »), BL annulé qui garde son numéro, clôture des mois, onglet Informations (clients à relancer, stock qui dort, marge), « En attente et sans suite », représenter un chèque impayé, total impayé dans la fiche client, export Excel de tous les tableaux, BL imprimé sans les prix, saisie directe dans les cases 0,00 et taille du texte réglable. Si vous avez une version plus ancienne que la 1.24 : lancez l'installateur une dernière fois à la main, sur le poste principal d'abord ; ensuite les mises à jour se font toutes seules.";
-  if(/\b(parler|appeler|contacter|joindre|humain|quelqu un|whatsapp|telephone|numero|email|mail)\b/.test(n) && !/\b(numero (de )?(bl|cheque|secours|machine))\b/.test(n) && !/\b(scan|scanner|scanne|photo|photographier|qr|camera|digi scan)\b/.test(n)) return "Vous pouvez joindre l'éditeur directement : "+CONTACT_HTML+".";
+  if(/\b(nouveau|nouveaute|nouveautes|quoi de neuf|derniere version)\b/.test(n) && !/\b(client|article|bon|devis|compte|paiement|operation)\b/.test(n)) return "Dernières nouveautés de DigiGestion (version 1.26) : <b>export comptable du mois</b> pour votre comptable (plan comptable marocain, ventes, encaissements, achats, stock), <b>mode comptable</b> (numéros de factures sans trou ni doublon, BL annulé au lieu de supprimé) et <b>ICE / IF</b> sur les fiches clients, fournisseurs et sur la facture. Avant : scan des chèques, effets et BL avec le téléphone, mises à jour automatiques (« Installer maintenant » ou « À la fermeture »), BL annulé qui garde son numéro, clôture des mois, onglet Informations (clients à relancer, stock qui dort, marge), « En attente et sans suite », représenter un chèque impayé, total impayé dans la fiche client, export Excel de tous les tableaux, BL imprimé sans les prix, saisie directe dans les cases 0,00 et taille du texte réglable. Si vous avez une version plus ancienne que la 1.24 : lancez l'installateur une dernière fois à la main, sur le poste principal d'abord ; ensuite les mises à jour se font toutes seules.";
+  if(/\b(parler|appeler|contacter|joindre|humain|quelqu un|whatsapp|telephone|numero|email|mail)\b/.test(n) && !/\b(numero (de |du |d )?(bl|cheque|secours|machine|facture|factures|compte|ice))\b/.test(n) && !/\b(grise|bloque|comptable|ice)\b/.test(n) && !/\b(scan|scanner|scanne|photo|photographier|qr|camera|digi scan)\b/.test(n)) return "Vous pouvez joindre l'éditeur directement : "+CONTACT_HTML+".";
   return null;
 }
 function localAnswer(text, forcedId){
@@ -3718,7 +3851,7 @@ if(window.matchMedia){ matchMedia("(prefers-color-scheme: dark)").addEventListen
 
 /* ---------------- Captures : clair / sombre du logiciel ---------------- */
 var shotTheme = isDark() ? "dark" : "light";
-var NO_DARK = {};
+var NO_DARK = {doc_export_comptable:1};   // fichier Excel : pas de version sombre
 function shotSrc(name){ return "img/"+name+(shotTheme==="dark" && !NO_DARK[name] ? "_dark" : "")+".webp"; }
 function setShotTheme(t){
   shotTheme = t;
@@ -3936,6 +4069,14 @@ $$("[data-info-tab]").forEach(function(b){ b.addEventListener("click", function(
   var id=b.getAttribute("data-info-tab"), img=$("#infoShot");
   $$("[data-info-tab]").forEach(function(x){ x.setAttribute("aria-pressed", x===b ? "true":"false"); });
   img.setAttribute("data-shot", id); img.src=shotSrc(id);
+}); });
+
+/* ------------------- Mode comptable : fichier / réglages (1.26.0) ------------------- */
+$$("[data-compta-shot]").forEach(function(b){ b.addEventListener("click", function(){
+  var id=b.getAttribute("data-compta-shot"), img=$("#comptaShot");
+  $$("[data-compta-shot]").forEach(function(x){ x.setAttribute("aria-pressed", x===b ? "true":"false"); });
+  img.setAttribute("data-shot", id); img.src=shotSrc(id);
+  img.setAttribute("width", id==="doc_export_comptable" ? "1728" : "1020"); img.setAttribute("height", id==="doc_export_comptable" ? "771" : "1470");
 }); });
 
 /* ------------------- Scan par téléphone : démonstration ------------------- */
