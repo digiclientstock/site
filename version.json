@@ -1,7 +1,7 @@
 {
-  "version": "1.26.0",
-  "message": "Nouvelle version de DigiGestion : ICE et IF sur les fiches clients et fournisseurs, mode comptable (numéros de BL verrouillés) et export comptable du mois pour votre comptable (Outils > Export comptable du mois).",
+  "version": "1.26.1",
+  "message": "Nouvelle version de DigiGestion : la mise à jour se voit pendant son téléchargement (pourcentage), un message en bas de la fenêtre quand elle est prête, et la raison en clair si le téléchargement échoue.",
   "lien": "https://digiclientstock.com",
-  "installateur": "https://github.com/digiclientstock/DigiClient/releases/latest/download/Installer_Digi.exe",
-  "sha256": "47c7058747940a07f0f34cf4c9cdfbdbcf8b99a3fe4413e8383ebf46b78681fa"
+  "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
+  "sha256": "98646a45a8786be43d78d6bbd790e8340192a259e45f3b7ede04fc7d345b3833"
 }
