@@ -1,7 +1,7 @@
 {
-  "version": "1.26.1",
-  "message": "Nouvelle version de DigiGestion : la mise à jour se voit pendant son téléchargement (pourcentage), un message en bas de la fenêtre quand elle est prête, et la raison en clair si le téléchargement échoue.",
+  "version": "1.26.2",
+  "message": "Nouvelle version de DigiGestion : « Marquer réglé » demande maintenant le montant reçu, le mode et la date, et enregistre le paiement dans la fiche (acomptes possibles).",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "98646a45a8786be43d78d6bbd790e8340192a259e45f3b7ede04fc7d345b3833"
+  "sha256": "2b1dc23cbee831b8138680fc028cbd47ed58fec6a6a7b34b33d85d6cba925543"
 }
