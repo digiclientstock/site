@@ -1,7 +1,7 @@
 {
-  "version": "1.26.2",
-  "message": "Nouvelle version de DigiGestion : « Marquer réglé » demande maintenant le montant reçu, le mode et la date, et enregistre le paiement dans la fiche (acomptes possibles).",
+  "version": "1.26.3",
+  "message": "Nouvelle version de DigiGestion : le paiement d'un chèque ou effet impayé affiche son numéro et son échéance dans la fiche client, et se surligne avec les autres lignes du même titre.",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "2b1dc23cbee831b8138680fc028cbd47ed58fec6a6a7b34b33d85d6cba925543"
+  "sha256": "b51070d11367d5d0d7d2c95e2ea8b5cc763b3b20ed5b8e0c8bc1fd9d30c1d530"
 }
