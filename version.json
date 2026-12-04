@@ -1,7 +1,7 @@
 {
-  "version": "1.26.4",
-  "message": "Nouvelle version de DigiGestion : un seul DigiGestion ouvert à la fois, la croix rouge ferme tout le logiciel, les alertes cliquables montrent les lignes concernées, et le règlement d'un impayé en espèces est un « Encaissement ».",
+  "version": "1.27.0",
+  "message": "Nouvelle version de DigiGestion : les menus Fichier et Outils sont rangés par thème dans une fenêtre à onglets, et Aide > Guide de DigiGestion (F1) explique tout le logiciel. Rien ne change dans vos données.",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "da092220738845bd4d2209a8647d8560a5d2f9c4df6045e7113ed705c0a68d38"
+  "sha256": "fa0feafc8bfb05ac0b22294bb7816ae2a387414f226edeb5b71427c0d13aa763"
 }
