@@ -1,7 +1,7 @@
 {
-  "version": "1.27.0",
-  "message": "Nouvelle version de DigiGestion : les menus Fichier et Outils sont rangés par thème dans une fenêtre à onglets, et Aide > Guide de DigiGestion (F1) explique tout le logiciel. Rien ne change dans vos données.",
+  "version": "1.28.0",
+  "message": "Nouvelle version de DigiGestion : la touche Entrée remplit tout de suite un chèque déjà connu, l'affichage ne reste plus « dézoomé » après la veille, et DigiStock permet d'acheter un article qui n'existe pas encore. Rien ne change dans vos données.",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "fa0feafc8bfb05ac0b22294bb7816ae2a387414f226edeb5b71427c0d13aa763"
+  "sha256": "5895330bc63911ddff5d5a1630f49c3d2d4b0f5e18412097a93af978a8ea1802"
 }
