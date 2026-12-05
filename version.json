@@ -1,7 +1,7 @@
 {
-  "version": "1.28.0",
-  "message": "Nouvelle version de DigiGestion : la touche Entrée remplit tout de suite un chèque déjà connu, l'affichage ne reste plus « dézoomé » après la veille, et DigiStock permet d'acheter un article qui n'existe pas encore. Rien ne change dans vos données.",
+  "version": "1.28.1",
+  "message": "Correctif de DigiGestion : la fenêtre « Acheter un nouvel article » s'affiche en entier (elle défile), et le petit temps de réponse sur les boutons a disparu. Rien ne change dans vos données.",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "5895330bc63911ddff5d5a1630f49c3d2d4b0f5e18412097a93af978a8ea1802"
+  "sha256": "9b62a0b0aff434d7b3c101a0c1f99acb6a5d43fc9be6305155357dd6187b92c1"
 }
