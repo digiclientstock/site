@@ -1,7 +1,7 @@
 {
-  "version": "1.29.0",
-  "message": "Nouveau : vos clients sur le téléphone. Dans la page « Digi Scan », le bouton « Consultation » montre l'accueil, la fiche de chaque client et les opérations du jour (lecture seule), même quand le PC est éteint. Rien ne change dans vos données.",
+  "version": "1.30.0",
+  "message": "Nouveau : passage à 2027 (ce qui reste à suivre de 2026 est rappelé sous le report de chaque fiche), une démonstration avec des données d'exemple, et la reprise des données d'un autre logiciel ou d'un fichier Excel. Vos données ne changent pas.",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "e825bddeafabac14d6820beaf3841344488535d90d1e0fceaa425b8788d81547"
+  "sha256": "96e624d31b5656a028dd155579bf78c00180aa5d2ab2d9555a927d3ac7374422"
 }
