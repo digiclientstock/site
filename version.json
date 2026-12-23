@@ -1,7 +1,7 @@
 {
-  "version": "1.30.1",
-  "message": "Nouveau : passage à 2027 (ce qui reste à suivre de 2026 est rappelé sous le report de chaque fiche), une démonstration avec des données d'exemple, et la reprise des données d'un autre logiciel ou d'un fichier Excel. Corrige l'ouverture de la démonstration. Vos données ne changent pas.",
+  "version": "1.31.0",
+  "message": "Nouveau : la démonstration apprend à se servir de DigiGestion. Aide › « Ouvrir la démonstration… », puis « Que voulez-vous apprendre ? » : bons de livraison, chèques, clients, prix, stock, devis. Vos données ne changent pas.",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "d76c9c7f73c6ad6951594af3eef643faa392fcccaa5962d854ef89ae9a5f07ef"
+  "sha256": "3a7f3707508fdfa06a784e2c6fc4617f31e2965a0c6e10bef6da15c21fc1eb06"
 }
