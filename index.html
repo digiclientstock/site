@@ -16,7 +16,7 @@
 <meta name="twitter:image" content="https://digiclientstock.com/img/og.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"SoftwareApplication","name":"DigiGestion","alternateName":["Digi","DigiClient","DigiStock"],"applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.32.0","inLanguage":"fr","url":"https://digiclientstock.com/","downloadUrl":"https://digiclientstock.com/telechargement/Installer_Digi.exe","image":"https://digiclientstock.com/img/og.jpg","description":"Gestion des clients, bons de livraison, chèques, effets, échéancier, factures et stock par dépôt pour grossistes et négociants au Maroc. Export comptable du mois pour le comptable (plan comptable marocain), scan des chèques par téléphone, multi-postes, fonctionne sans internet.","offers":[{"@type":"Offer","price":"0","priceCurrency":"MAD","description":"Essai gratuit 7 jours"},{"@type":"Offer","price":"150","priceCurrency":"MAD","description":"Licence mensuelle"},{"@type":"Offer","price":"400","priceCurrency":"MAD","description":"Licence 3 mois"},{"@type":"Offer","price":"1500","priceCurrency":"MAD","description":"Licence annuelle"},{"@type":"Offer","price":"5500","priceCurrency":"MAD","description":"Licence permanente"}],"areaServed":"MA"},
+ {"@type":"SoftwareApplication","name":"DigiGestion","alternateName":["Digi","DigiClient","DigiStock"],"applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.33.0","inLanguage":["fr","en","ar"],"url":"https://digiclientstock.com/","downloadUrl":"https://digiclientstock.com/telechargement/Installer_Digi.exe","image":"https://digiclientstock.com/img/og.jpg","description":"Gestion des clients, bons de livraison, chèques, effets, échéancier, factures et stock par dépôt pour grossistes et négociants au Maroc. Export comptable du mois pour le comptable (plan comptable marocain), scan des chèques par téléphone, multi-postes, fonctionne sans internet.","offers":[{"@type":"Offer","price":"0","priceCurrency":"MAD","description":"Essai gratuit 7 jours"},{"@type":"Offer","price":"150","priceCurrency":"MAD","description":"Licence mensuelle"},{"@type":"Offer","price":"400","priceCurrency":"MAD","description":"Licence 3 mois"},{"@type":"Offer","price":"1500","priceCurrency":"MAD","description":"Licence annuelle"},{"@type":"Offer","price":"5500","priceCurrency":"MAD","description":"Licence permanente"}],"areaServed":"MA"},
  {"@type":"Organization","name":"DigiGestion","url":"https://digiclientstock.com/","email":"digiclientstock@gmail.com","telephone":"+212678651359"}
 ]}
 </script>
@@ -548,6 +548,11 @@ table.g-cols tr:last-child td{border-bottom:0}
 
 
 /* ---------- Nouveautés 1.18 ---------- */
+.langues{display:grid;gap:18px;justify-items:start}
+.langues-vues{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px;align-items:start;width:100%}
+.langues-vues img{display:block;width:100%;height:auto}
+.langues-note{color:var(--ink-2);font-size:14.5px}
+@media (max-width:760px){.langues-vues{grid-template-columns:minmax(0,1fr)}}
 .news{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .nw{display:grid;gap:8px;align-content:start;padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none!important;transition:transform .25s,box-shadow .25s,border-color .25s}
 .nw:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--aqua) 55%,var(--line))}
@@ -944,9 +949,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
     <canvas class="zellige" id="zellige" aria-hidden="true"></canvas>
     <div class="wrap">
       <div>
-        <a class="eyebrow eyebrow-link" href="#scan"><i></i>Nouveau : scannez vos chèques avec votre téléphone</a>
+        <a class="eyebrow eyebrow-link" href="#accueil" data-vers="langues"><i></i>Nouveau : en français, en anglais et en arabe</a>
         <h1>Vos clients, vos chèques et votre stock. <span class="hl">Enfin au même endroit.</span></h1>
-        <p class="lead">DigiGestion réunit deux logiciels en un : <b>DigiClient</b> pour les livraisons, paiements, échéances et factures, et <b>DigiStock</b> pour vos dépôts et votre inventaire. Pensé pour les grossistes, négociants et fabricants marocains, en dirhams, au mètre ou à la pièce.</p>
+        <p class="lead">DigiGestion réunit deux logiciels en un : <b>DigiClient</b> pour les livraisons, paiements, échéances et factures, et <b>DigiStock</b> pour vos dépôts et votre inventaire. Pensé pour les grossistes, négociants et fabricants marocains, en dirhams, à la pièce, au kilo, au litre, au mètre ou au carton. En français, en anglais ou en arabe.</p>
         <div class="ctas">
           <a class="btn btn-primary dl-link only-desk" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg>Essai gratuit 7 jours</a>
           <a class="btn btn-primary only-mob wa-demo" href="https://wa.me/212678651359?text=Bonjour%2C%20je%20voudrais%20essayer%20DigiGestion%20%28essai%20gratuit%207%20jours%29.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Essai gratuit sur WhatsApp</a>
@@ -966,8 +971,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <img class="shot" data-shot="dc_fiche" src="img/dc_fiche.webp" alt="Fiche client de DigiClient : historique des livraisons et paiements, solde du client et chèques pas encore encaissés" width="1800" height="1075">
         </div>
         <div class="float f2"><span class="dot" style="background:rgba(95,227,160,.16);color:#5fe3a0"><svg><use href="#i-swap"/></svg></span><div><b>Synchronisé</b><small>3 postes · il y a 12 s</small></div></div>
-        <div class="float f1"><span class="dot" style="background:rgba(243,192,107,.16);color:#f3c06b"><svg><use href="#i-cal"/></svg></span><div><b>25 920 DH</b><small>Échéances à 7 jours</small></div></div>
-        <div class="float f3"><span class="dot" style="background:rgba(127,227,228,.16);color:#7fe3e4"><svg><use href="#i-scan"/></svg></span><div><b>9 800,00 DH</b><small>Chèque scanné · Couture Imane</small></div></div>
+        <div class="float f1"><span class="dot" style="background:rgba(243,192,107,.16);color:#f3c06b"><svg><use href="#i-cal"/></svg></span><div><b>16 320 DH</b><small>Échéances à 7 jours</small></div></div>
+        <div class="float f3"><span class="dot" style="background:rgba(127,227,228,.16);color:#7fe3e4"><svg><use href="#i-scan"/></svg></span><div><b>9 800,00 DH</b><small>Chèque scanné · Matériaux du Nord</small></div></div>
       </div>
     </div>
   </div>
@@ -994,7 +999,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <p class="proof-sub">Faites le même test chez vous : 7 jours gratuits, avec vos vrais clients et vos vrais chèques.</p>
         </div>
         <ul class="proof-list">
-          <li><svg><use href="#i-import"/></svg><span><b>Rien à ressaisir</b>Vos clients, soldes et échéances repris depuis Excel ou votre cahier.</span></li>
+          <li><svg><use href="#i-import"/></svg><span><b>Rien à ressaisir</b>Vos clients, soldes et échéances repris depuis Excel ou votre ancien logiciel.</span></li>
           <li><svg><use href="#i-wa"/></svg><span><b>Un vrai interlocuteur</b>Assistance directe par WhatsApp, avec la personne qui développe le logiciel.</span></li>
           <li><svg><use href="#i-shield"/></svg><span><b>Vos données restent chez vous</b>Sur votre ordinateur, avec sauvegarde automatique. Elles ne sont jamais perdues, même à la fin de l'essai.</span></li>
         </ul>
@@ -1007,7 +1012,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="sec-head rv">
         <span class="eyebrow">Pourquoi Digi</span>
         <h2>Les trois soucis du négoce, réglés par le logiciel.</h2>
-        <p class="lead">Un cahier, un classeur Excel et la mémoire du patron ne suffisent plus quand les chèques s'accumulent et que la marchandise sort de trois dépôts.</p>
+        <p class="lead">Un classeur Excel et la mémoire du patron ne suffisent plus quand les chèques s'accumulent et que la marchandise sort de trois dépôts.</p>
       </div>
       <div class="pains">
         <article class="pain rv">
@@ -1037,7 +1042,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="sec-head rv">
         <span class="eyebrow">Visite guidée</span>
         <h2>Faites le tour du logiciel, écran par écran.</h2>
-        <p class="lead">Ce sont les vrais écrans de DigiGestion, avec une entreprise de démonstration (Atlas Textiles, noms et chiffres fictifs).</p>
+        <p class="lead">Ce sont les vrais écrans de DigiGestion, avec une entreprise de démonstration (Atlas Distribution, noms et chiffres fictifs).</p>
       </div>
       <div class="tour" id="tour">
         <div class="tour-list" role="tablist" aria-label="Écrans du logiciel" id="tourList"></div>
@@ -1084,10 +1089,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <article class="module stock rv">
           <span class="eyebrow" style="color:#f3c06b">Dépôts · Mouvements · Inventaire</span>
           <h3>DigiStock</h3>
-          <p>Ce que vous avez, où, et combien ça vaut. Dépôt par dépôt, au mètre ou à l'unité.</p>
+          <p>Ce que vous avez, où, et combien ça vaut. Dépôt par dépôt, chaque article dans son unité.</p>
           <ul>
             <li><svg><use href="#i-check"/></svg>Stock par article et par dépôt, en temps réel</li>
             <li><svg><use href="#i-check"/></svg>Seuils de réapprovisionnement et alertes</li>
+            <li><svg><use href="#i-check"/></svg>Pièces défectueuses comptées à part, dans le même dépôt</li>
             <li><svg><use href="#i-check"/></svg>Inventaire valorisé au prix de revient, à la date choisie</li>
             <li><svg><use href="#i-check"/></svg>Transferts entre dépôts, historique et prix moyen d'achat</li>
             <li><svg><use href="#i-check"/></svg>Fournisseurs : achats, règlements, solde dû, relevé</li>
@@ -1105,24 +1111,54 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
     </div>
   </section>
 
+  <section class="sec" id="langues" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Trois langues</span>
+        <h2>Français, English, العربية.</h2>
+        <p class="lead">Chaque ordinateur choisit la sienne : le patron en français, le magasinier en arabe, sur les mêmes données. Les factures et les bons peuvent être dans une autre langue que les écrans, montant en lettres compris.</p>
+      </div>
+      <div class="langues rv">
+        <div class="seg" role="group" aria-label="Langue des écrans montrés">
+          <button type="button" data-langue="fr" aria-pressed="false">Français</button>
+          <button type="button" data-langue="en" aria-pressed="false">English</button>
+          <button type="button" data-langue="ar" aria-pressed="true" lang="ar">العربية</button>
+        </div>
+        <div class="langues-vues">
+          <div class="win"><img class="shot zoomable" id="langueEcran" src="img/ar_dc_accueil.webp" alt="Tableau de bord de DigiGestion en arabe" loading="lazy" width="1800" height="1075"></div>
+          <div class="win"><img class="zoomable" id="langueFacture" src="img/ar_doc_facture.webp" alt="Facture DigiGestion en arabe" loading="lazy" width="910" height="1025"></div>
+        </div>
+        <p class="langues-note">Outils › Paramètres › Affichage › « Langue du logiciel ». Les noms de vos clients et de vos articles restent tels que vous les avez écrits.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="nouveautes" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head rv">
         <span class="eyebrow">Les nouveautés</span>
-        <h2>Vos chiffres prêts pour le comptable. Vos chèques scannés avec le téléphone.</h2>
-        <p class="lead">Nouveau en 1.32 : vendez à la pièce, au set, au kilo, au litre, au carton… chaque article a son unité ; et gardez les pièces défectueuses à part, dans le même dépôt. En 1.31 : la démonstration vous apprend à vous servir de DigiGestion, avec six visites guidées sur les vrais écrans. En 1.30 : essayez DigiGestion avec des données d'exemple, sans licence ; reprenez les données de votre ancien logiciel ou de votre fichier Excel sans rien y changer ; et passez à 2027 sans perdre de vue les impayés de 2026. En 1.29 : vos clients sur le téléphone — l'accueil, chaque fiche client et les opérations du jour, même loin du bureau, même PC éteint. En 1.28 : acheter un article qui n'existe pas encore (créé partout en une fenêtre), un chèque déjà saisi retrouvé avec la touche Entrée, et un affichage qui se recale seul après la veille. En 1.27 : les menus Fichier et Outils rangés par thème et le guide complet (touche F1). Aussi : le mode comptable et l'export comptable du mois, l'ICE sur les factures. Et toujours le scan des chèques, effets et BL, la mise à jour automatique, le BL annulé sans trou dans les numéros et l'onglet Informations.</p>
+        <h2>Chaque article dans son unité. Vos chèques scannés avec le téléphone.</h2>
+        <p class="lead">DigiGestion évolue presque chaque semaine, et les mises à jour s'installent toutes seules. Voici ce qui est arrivé récemment.</p>
       </div>
       <div class="news">
+        <a class="nw big rv" href="#astuces" data-astuce="as-unites">
+          <img data-shot="dlg_bon_livraison" src="img/dlg_bon_livraison.webp" alt="Bon de livraison : farine en kilos, huile en litres, service à thé au set, tissu au mètre" loading="lazy" width="1704" height="672">
+          <div><span class="nw-tag">Nouveau · Unités</span><h3>Kilo, litre, set, mètre : sur le même bon</h3><p>Chaque ligne prend l'unité de son article. Le BL, la facture et le devis l'écrivent à côté de la quantité, avec un total par unité.</p></div>
+        </a>
+        <a class="nw big rv" href="#astuces" data-astuce="as-defectueux">
+          <img data-shot="ds_stock" src="img/ds_stock.webp" alt="Stock par dépôt avec la colonne Défectueux" loading="lazy" width="1800" height="1075">
+          <div><span class="nw-tag">Nouveau · Stock</span><h3>Les pièces défectueuses à part</h3><p>17 en bon état et 3 cassées, dans le même dépôt : comptées à part, jamais proposées comme stock à vendre.</p></div>
+        </a>
         <a class="nw big rv" href="#astuces" data-astuce="as-export-comptable">
           <img data-shot="doc_export_comptable" src="img/doc_export_comptable.webp" alt="Export comptable du mois : une ligne par écriture, compte, client, ICE, débit et crédit" loading="lazy" width="1728" height="771">
           <div><span class="nw-tag">Nouveau · Export comptable</span><h3>Le mois envoyé au comptable en un clic</h3><p>Ventes, encaissements, achats et stock dans un seul fichier Excel, au plan comptable marocain. Le comptable le lit tel quel ou l'importe dans son logiciel.</p></div>
         </a>
         <a class="nw big rv" href="#scan">
-          <img data-shot="dlg_scan_cheque" src="img/dlg_scan_cheque.webp" alt="Chèque scanné par téléphone : l'image à gauche, les champs déjà remplis à droite" loading="lazy" width="1550" height="900">
+          <img data-shot="dlg_scan_cheque" src="img/dlg_scan_cheque.webp" alt="Chèque scanné par téléphone : l'image à gauche, les champs déjà remplis à droite" loading="lazy" width="1548" height="900">
           <div><span class="nw-tag">Scan par téléphone</span><h3>Le téléphone devient votre scanner</h3><p>Photographiez un chèque, un effet ou un BL : tout se remplit seul dans DigiClient. Vous vérifiez, vous cliquez « Valider ».</p></div>
         </a>
-        <a class="nw rv" href="#astuces" data-astuce="as-unites"><svg><use href="#i-box"/></svg><h3>Toutes les unités</h3><p>Pièce, set, paire, douzaine, kilo, litre, mètre, carton, palette… ou la vôtre. L'unité s'affiche sur le BL, la facture et le devis.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-defectueux"><svg><use href="#i-box"/></svg><h3>Pièces défectueuses</h3><p>17 en bon état et 3 cassées, dans le même dépôt : elles sont comptées à part et ne sont jamais proposées comme stock à vendre.</p></a>
+        <a class="nw rv" href="#astuces" data-astuce="as-langue"><svg><use href="#i-list"/></svg><h3>Français, anglais, arabe</h3><p>Une langue par ordinateur, et une autre pour les documents imprimés si vous voulez.</p></a>
+        <a class="nw rv" href="#astuces" data-astuce="as-fiche-fournisseur"><svg><use href="#i-users"/></svg><h3>Fiche fournisseur allégée</h3><p>Ce que vous devez en une ligne, puis le relevé de compte ou les articles achetés.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-demonstration"><svg><use href="#i-bulb"/></svg><h3>Essayer et apprendre</h3><p>« Essayer avec des données d'exemple », sans licence : six visites guidées montrent où cliquer, ou explorez librement. Tout s'efface à la fermeture.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-reprise-donnees"><svg><use href="#i-import"/></svg><h3>Reprendre vos données</h3><p>Donnez votre fichier Excel ou l'export de votre ancien logiciel, tel quel. DigiGestion propose les colonnes, vous vérifiez, vous importez.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-nouvelle-annee"><svg><use href="#i-refresh"/></svg><h3>Passage à 2027</h3><p>Chaque fiche repart d'une ligne de report et rappelle les impayés et chèques en attente de 2026.</p></a>
@@ -1208,7 +1244,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Filtre par période, tri par date ou par échéance</span></li>
           <li><svg><use href="#i-check"/></svg><span>Relevé de compte PDF, impression du BL et de la facture</span></li>
           <li><svg><use href="#i-check"/></svg><span>Historique de chaque modification, client par client</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Solde de départ repris de votre ancien cahier, puis <b>report automatique</b> d'une année sur l'autre</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Solde de départ repris de votre ancien suivi, puis <b>report automatique</b> d'une année sur l'autre</span></li>
         </ul>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="dc_fiche" src="img/dc_fiche.webp" alt="Fiche client avec historique coloré" loading="lazy" width="1800" height="1075"></div>
@@ -1221,7 +1257,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <p>L'en-tête est saisi une fois : client, date, N° BL, type de livraison (Camion, Maroc Express, CTM… réglables) et dépôt source. Ensuite, une ligne par article.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span><b>Prix suggéré automatiquement</b> : tarif spécial du client, sinon prix de base. Un prix tapé à la main n'est jamais écrasé.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Remise en <b>prix au mètre négocié</b> ou en <b>montant</b> retiré du total</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Remise en <b>prix négocié</b> par unité ou en <b>montant</b> retiré du total</span></li>
           <li><svg><use href="#i-check"/></svg><span>Le stock disponible s'affiche ; le dépôt est débité à l'enregistrement</span></li>
           <li><svg><use href="#i-check"/></svg><span>Tout ou rien : en cas d'erreur, rien n'est enregistré à moitié</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Numéro automatique</b> : 2600001, 2600002… et 2700001 au 1<sup>er</sup> janvier</span></li>
@@ -1232,7 +1268,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
         <a class="btn btn-solid btn-sm" href="#simulateurs" style="justify-self:start">Essayer le simulateur de BL <svg><use href="#i-right"/></svg></a>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_livraison" src="img/dlg_bon_livraison.webp" alt="Saisie d'un bon de livraison multi-articles" loading="lazy" width="1800" height="900"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_livraison" src="img/dlg_bon_livraison.webp" alt="Saisie d'un bon de livraison multi-articles" loading="lazy" width="1704" height="672"></div>
     </div>
 
     <div class="feat flip">
@@ -1251,7 +1287,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       </div>
       <div class="shot-stack rv">
         <div class="win"><img class="shot zoomable" data-shot="dc_documents" src="img/dc_documents.webp" alt="Page Devis et commandes avec statuts et reste à livrer" loading="lazy" width="1800" height="1075"></div>
-        <div class="win"><img class="shot zoomable" data-shot="dlg_livrer_commandes" src="img/dlg_livrer_commandes.webp" alt="Choisir les quantités à livrer" loading="lazy" width="1800" height="1047"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_livrer_commandes" src="img/dlg_livrer_commandes.webp" alt="Choisir les quantités à livrer" loading="lazy" width="1380" height="720"></div>
       </div>
     </div>
 
@@ -1261,7 +1297,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>Le client rend de la marchandise</h2>
         <p>Plusieurs articles d'un coup, comme un BL. Le solde du client baisse et la marchandise revient dans le dépôt choisi (« Retour vers »). Numéro proposé R-2026-0001, impression « Bon de retour ».</p>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_retour" src="img/dlg_bon_retour.webp" alt="Saisie d'un bon de retour" loading="lazy" width="1800" height="788"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_retour" src="img/dlg_bon_retour.webp" alt="Saisie d'un bon de retour" loading="lazy" width="1704" height="672"></div>
     </div>
 
 
@@ -1286,7 +1322,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Ou <b>scannez le chèque</b> avec le téléphone : le paiement se remplit tout seul (<a href="#scan">voir le scan</a>)</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_reglements" src="img/dlg_reglements.webp" alt="Saisie de plusieurs paiements en une fois" loading="lazy" width="1800" height="851"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_reglements" src="img/dlg_reglements.webp" alt="Saisie de plusieurs paiements en une fois" loading="lazy" width="1500" height="672"></div>
     </div>
 
     <div class="feat">
@@ -1309,7 +1345,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="txt rv">
         <span class="eyebrow">Chiffre d'affaires &amp; statistiques</span>
         <h2>Qui achète, qui paie, et en combien de temps</h2>
-        <p>Le CA se ventile par client, ville, commercial, activité (Tissage, Broderie, Tissus importés…) et période. Les statistiques mesurent le vrai délai de paiement : de la livraison à l'encaissement.</p>
+        <p>Le CA se ventile par client, ville, commercial, activité (Alimentation, Maison, Bâtiment…) et période. Les statistiques mesurent le vrai délai de paiement : de la livraison à l'encaissement.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span>Sélection libre de clients, CA cumulé de la sélection</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Note /100</b> pour chaque client : montant encaissé, délai de paiement et impayés, à parts égales</span></li>
@@ -1353,7 +1389,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       </div>
       <div class="shot-stack rv">
         <div class="win"><img class="shot zoomable" data-shot="dc_articles" src="img/dc_articles.webp" alt="Page Articles de DigiClient" loading="lazy" width="1800" height="1075"></div>
-        <div class="win"><img class="shot zoomable" data-shot="dlg_fiche_article" src="img/dlg_fiche_article.webp" alt="Fiche d'un article : prix, seuil, stock par dépôt" loading="lazy" width="1800" height="1368"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_fiche_article" src="img/dlg_fiche_article.webp" alt="Fiche d'un article : prix, seuil, stock par dépôt" loading="lazy" width="1080" height="816"></div>
       </div>
     </div>
 
@@ -1380,7 +1416,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
         <a class="btn btn-solid btn-sm" href="#astuces" data-astuce="as-annuler-bl" style="justify-self:start">Voir pas à pas <svg><use href="#i-right"/></svg></a>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_en_attente" src="img/dlg_en_attente.webp" alt="Fenêtre « En attente et sans suite » : devis et commandes en attente depuis X jours" loading="lazy" width="1375" height="800"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_en_attente" src="img/dlg_en_attente.webp" alt="Fenêtre « En attente et sans suite » : devis et commandes en attente depuis X jours" loading="lazy" width="1380" height="744"></div>
     </div>
 
     <div class="feat">
@@ -1440,9 +1476,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
       </div>
       <div class="docs">
-        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_bl.webp" alt="Bon de livraison imprimé" loading="lazy" width="910" height="1058"></div><figcaption><b>Bon de livraison</b> · métrage, pièces, net à payer</figcaption></figure>
-        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_facture.webp" alt="Facture imprimée avec TVA et montant en lettres" loading="lazy" width="910" height="939"></div><figcaption><b>Facture</b> · HT, TVA, TTC et « Quatorze mille dix dirhams »</figcaption></figure>
-        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_bc.webp" alt="Bon de commande imprimé" loading="lazy" width="910" height="1059"></div><figcaption><b>Bon de commande</b> · livraison prévue, signatures</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_bl.webp" alt="Bon de livraison imprimé" loading="lazy" width="910" height="1123"></div><figcaption><b>Bon de livraison</b> · métrage, pièces, net à payer</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_facture.webp" alt="Facture imprimée avec TVA et montant en lettres" loading="lazy" width="910" height="1022"></div><figcaption><b>Facture</b> · HT, TVA, TTC et « Quatorze mille dix dirhams »</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_bc.webp" alt="Bon de commande imprimé" loading="lazy" width="910" height="1036"></div><figcaption><b>Bon de commande</b> · livraison prévue, signatures</figcaption></figure>
       </div>
     </div>
   </section>
@@ -1479,7 +1515,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 <section class="page" id="p-digistock" data-page="digistock">
   <div class="wrap page-hero">
     <span class="eyebrow" style="color:var(--saffron)">Module DigiStock</span>
-    <h1>Votre stock, dépôt par dépôt, au mètre près.</h1>
+    <h1>Votre stock, dépôt par dépôt, à l'unité près.</h1>
     <p class="lead">Neuf pages (Stock, Articles, Mouvements, Transferts, Historique article, Réapprovisionnement, Inventaire, Comptage, Fournisseurs) pour savoir ce que vous avez, où il se trouve, et combien il vaut.</p>
   </div>
   <div class="wrap">
@@ -1487,7 +1523,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="txt rv">
         <span class="eyebrow">Stock</span>
         <h2>Quantité actuelle de chaque article, dans chaque dépôt</h2>
-        <p>Magasin, dépôt de Fès, entrepôt de Tanger : choisissez un dépôt ou voyez-les tous. Chaque article a son unité (mètre ou unité) et son seuil.</p>
+        <p>Magasin, dépôt, entrepôt : choisissez-en un ou voyez-les tous. Chaque article a son unité (pièce, set, kilo, litre, mètre, carton…), son seuil et sa quantité défectueuse, à part.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span>Recherche instantanée, ou <b>scannez le code-barres</b></span></li>
           <li><svg><use href="#i-check"/></svg><span>Les quantités sous le seuil ressortent en rouge</span></li>
@@ -1540,7 +1576,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span><b>Facture de plusieurs articles</b> en une fois, dernier prix d'achat proposé, règlement du jour possible</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Règlements</b> en espèces, chèque, effet ou virement ; « Marquer débité » quand le chèque passe</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Fiche fournisseur</b> : relevé de compte ligne par ligne, prix moyen et dernier prix par article</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Fiche fournisseur</b> : ce que vous devez en une ligne, relevé de compte, puis prix moyen et dernier prix par article</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Chiffre d'affaires</b> par fournisseur et par mois, avec la part de chacun</span></li>
           <li><svg><use href="#i-check"/></svg><span>Solde de départ (ce que vous lui deviez avant Digi)</span></li>
         </ul>
@@ -1584,8 +1620,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
       </div>
       <div class="shot-stack rv">
-        <div class="win"><img class="shot zoomable" data-shot="dlg_etiquettes" src="img/dlg_etiquettes.webp" alt="Choix des étiquettes à imprimer" loading="lazy" width="1800" height="1200"></div>
-        <div class="paper"><img class="zoomable" src="img/doc_etiquettes.webp" alt="Planche d'étiquettes code-barres" loading="lazy" width="910" height="664"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_etiquettes" src="img/dlg_etiquettes.webp" alt="Choix des étiquettes à imprimer" loading="lazy" width="1200" height="768"></div>
+        <div class="paper"><img class="zoomable" src="img/doc_etiquettes.webp" alt="Planche d'étiquettes code-barres" loading="lazy" width="910" height="528"></div>
       </div>
     </div>
     <div class="feat flip">
@@ -1596,7 +1632,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       </div>
       <div class="shot-stack rv">
         <div class="win"><img class="shot zoomable" data-shot="ds_comptage" src="img/ds_comptage.webp" alt="Comptage physique" loading="lazy" width="1800" height="1075"></div>
-        <div class="win"><img class="shot zoomable" data-shot="dlg_pertes" src="img/dlg_pertes.webp" alt="Bilan des pertes valorisé" loading="lazy" width="1800" height="1008"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_pertes" src="img/dlg_pertes.webp" alt="Bilan des pertes valorisé" loading="lazy" width="1320" height="672"></div>
       </div>
     </div>
   </div>
@@ -1674,7 +1710,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Plusieurs documents à la suite ? « 1 scan à valider » s'affiche en bas à droite</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_scan_cheque" src="img/dlg_scan_cheque.webp" alt="Écran de validation d'un chèque scanné : image du chèque, champs remplis, date postdatée en orange" loading="lazy" width="1550" height="900"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_scan_cheque" src="img/dlg_scan_cheque.webp" alt="Écran de validation d'un chèque scanné : image du chèque, champs remplis, date postdatée en orange" loading="lazy" width="1548" height="900"></div>
     </div>
 
     <div class="scan-grid">
@@ -1809,7 +1845,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           </ul>
         </div>
         <div class="shot-stack rv">
-          <div class="win"><img class="shot zoomable" data-shot="dlg_nouveau_compte" src="img/dlg_nouveau_compte.webp" alt="Création d'un compte employé avec ses accès" loading="lazy" width="1440" height="844"></div>
+          <div class="win"><img class="shot zoomable" data-shot="dlg_nouveau_compte" src="img/dlg_nouveau_compte.webp" alt="Création d'un compte employé avec ses accès" loading="lazy" width="864" height="574"></div>
           <div class="win"><img class="shot zoomable" data-shot="dlg_login" src="img/dlg_login.webp" alt="Écran de connexion" loading="lazy" width="800" height="288"></div>
         </div>
       </div>
@@ -1901,7 +1937,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <div><h2>Clients</h2><p class="path">DigiClient › Fichier › Importer des clients…</p></div>
           <span class="imp-badge">DigiClient</span>
         </header>
-        <p class="g-sub">Crée vos fiches clients avec leur solde et leur instance de départ (repris de votre cahier ou de votre ancien logiciel).</p>
+        <p class="g-sub">Crée vos fiches clients avec leur solde et leur instance de départ (repris de votre fichier Excel ou de votre ancien logiciel).</p>
         <div class="xl-wrap"><table class="xl">
           <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead>
           <tbody>
@@ -2318,7 +2354,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
   <div class="wrap page-hero">
     <span class="eyebrow">Captures d'écran</span>
     <h1>Tous les écrans, sans retouche.</h1>
-    <p class="lead">Captures réelles de DigiGestion avec une entreprise de démonstration (Atlas Textiles, noms et chiffres fictifs). Cliquez pour agrandir, flèches du clavier pour naviguer.</p>
+    <p class="lead">Captures réelles de DigiGestion avec une entreprise de démonstration (Atlas Distribution, noms et chiffres fictifs). Cliquez pour agrandir, flèches du clavier pour naviguer.</p>
   </div>
   <div class="wrap" style="padding-bottom:80px">
     <div class="filters" role="group" aria-label="Filtrer les captures">
@@ -2518,10 +2554,32 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 </section>
 
 <script>
-/* Base de connaissances DigiGestion 1.32.0 : sert à l'onglet Astuces ET à l'assistant.
+/* Base de connaissances DigiGestion 1.33.0 : sert à l'onglet Astuces ET à l'assistant.
    id, cat, t (titre), k (mots-clés), a (réponse), s (étapes), p (où), img (capture), n (bon à savoir),
    q / ic / b : carte ludique (question courte, icône, 3 étapes courtes). */
 window.DIGI_KB = [
+{id:"as-langue",
+ cat:"Confort & affichage",
+ t:"Mettre DigiGestion en anglais ou en arabe",
+ k:"langue langues arabe anglais francais english arabic traduire traduction العربية droite gauche facture arabe facture anglais",
+ a:"Depuis la 1.33, DigiGestion existe en français, en anglais et en arabe. En arabe, les écrans se lisent de droite à gauche. La langue est propre à chaque ordinateur : deux postes reliés peuvent travailler chacun dans la leur, sur les mêmes données.",
+ s:["Outils › « Paramètres… » › onglet « Affichage ».","« Langue du logiciel » : Français, English ou العربية, puis « Enregistrer ».","Fermez DigiGestion et rouvrez-le.","« Langue des documents imprimés » : à changer seulement si vos factures doivent être dans une autre langue que vos écrans."],
+ p:"Outils › Paramètres › Affichage › Langue du logiciel",
+ n:"Restent en français : le guide (F1), les colonnes des fichiers d'import et l'export comptable. Les noms de vos clients, articles et dépôts ne sont pas traduits.",
+ q:"Votre magasinier préfère l'arabe ?",
+ ic:"i-list",
+ b:["Paramètres › Affichage","Choisissez la langue","Fermez et rouvrez"]},
+{id:"as-fiche-fournisseur",
+ cat:"Fournisseurs",
+ t:"Voir ce que je dois à un fournisseur",
+ k:"fournisseur fiche solde du dois dette releve compte articles achetes prix moyen dernier prix",
+ a:"La fiche fournisseur montre le solde dû aujourd'hui et le résumé de la période sur une ligne. Dessous, vous passez du relevé de compte aux articles achetés.",
+ s:["DigiStock › « Fournisseurs » › onglet « Fiche fournisseur ».","Choisissez le fournisseur en haut.","« Relevé de compte » : achats et règlements avec le solde à chaque ligne. « Articles achetés » : quantité, prix moyen et dernier prix."],
+ p:"DigiStock › Fournisseurs › Fiche fournisseur",
+ n:"« Plus » regroupe les autres actions : modifier le fournisseur, imprimer le relevé…",
+ q:"Combien devez-vous à ce fournisseur ?",
+ ic:"i-users",
+ b:["Fournisseurs › Fiche fournisseur","Le solde dû est en haut","Relevé ou articles achetés"]},
 {id:"as-unites",
  cat:"Stock & articles",
  t:"Vendre à la pièce, au set, au kilo, au litre… : l'unité de chaque article",
@@ -3694,7 +3752,7 @@ if(inp){
 })();
 </script>
 <script>
-/* GUIDE DE DIGIGESTION 1.32.0 pour l'assistant (généré depuis app/guide_texte.py des sources,
+/* GUIDE DE DIGIGESTION 1.33.0 pour l'assistant (généré depuis app/guide_texte.py des sources,
    une fiche par rubrique / sous-rubrique ; cat « Guide », pas de carte). Ne pas modifier à la main. */
 window.DIGI_KB = (window.DIGI_KB || []).concat([
 {id:"guide-1",cat:"Guide",t:"Bienvenue",k:"guide",a:"DigiGestion est un logiciel de gestion des clients et du stock, fait au Maroc, qui fonctionne sans internet sur un ou plusieurs ordinateurs. Il contient deux modules, dans un seul programme : Les deux modules sont reliés : un BL fait dans DigiClient retire la marchandise du stock dans DigiStock ; un bon de retour la remet. Contact et assistance : Aide > Contact et assistance (téléphone et e-mail).",p:"Aide › Guide de DigiGestion (F1)",s:["DigiClient : clients, bons de livraison (BL), paiements, chèques et effets, échéancier, tarifs, devis et bons de commande, chiffre d'affaires, statistiques.", "DigiStock : stock par dépôt ou magasin, mouvements (entrées, sorties, casse), transferts, inventaire, comptage, fournisseurs et achats."]},
@@ -3741,7 +3799,7 @@ window.DIGI_KB = (window.DIGI_KB || []).concat([
 {id:"guide-42",cat:"Guide",t:"Fenêtre Fichier — En bas",k:"guide",a:"Retour à l'accueil, Quitter.",p:"Aide › Guide de DigiGestion (F1)"},
 {id:"guide-43",cat:"Guide",t:"Fenêtre Outils — DigiClient",k:"guide",a:"Données : Contrôle des données…, Recalculer tous les soldes, Journal des modifications…, Clôture de période… (administrateur : verrouille des mois terminés ; chaque mois peut être rouvert seul).",p:"Aide › Guide de DigiGestion (F1)",s:["Articles : Renommer / fusionner un article…, Classer les opérations par activité….", "Réseau et comptes : Synchroniser maintenant…, Postes connectés…, Gestion des comptes… (administrateur), Modifier l'adresse du poste….", "Comptabilité : Mode comptable… (administrateur), Export comptable du mois….", "Scan : Scan par téléphone….", "Bouton Paramètres… en bas."]},
 {id:"guide-44",cat:"Guide",t:"Fenêtre Outils — DigiStock",k:"guide",a:"Articles : Gérer les articles…, Imprimer des étiquettes code-barres… (planche A4 de 24 étiquettes, PDF), Renommer / fusionner un article…, Articles de la liste absents du stock….",p:"Aide › Guide de DigiGestion (F1)",s:["Dépôts et pertes : Gérer les dépôts…, Bilan des pertes (Casse/Perte)….", "Réseau et comptes : comme DigiClient.", "Bouton Paramètres… en bas."]},
-{id:"guide-45",cat:"Guide",t:"Paramètres",k:"guide",a:"Outils > Paramètres… Onglets :",p:"Aide › Guide de DigiGestion (F1)",s:["Entreprise (administrateur) : nom, logo, TVA, pied de page des documents (RC, IF, ICE, adresse, téléphone), logo imprimé ou non.", "Listes : commerciaux, activités, types de livraison, articles (un par ligne).", "Affichage : thème clair / sombre / comme Windows, taille du texte, unité de travail (mètre ou quantité), apparence de l'écran de bienvenue (logo, fond).", "Réseau (administrateur) : poste principal ou secondaire, adresse à saisir sur les autres postes.", "Sauvegarde : état des sauvegardes (pastilles vertes / rouges), copie automatique sur clé USB et sur Google Drive.", "Un employé voit Listes, Affichage et Sauvegarde ; un compte en lecture seule : Affichage et Sauvegarde."]},
+{id:"guide-45",cat:"Guide",t:"Paramètres",k:"guide",a:"Outils > Paramètres… Onglets :",p:"Aide › Guide de DigiGestion (F1)",s:["Entreprise (administrateur) : nom, logo, TVA, pied de page des documents (RC, IF, ICE, adresse, téléphone), logo imprimé ou non.", "Listes : commerciaux, activités, types de livraison, articles (un par ligne).", "Affichage : thème clair / sombre / comme Windows, taille du texte, langue du logiciel (français, anglais ou arabe : propre à chaque ordinateur, au prochain démarrage), langue des documents imprimés, apparence de l'écran de bienvenue (logo, fond).", "Réseau (administrateur) : poste principal ou secondaire, adresse à saisir sur les autres postes.", "Sauvegarde : état des sauvegardes (pastilles vertes / rouges), copie automatique sur clé USB et sur Google Drive.", "Un employé voit Listes, Affichage et Sauvegarde ; un compte en lecture seule : Affichage et Sauvegarde."]},
 {id:"guide-46",cat:"Guide",t:"Sauvegardes",k:"guide",a:"Automatique : une sauvegarde chaque matin (30 gardées) et une à chaque fermeture. DigiClient et DigiStock sont toujours sauvegardés ensemble.",p:"Aide › Guide de DigiGestion (F1)",s:["Clé USB : réglée dans Paramètres > Sauvegarde ; la copie se fait toute seule dès que la clé est branchée (vérifié chaque minute), tous les 7 jours par défaut.", "Google Drive : installer « Google Drive pour ordinateur », puis Paramètres > Sauvegarde > « Choisir le dossier dans Google Drive… ». Copie tous les jours par défaut, 30 copies gardées.", "Où sont les données : C:\\ProgramData\\Digi (dossier caché : le taper dans la barre d'adresse de l'Explorateur). Les mises à jour et la désinstallation n'y touchent jamais."]},
 {id:"guide-47",cat:"Guide",t:"Plusieurs ordinateurs (réseau)",k:"guide",a:"Un poste principal garde les données ; les autres postes (secondaires) s'y connectent par le réseau local (port 8091) ou par Tailscale entre deux réseaux différents.",p:"Aide › Guide de DigiGestion (F1)",s:["Synchronisation automatique toutes les 15 secondes. En bas : « ● Connecté au poste principal — à jour (heure) ».", "Poste principal éteint : un secondaire s'ouvre quand même (hors ligne) pour un compte déjà connecté sur ce poste dans les 30 derniers jours ; tout est envoyé au retour.", "Comptes : Outils > Gestion des comptes… (administrateur) : rôle (Administrateur, Employé, Lecture seule) et pages autorisées. « Modifier les accès… ».", "Mot de passe oublié : un employé → l'administrateur clique « Réinitialiser le mot de passe » ; l'administrateur → « Mot de passe oublié ? » sur l'écran de connexion, avec le numéro de secours.", "Toujours mettre à jour le poste principal en premier."]},
 {id:"guide-48",cat:"Guide",t:"Scan par téléphone",k:"guide",a:"Le téléphone sert de scanner pour les chèques, effets et BL. Le document arrive dans DigiClient : l'image à gauche, les champs remplis à droite. Rien n'est enregistré sans « Valider ».",p:"Aide › Guide de DigiGestion (F1)",s:["En orange : ce qui est à vérifier. Le client proposé est toujours expliqué ; s'il est inconnu, il faut le choisir.", "Mise en route (administrateur, une fois) : Outils > Scan par téléphone…, coller la clé DigiGestion, « Enregistrer », viser le QR code avec le téléphone, puis l'ajouter à l'écran d'accueil (icône « Digi Scan »).", "Scanner : fiche client > « Scanner », ou directement depuis le téléphone (choix du client possible sur le téléphone).", "Coût des scans : en bas de la fenêtre Scan par téléphone (aujourd'hui, ce mois, depuis le début, « Voir le détail… »).", "Le scan a besoin d'internet ; sans connexion, la saisie à la main marche toujours.", "Consultation sur le téléphone (lecture seule) : dans la page « Digi Scan », bouton « Consultation » en haut à droite. Trois onglets : Accueil (le tableau de bord), Clients (recherche, puis la fiche du client : solde, instance, total impayé, opérations de l'année, les plus récentes en haut ; toucher une opération pour le détail) et Opérations (les opérations d'un jour, tous clients, avec les totaux).", "La consultation montre une copie envoyée par le PC à chaque ouverture de la page, puis toutes les 10 minutes (bouton ↻ pour la redemander). Le téléphone garde la dernière copie : on la consulte même quand le PC est éteint (« Copie du … · PC éteint »). Rien n'est gardé en ligne et rien ne se modifie depuis le téléphone.", "Pour couper la consultation : Outils > Scan par téléphone…, décocher « Consultation sur le téléphone »."]},
@@ -3958,11 +4016,11 @@ function intents(n){
   if(/\b(essai|essayer|tester|test|demo|demonstration|commencer|demarrer|acheter|commander|souscrire|interesse)\b/.test(n) && !/\b(scan|scanner|imprimante|impression|cheque|cheques|bl|article|client|facture|factures|numero|numeros|numerotation|comptable|compta)\b/.test(n)) return "<p>L'essai est <b>gratuit pendant 7 jours</b>, avec toutes les fonctions et vos vraies données. Si vous continuez, vous gardez tout, rien à ressaisir.</p><ol><li>Téléchargez l'installateur sur un PC Windows.</li><li>Envoyez le code machine affiché par WhatsApp.</li><li>Vous recevez votre fichier de licence et c'est parti.</li></ol><p>Vous êtes sur téléphone ? Écrivez-nous : on vous envoie le lien et on vous aide à installer.</p>"+waLink(WA_ESSAI,"Demander l'essai sur WhatsApp");
   /* 1.26.0 : comptabilité — question générale ; les questions précises passent par la base (as-export-comptable, as-ice…) */
   if(/\b(comptable|comptables|comptabilite|compta|cgnc|plan comptable|fiduciaire|expert comptable|bilan comptable)\b/.test(n) && !/\b(ice|if|identifiant|achat|achats|ht|ttc|tva|compte|comptes|numero|numeros|numerotation|suite|supprimer|supprime|modifier|bloque|grise|sage|importer|import|importe|importation|logiciel du|son logiciel|lire|comprendre|debit|credit|journal|onglet|activer|desactiver|mode|cloture|cloturer|perte|pertes|inventaire|stock)\b/.test(n)) return "<p><b>Oui, DigiGestion est fait pour travailler avec votre comptable.</b> Chaque mois, Outils › « Export comptable du mois… » crée un fichier Excel au <b>plan comptable marocain (CGNC)</b> : ventes (chaque BL = une facture, HT + TVA), encaissements (chèques, effets, espèces, virements, impayés), achats et paiements fournisseurs, valeur du stock. Une ligne par écriture avec le compte, le client ou fournisseur, son <b>ICE</b>, le débit et le crédit.</p><p>Le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel (Sage ou un autre). Il faut d'abord activer le <b>mode comptable</b> : numéros de factures donnés par Digi, sans trou ni doublon. Inclus dans toutes les licences.</p><p class=\"ai-alt\"><button type=\"button\" class=\"linklike\" data-ask-id=\"as-export-comptable\">Faire l'export du mois</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-mode-comptable\">Activer le mode comptable</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-compta-logiciel\">Importer dans le logiciel du comptable</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-ice\">Mettre l'ICE des clients</button></p>";
-  if(/\b(sage|soft|odoo|logiciel actuel|deja un logiciel|autre logiciel|ancien logiciel|changer de logiciel|excel|cahier|carnet|papier)\b/.test(n) && !/\b(import|importer|export|exporter|fichier|modele|colonne|ctrl|comptable|comptables|comptabilite|compta|fiduciaire)\b/.test(n)) return "<p>Beaucoup de nos clients partaient d'un cahier, d'Excel ou d'un autre logiciel. DigiGestion reprend vos clients, leurs soldes, vos échéances et votre stock <b>depuis votre fichier Excel ou l'export de votre logiciel, tel quel</b> : rien à ressaisir à la main.</p><p>Un de nos premiers clients avait déjà un logiciel de gestion : il a utilisé les deux en parallèle pendant un mois, puis il a gardé uniquement DigiGestion. Faites le même test avec l'essai gratuit de 7 jours.</p>"+waLink("Bonjour, j'utilise actuellement : … Je voudrais comparer avec DigiGestion.","Comparer avec mon outil actuel")+" <button type=\"button\" class=\"linklike\" data-goto-page=\"guide\">Voir le guide des imports →</button>";
+  if(/\b(sage|soft|odoo|logiciel actuel|deja un logiciel|autre logiciel|ancien logiciel|changer de logiciel|excel|cahier|carnet|papier)\b/.test(n) && !/\b(import|importer|export|exporter|fichier|modele|colonne|ctrl|comptable|comptables|comptabilite|compta|fiduciaire)\b/.test(n)) return "<p>Beaucoup de nos clients partaient d'Excel ou d'un autre logiciel. DigiGestion reprend vos clients, leurs soldes, vos échéances et votre stock <b>depuis votre fichier Excel ou l'export de votre logiciel, tel quel</b> : rien à ressaisir à la main.</p><p>Un de nos premiers clients avait déjà un logiciel de gestion : il a utilisé les deux en parallèle pendant un mois, puis il a gardé uniquement DigiGestion. Faites le même test avec l'essai gratuit de 7 jours.</p>"+waLink("Bonjour, j'utilise actuellement : … Je voudrais comparer avec DigiGestion.","Comparer avec mon outil actuel")+" <button type=\"button\" class=\"linklike\" data-goto-page=\"guide\">Voir le guide des imports →</button>";
   if(/\b(adapte|convient|metier|activite|secteur|commerce|grossiste|negociant|fabricant|distributeur|quincaillerie|textile|tissu|alimentaire|materiaux|pharmacie|boutique|magasin de detail|epicerie)\b/.test(n) && /\b(pour|adapte|convient|marche|utiliser|est ce|bon pour)\b/.test(n)) return "<p>DigiGestion est pensé pour les entreprises qui <b>livrent des clients avec des bons de livraison</b> et sont payées en chèques, effets, virements ou espèces : grossistes, négociants, distributeurs et fabricants. Il gère aussi le stock par dépôt, au mètre, à la pièce, au kilo, au set ou dans l'unité de votre choix.</p><p>Dites-nous votre activité : on vous dit franchement si DigiGestion vous convient.</p>"+waLink("Bonjour, mon activité : … Est-ce que DigiGestion me convient ?","Décrire mon activité sur WhatsApp");
   if(/\b(formation|former|apprendre|accompagnement|accompagner|aide a l installation|installer chez|difficile|complique|facile)\b/.test(n)) return "<p>DigiGestion est fait pour être pris en main vite : les écrans sont en français, avec les mots du métier (BL, chèque, effet, instance). L'onglet <b>Aide</b> de ce site répond à plus de 60 situations, et l'assistance répond directement sur WhatsApp, y compris pour l'installation et l'import de vos fichiers.</p>"+waLink("Bonjour, j'aimerais de l'aide pour démarrer avec DigiGestion.","Demander de l'aide");
   if(/\b(telecharger|telechargement|installer|installation|installateur|download)\b/.test(n) && !/\b(poste|deuxieme|plusieurs|autre pc|secondaire|google|version|mise a jour|maj|maintenant|fermeture)\b/.test(n)) return "Téléchargez l'installateur ici : <a href=\""+DL+"\" target=\"_blank\" rel=\"noopener\">Télécharger DigiGestion pour Windows</a>. Double-clic, Suivant, Terminer. Au premier lancement, envoyez le code machine affiché à l'éditeur ("+CONTACT_HTML+") pour recevoir votre licence.";
-  if(/\b(nouveau|nouveaute|nouveautes|quoi de neuf|derniere version)\b/.test(n) && !/\b(client|article|bon|devis|compte|paiement|operation)\b/.test(n)) return "Dernières nouveautés de DigiGestion (version 1.32) : <b>toutes les unités de vente</b> (pièce, set, kilo, litre, carton… ou la vôtre) et <b>les pièces défectueuses à part</b>, dans le même dépôt. En 1.31 : <b>des visites guidées dans la démonstration</b> (« Que voulez-vous apprendre ? » : bons de livraison, chèques, clients, prix, stock, devis ; rejouables autant de fois qu'on veut). En 1.30 : <b>essayer avec des données d'exemple</b> (bouton de la fenêtre de licence : entreprise fictive déjà remplie, sans licence, effacée à la fermeture), <b>reprendre les données d'un autre logiciel ou d'un fichier Excel</b> (Fichier › Importer : votre fichier tel quel, les colonnes sont proposées) et <b>passage à 2027</b> (impayés et chèques de 2026 rappelés sous le report de chaque fiche). En 1.29 : <b>vos clients sur le téléphone</b> (dans la page Digi Scan, bouton « Consultation » : tableau de bord, fiche de chaque client avec solde et impayés, opérations du jour ; lecture seule, consultable même PC éteint). En 1.28 : <b>acheter un article qui n'existe pas encore</b> (DigiStock › Fournisseurs › Achats › « Acheter un nouvel article… » : fiche complète, activité, prix, quantité par dépôt, créé partout), <b>numéro de chèque puis Entrée</b> dans « Nouvelle opération » pour tout remplir, et un <b>affichage qui se recale seul après la veille</b>. En 1.27 : menus Fichier et Outils rangés par thème, guide complet (F1). En 1.26 : <b>export comptable du mois</b> pour votre comptable (plan comptable marocain, ventes, encaissements, achats, stock), <b>mode comptable</b> (numéros de factures sans trou ni doublon, BL annulé au lieu de supprimé) et <b>ICE / IF</b> sur les fiches clients, fournisseurs et sur la facture. Avant : scan des chèques, effets et BL avec le téléphone, mises à jour automatiques (« Installer maintenant » ou « À la fermeture »), BL annulé qui garde son numéro, clôture des mois, onglet Informations (clients à relancer, stock qui dort, marge), « En attente et sans suite », représenter un chèque impayé, total impayé dans la fiche client, export Excel de tous les tableaux, BL imprimé sans les prix, saisie directe dans les cases 0,00 et taille du texte réglable. Si vous avez une version plus ancienne que la 1.24 : lancez l'installateur une dernière fois à la main, sur le poste principal d'abord ; ensuite les mises à jour se font toutes seules.";
+  if(/\b(nouveau|nouveaute|nouveautes|quoi de neuf|derniere version)\b/.test(n) && !/\b(client|article|bon|devis|compte|paiement|operation)\b/.test(n)) return "Dernières nouveautés de DigiGestion (version 1.33) : <b>le logiciel en français, en anglais ou en arabe</b> (Outils › Paramètres › Affichage), l'unité de chaque ligne qui suit son article, et une fiche fournisseur plus simple. En 1.32 : <b>toutes les unités de vente</b> (pièce, set, kilo, litre, carton… ou la vôtre) et <b>les pièces défectueuses à part</b>, dans le même dépôt. En 1.31 : <b>des visites guidées dans la démonstration</b> (« Que voulez-vous apprendre ? » : bons de livraison, chèques, clients, prix, stock, devis ; rejouables autant de fois qu'on veut). En 1.30 : <b>essayer avec des données d'exemple</b> (bouton de la fenêtre de licence : entreprise fictive déjà remplie, sans licence, effacée à la fermeture), <b>reprendre les données d'un autre logiciel ou d'un fichier Excel</b> (Fichier › Importer : votre fichier tel quel, les colonnes sont proposées) et <b>passage à 2027</b> (impayés et chèques de 2026 rappelés sous le report de chaque fiche). En 1.29 : <b>vos clients sur le téléphone</b> (dans la page Digi Scan, bouton « Consultation » : tableau de bord, fiche de chaque client avec solde et impayés, opérations du jour ; lecture seule, consultable même PC éteint). En 1.28 : <b>acheter un article qui n'existe pas encore</b> (DigiStock › Fournisseurs › Achats › « Acheter un nouvel article… » : fiche complète, activité, prix, quantité par dépôt, créé partout), <b>numéro de chèque puis Entrée</b> dans « Nouvelle opération » pour tout remplir, et un <b>affichage qui se recale seul après la veille</b>. En 1.27 : menus Fichier et Outils rangés par thème, guide complet (F1). En 1.26 : <b>export comptable du mois</b> pour votre comptable (plan comptable marocain, ventes, encaissements, achats, stock), <b>mode comptable</b> (numéros de factures sans trou ni doublon, BL annulé au lieu de supprimé) et <b>ICE / IF</b> sur les fiches clients, fournisseurs et sur la facture. Avant : scan des chèques, effets et BL avec le téléphone, mises à jour automatiques (« Installer maintenant » ou « À la fermeture »), BL annulé qui garde son numéro, clôture des mois, onglet Informations (clients à relancer, stock qui dort, marge), « En attente et sans suite », représenter un chèque impayé, total impayé dans la fiche client, export Excel de tous les tableaux, BL imprimé sans les prix, saisie directe dans les cases 0,00 et taille du texte réglable. Si vous avez une version plus ancienne que la 1.24 : lancez l'installateur une dernière fois à la main, sur le poste principal d'abord ; ensuite les mises à jour se font toutes seules.";
   if(/\b(parler|appeler|contacter|joindre|humain|quelqu un|whatsapp|telephone|numero|email|mail)\b/.test(n) && !/\b(numero (de |du |d )?(bl|cheque|secours|machine|facture|factures|compte|ice))\b/.test(n) && !/\b(grise|bloque|comptable|ice)\b/.test(n) && !/\b(scan|scanner|scanne|photo|photographier|qr|camera|digi scan)\b/.test(n)) return "Vous pouvez joindre l'éditeur directement : "+CONTACT_HTML+".";
   return null;
 }
@@ -4172,7 +4230,7 @@ var TOUR = [
   {id:"dc_articles", ic:"i-box", t:"Articles", p:"Tous vos articles sur une ligne : catégorie, stock de chaque dépôt, prix de base, prix spéciaux, seuil, prix de revient, code-barres. Ruptures en rouge, sous le seuil en orange."},
   {id:"dc_tarifs", ic:"i-tag", t:"Tarifs", p:"Prix de base de chaque article et prix spécial par client, proposés automatiquement dans les bons de livraison et les devis."},
   {mod:"DigiStock"},
-  {id:"ds_stock", ic:"i-box", t:"Stock", p:"Quantité de chaque article dans chaque dépôt. Scannez un code-barres dans la recherche pour trouver l'article."},
+  {id:"ds_stock", ic:"i-box", t:"Stock", p:"Quantité de chaque article dans chaque dépôt, dans son unité, et pièces défectueuses à part. Scannez un code-barres dans la recherche pour trouver l'article."},
   {id:"ds_articles", ic:"i-list", t:"Articles", p:"La même page Articles que dans DigiClient : stock par dépôt, seuil, prix de revient, code-barres. On modifie ici, ça change partout."},
   {id:"ds_mouvements", ic:"i-swap", t:"Mouvements", p:"Entrées, sorties, casse et pertes, avec filtres article, dépôt et période. Les sorties des livraisons arrivent seules."},
   {id:"ds_transferts", ic:"i-truck", t:"Transferts", p:"Déplacer de la marchandise d'un dépôt à un autre en une seule saisie, avec un numéro T-…"},
@@ -4245,13 +4303,22 @@ var GAL = [
   ["ds_fournisseurs","ds","Fournisseurs","Achats, réglé, dû, chèques à débiter."],
   ["ds_four_achats","ds","Achats","Un article ou une facture complète de plusieurs articles."],
   ["ds_four_reglements","ds","Règlements fournisseurs","Espèces, chèque, effet, virement ; « Marquer débité »."],
-  ["ds_four_fiche","ds","Fiche fournisseur","Relevé de compte ligne par ligne et articles achetés."],
+  ["ds_four_fiche","ds","Fiche fournisseur","Ce que vous devez en une ligne, puis le relevé de compte."],
+  ["ds_four_fiche_articles","ds","Articles achetés à un fournisseur","Quantité, montant, prix moyen et dernier prix."],
+  ["dlg_defectueux","ds","Pièces défectueuses","Mettre à part, réparer ou sortir, sans changer de dépôt."],
   ["ds_four_ca","ds","Achats par fournisseur","Par mois, total, part de chaque fournisseur."],
   ["dlg_achat_multiple","ds","Facture fournisseur","Plusieurs articles et le règlement du jour en une fois."],
   ["dlg_etiquettes","ds","Étiquettes code-barres","Choisissez les articles et le nombre d'étiquettes."],
   ["dlg_pertes","ds","Bilan des pertes","Casse et pertes valorisées, pour le comptable."],
   ["dlg_articles","ds","Articles","Unité, seuil, code-barres, archivage."],
   ["dlg_sauvegarde_drive","dlg","Sauvegarde sur Google Drive","Clé USB et Google Drive : copies automatiques et vérifiées."],
+  ["dlg_langue","dlg","Langue","Langue du logiciel et langue des documents imprimés."],
+  ["dlg_choix_langue","dlg","Premier lancement","La langue est demandée avant tout le reste."],
+  ["ar_dc_accueil","dlg","Accueil en arabe","Les écrans se lisent de droite à gauche."],
+  ["ar_dc_fiche","dlg","Fiche client en arabe","Les noms des clients et des articles ne changent pas."],
+  ["en_dc_fiche","dlg","Fiche client en anglais","La même fiche, sur un autre poste."],
+  ["dlg_visites","dlg","Visites guidées","Dans la démonstration : la visite montre où cliquer."],
+  ["dlg_guide","dlg","Guide intégré (F1)","Chaque écran et chaque bouton expliqués, avec une recherche."],
   ["dlg_parametres","dlg","Paramètres","Entreprise, logo, Listes, Affichage, Réseau, Sauvegarde."],
   ["dlg_journal","dlg","Journal des modifications","Qui a fait quoi, et quand."],
   ["dlg_controle","dlg","Contrôle des données","Les incohérences repérées avant qu'elles coûtent cher."],
@@ -4261,11 +4328,14 @@ var GAL = [
   ["dlg_licence","dlg","Licence","Code machine à envoyer, licence à charger."],
   ["doc_bl","doc","Bon de livraison imprimé","Nouveau gabarit : bandeau, cadre client, totaux, signatures."],
   ["doc_facture","doc","Facture","HT, TVA, TTC et montant en toutes lettres."],
+  ["ar_doc_facture","doc","Facture en arabe","Montant en lettres compris."],
+  ["en_doc_facture","doc","Facture en anglais","Pour un client étranger, sans changer vos écrans."],
+  ["doc_inventaire","doc","Inventaire imprimé","Valeur du stock, total par unité, défectueux à part."],
   ["doc_bc","doc","Bon de commande imprimé","Livraison prévue, montant en lettres, cases de signature."],
   ["doc_devis","doc","Devis imprimé","Validité, total HT / TVA / TTC, bon pour accord."],
   ["doc_etiquettes","doc","Étiquettes code-barres","Planche A4 de 24 étiquettes (3 × 8), nom et code."]
 ];
-NO_DARK.doc_bl=NO_DARK.doc_facture=NO_DARK.doc_bc=NO_DARK.doc_devis=NO_DARK.doc_etiquettes=1;
+NO_DARK.ar_dc_accueil=NO_DARK.ar_dc_fiche=NO_DARK.en_dc_fiche=NO_DARK.ar_doc_facture=NO_DARK.en_doc_facture=NO_DARK.doc_inventaire=NO_DARK.doc_bl=NO_DARK.doc_facture=NO_DARK.doc_bc=NO_DARK.doc_devis=NO_DARK.doc_etiquettes=1;
 (function(){
   var g=$("#gallery");
   GAL.forEach(function(it){
@@ -4279,6 +4349,17 @@ NO_DARK.doc_bl=NO_DARK.doc_facture=NO_DARK.doc_bc=NO_DARK.doc_devis=NO_DARK.doc_
     $$("figure",g).forEach(function(f){ f.classList.toggle("hide", c!=="all" && f.dataset.cat!==c); });
   }); });
 })();
+
+/* ------------------- Trois langues (1.33.0) ------------------- */
+$$("[data-langue]").forEach(function(b){ b.addEventListener("click", function(){
+  var l=b.getAttribute("data-langue"), p=l==="fr" ? "" : l+"_", nom={fr:"français",en:"anglais",ar:"arabe"}[l], e=$("#langueEcran"), d=$("#langueFacture");
+  $$("[data-langue]").forEach(function(x){ x.setAttribute("aria-pressed", x===b ? "true":"false"); });
+  e.src="img/"+p+"dc_accueil.webp"; e.alt="Tableau de bord de DigiGestion en "+nom;
+  d.src="img/"+p+"doc_facture.webp"; d.alt="Facture DigiGestion en "+nom;
+}); });
+$$("[data-vers]").forEach(function(a){ a.addEventListener("click", function(ev){
+  var c=document.getElementById(a.getAttribute("data-vers")); if(c){ ev.preventDefault(); c.scrollIntoView({behavior:"smooth"}); }
+}); });
 
 /* ------------------- Informations : trois sous-onglets ------------------- */
 $$("[data-info-tab]").forEach(function(b){ b.addEventListener("click", function(){
