@@ -1,4 +1,13 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%231fb5b8%22/%3E%3Cstop offset=%221%22 stop-color=%22%2300708f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2238%22 fill=%22white%22 text-anchor=%22middle%22%3ED%3C/text%3E%3C/svg%3E">
+<script>
+/* Langue du site : fr (défaut), en, ary (darija). Même page, seuls les textes changent (langue/*.json). */
+(function(){var l="fr";try{var q=(location.search.match(/[?&]lang=(fr|en|ary)\b/)||[])[1];if(q){localStorage.setItem("digi-langue",q);history.replaceState(null,"",location.pathname+location.hash);}l=q||localStorage.getItem("digi-langue")||"fr";}catch(e){}
+if(!/^(en|ary)$/.test(l))l="fr";window.DIGI_LANG=l;if(l==="fr")return;var h=document.documentElement;h.lang=l;if(l==="ary")h.dir="rtl";h.classList.add("tr-wait");setTimeout(function(){h.classList.remove("tr-wait");},3000);
+window.DIGI_DICT=fetch("langue/"+l+".json").then(function(r){if(!r.ok)throw 0;return r.json();});})();
+</script>
+<style>.tr-wait body{visibility:hidden}[lang=ary] body,[lang=ary] h1,[lang=ary] h2,[lang=ary] h3,[lang=ary] h4,[lang=ary] h5,[lang=ary] button,[lang=ary] input,[lang=ary] textarea,[lang=ary] select{font-family:Cairo,Tahoma,sans-serif;letter-spacing:0}
+.lang-btn{border:1px solid currentColor;border-radius:999px;background:none;padding:7px 11px;font:700 14px/1.2 Figtree,Cairo,Tahoma,sans-serif;color:inherit;cursor:pointer;white-space:nowrap}.tabs .lang-btn{display:none}
+@media (max-width:480px){header.nav .lang-btn+.lang-btn{display:none}header.nav .wrap{gap:8px}.tabs .lang-btn{display:inline-block;margin:8px 12px}header.nav .lang-btn{padding:6px 7px;font-size:12px}.tabs .lang-btn+.lang-btn{display:inline-block!important}}</style>
 <title>DigiGestion : logiciel de gestion clients et stock au Maroc</title>
 <meta name="description" content="Logiciel de gestion pour entreprises au Maroc : clients, bons de livraison, chèques, factures et stock par dépôt. Marche sans internet. Essai gratuit 1 mois.">
 <meta name="theme-color" content="#06232c">
@@ -935,8 +944,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <a href="#tarifs">Tarifs</a>
       <a href="#astuces" data-also="guide simulateurs multiposte">Aide</a>
       <a href="#contact">Contact</a>
+      <button class="lang-btn" type="button" data-lang="ary" lang="ary">الدارجة</button><button class="lang-btn" type="button" data-lang="en" lang="en">EN</button>
     </nav>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème"><svg><use href="#i-moon"/></svg></button>
+    <button class="lang-btn" type="button" data-lang="ary" lang="ary">الدارجة</button><button class="lang-btn" type="button" data-lang="en" lang="en">EN</button>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème"><svg><use href="#i-moon"/></svg></button>
     <a class="btn btn-primary nav-cta dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener"><svg><use href="#i-dl"/></svg>Télécharger</a>
     <button class="icon-btn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="tabs"><svg><use href="#i-menu"/></svg></button>
   </div>
@@ -4126,7 +4137,8 @@ if(window.matchMedia){ matchMedia("(prefers-color-scheme: dark)").addEventListen
 /* ---------------- Captures : clair / sombre du logiciel ---------------- */
 var shotTheme = isDark() ? "dark" : "light";
 var NO_DARK = {doc_export_comptable:1};   // fichier Excel : pas de version sombre
-function shotSrc(name){ return "img/"+name+(shotTheme==="dark" && !NO_DARK[name] ? "_dark" : "")+".webp"; }
+var SHOT_LANG=({en:{dc_accueil:"en_dc_accueil",dc_fiche:"en_dc_fiche",doc_facture:"en_doc_facture",ds_inventaire:"en_ds_inventaire"},ary:{dc_accueil:"ar_dc_accueil",dc_fiche:"ar_dc_fiche",doc_facture:"ar_doc_facture"}})[window.DIGI_LANG]||{};
+function shotSrc(name){ if(SHOT_LANG[name]) return "img/"+SHOT_LANG[name]+".webp"; return "img/"+name+(shotTheme==="dark" && !NO_DARK[name] ? "_dark" : "")+".webp"; }
 function setShotTheme(t){
   shotTheme = t;
   $$("img[data-shot]").forEach(function(img){ img.src = shotSrc(img.getAttribute("data-shot")); });
@@ -4677,7 +4689,7 @@ $$(".copy").forEach(function(b){ b.addEventListener("click", function(){
   if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(v).then(ok, function(){ fallbackSel(b); }); } else fallbackSel(b);
 }); });
 function fallbackSel(b){ var el=b.closest(".ccard").querySelector(".val"); var r=document.createRange(); r.selectNodeContents(el); var s=getSelection(); s.removeAllRanges(); s.addRange(r); toast("Sélectionné : faites Ctrl+C"); }
-$$(".wa-plan").forEach(function(a){ a.addEventListener("click", function(){ var p=a.getAttribute("data-plan"); var s=$("#cfSubject"); $$("option",s).forEach(function(o){ if(o.textContent===p) s.value=p; }); }); });
+$$(".wa-plan").forEach(function(a){ a.addEventListener("click", function(){ var p=a.getAttribute("data-plan"); var s=$("#cfSubject"); $$("option",s).forEach(function(o){ if(o.value===p) s.value=p; }); }); });
 var via="wa";
 $$("#cf button[type=submit]").forEach(function(b){ b.addEventListener("click", function(){ via=b.getAttribute("data-via"); }); });
 $("#cf").addEventListener("submit", function(e){
@@ -4695,6 +4707,40 @@ $("#cf").addEventListener("submit", function(e){
 /* ------------------------- Démarrage ------------------------- */
 setShotTheme(shotTheme);
 route();
+})();
+</script>
+<script>
+(function(){
+var L=window.DIGI_LANG||"fr";
+document.querySelectorAll(".lang-btn").forEach(function(b){
+  if(b.dataset.lang===L){ b.dataset.lang="fr"; b.lang="fr"; b.textContent="FR"; }
+  b.addEventListener("click",function(){ try{localStorage.setItem("digi-langue",b.dataset.lang);}catch(e){} location.href=location.pathname+"?lang="+b.dataset.lang+location.hash; if(location.hash) location.reload(); });
+});
+if(L==="fr"||!window.DIGI_DICT) return;
+if(L==="ary"){ var f=document.createElement("link"); f.rel="stylesheet"; f.href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"; document.head.appendChild(f); }
+document.querySelectorAll("option").forEach(function(o){ if(!o.hasAttribute("value")) o.value=o.textContent.trim(); });
+var EN=L==="en", RX=[
+ [/^(\d+) en attente$/, EN?"$1 pending":"$1 كيتسناو"],
+ [/^soit (\S+) journées? de travail(.*)$/, EN?"that is $1 working day(s)":"يعني $1 يوم ديال الخدمة"],
+ [/^BL lié : (.*)$/, EN?"Linked note: $1":"البون المربوط: $1"]];
+window.DIGI_DICT.then(function(D){
+  function t(s){ var k=s.trim().replace(/\s+/g," "); if(!k) return null; if(Object.prototype.hasOwnProperty.call(D,k)) return D[k];
+    for(var i=0;i<RX.length;i++) if(RX[i][0].test(k)) return k.replace(RX[i][0],RX[i][1]); return null; }
+  /* Darija : un numéro ou un montant avec des espaces doit rester dans le bon sens. */
+  function ltr(s){ return EN||s.indexOf("\u2066")>=0 ? s : s.replace(/[+−-]?\d[\d.,]*(?:[ \u00a0\u202f]\d[\d.,]*)+(?:[ \u00a0]DH)?|\d[\d.,]*[ \u00a0]DH/g,"\u2066$&\u2069"); }
+  function skip(p){ if(!p||p.closest("script,style,code,[data-langue],.lang-btn,#aiLog")) return true; return false; }
+  function node(n){ var p=n.parentElement; if(skip(p)) return; var s=n.nodeValue, r=t(s); if(r===null){ var z=ltr(s); if(z!==s) n.nodeValue=z; return; } var k=s.trim();
+    /* Guide des imports : les noms de colonnes restent en français, le logiciel les attend ainsi. */
+    if(k.length<18 && p.closest("[data-page=guide] table") && !/^(Colonne|À écrire|Aussi accepté|obligatoire|vide|avec accent)$/.test(k)) return;
+    n.nodeValue=ltr(s.match(/^\s*/)[0]+r+s.match(/\s*$/)[0]); }
+  function walk(e){ if(e.nodeType===3){ node(e); return; } if(e.nodeType!==1) return;
+    var w=document.createTreeWalker(e,4), a=[], n; while(n=w.nextNode()) a.push(n); a.forEach(node);
+    [e].concat([].slice.call(e.querySelectorAll("[placeholder],[aria-label],[title]"))).forEach(function(x){ if(!x.getAttribute) return; ["placeholder","aria-label","title"].forEach(function(k){ var v=x.getAttribute(k), r=v&&t(v); if(r) x.setAttribute(k,r); }); }); }
+  walk(document.body);
+  var T=EN?"DigiGestion: customer and stock management software":"DigiGestion: برنامج تسيير الكليان و السطوك", mt=function(){ if(document.title!==T) document.title=T; }; mt(); addEventListener("hashchange",function(){ setTimeout(mt,0); });
+  var o=new MutationObserver(function(m){ m.forEach(function(x){ if(x.type==="characterData") node(x.target); else [].forEach.call(x.addedNodes,walk); }); });
+  o.observe(document.body,{childList:true,subtree:true,characterData:true});
+}).catch(function(){}).then(function(){ document.documentElement.classList.remove("tr-wait"); });
 })();
 </script>
 </body></html>
