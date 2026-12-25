@@ -84,8 +84,6 @@ button{font:inherit;color:inherit}
 .btn svg{width:20px;height:20px;flex:none}
 .btn-primary{background:linear-gradient(135deg,var(--aqua),#0a8aa3);color:#04161c;box-shadow:0 10px 30px -10px rgba(31,181,184,.75)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px rgba(31,181,184,.9)}
-.nav-lang{border:1px solid currentColor;border-radius:999px;padding:7px 11px;font-size:14px;font-weight:700;line-height:1.2;color:inherit;text-decoration:none;white-space:nowrap}@media (max-width:480px){.nav-lang{padding:6px 7px;font-size:12px}.nav-lang[lang=en]{display:none}header.nav .wrap{gap:8px}}
-.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.quick a{border:1px solid rgba(127,200,205,.5);border-radius:999px;padding:9px 15px;font-size:15px;color:inherit;text-decoration:none}.quick a:hover,.quick a:focus-visible{background:rgba(127,200,205,.18)}.quick .q-main{background:#f3c06b;border-color:#f3c06b;color:#04161c;font-weight:700}
 .btn-ghost{background:transparent;color:inherit;border-color:currentColor}
 .btn-ghost:hover{transform:translateY(-2px);background:rgba(127,200,205,.12)}
 .btn-solid{background:var(--teal-strong);color:var(--paper)}
@@ -742,7 +740,7 @@ table.bl.bc{min-width:560px}
 
 /* ---------- Pied ---------- */
 footer{border-top:1px solid var(--line);margin-top:20px;padding-block:40px 30px;color:var(--ink-2);font-size:14.5px}
-footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:24px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
 footer h5{font:700 13px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 12px}
 footer a{color:var(--ink-2);display:block;padding:3px 0}
 footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:var(--ink-3);font-size:13.5px}
@@ -938,8 +936,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <a href="#astuces" data-also="guide simulateurs multiposte">Aide</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="nav-lang" href="/darija/" lang="ary">الدارجة</a><a class="nav-lang" href="/en/" lang="en" aria-label="English">EN</a>
-    <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème"><svg><use href="#i-moon"/></svg></button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème"><svg><use href="#i-moon"/></svg></button>
     <a class="btn btn-primary nav-cta dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener"><svg><use href="#i-dl"/></svg>Télécharger</a>
     <button class="icon-btn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="tabs"><svg><use href="#i-menu"/></svg></button>
   </div>
@@ -965,10 +962,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <span><svg><use href="#i-check"/></svg>Essai gratuit 1 mois, sans engagement</span>
           <span><svg><use href="#i-check"/></svg>Fonctionne sans internet</span>
           <span><svg><use href="#i-check"/></svg>À partir de 125 DH par mois</span>
-        </div>
-        <div class="quick" aria-label="Pages rapides">
-          <a class="q-main" href="/darija/" lang="ary" dir="rtl">الموقع بالدارجة</a><a class="q-main" href="/en/" lang="en">English</a>
-          <a href="/logiciel-gestion-stock-maroc/">Gestion de stock</a><a href="/logiciel-suivi-cheques-maroc/">Suivi des chèques</a><a href="/logiciel-grossiste-maroc/">Pour les grossistes</a><a href="/gestion-stock-excel/">Je suis sur Excel</a><a href="/logiciel-facturation-bon-livraison-maroc/">Factures et BL</a>
         </div>
         <p class="hero-note only-mob">Le logiciel s'installe sur un ordinateur Windows. Écrivez-nous depuis votre téléphone : on vous envoie le lien et on vous aide à l'installer.</p>
       </div>
@@ -2528,7 +2521,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
     </div>
     <div><h5>Le logiciel</h5><a href="#digiclient">DigiClient</a><a href="#digistock">DigiStock</a><a href="#scan">Scan par téléphone</a><a href="#multiposte">Réseau &amp; sécurité</a><a href="#captures">Captures</a></div>
     <div><h5>Essayer</h5><a href="#simulateurs">Simulateurs</a><a href="#astuces">Astuces</a><a href="#guide">Guide des imports</a><a href="#tarifs">Licences</a><a class="dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener">Télécharger pour Windows</a></div>
-    <div><h5>Par besoin</h5><a href="/darija/" lang="ary">بالدارجة</a><a href="/en/" lang="en">English</a><a href="/logiciel-gestion-stock-maroc/">Gestion de stock</a><a href="/logiciel-suivi-cheques-maroc/">Suivi des chèques</a><a href="/logiciel-grossiste-maroc/">Grossistes</a><a href="/gestion-stock-excel/">Remplacer Excel</a><a href="/logiciel-facturation-bon-livraison-maroc/">Factures et BL</a></div>
     <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;word-break:break-all">digiclientstock@gmail.com</span><a href="#contact">Écrire un message</a></div>
     <div class="legal"><span>© <span id="yr">2026</span> DigiGestion — DigiClient &amp; DigiStock. Tous droits réservés.</span><span>Captures réalisées avec des données de démonstration fictives.</span></div>
   </div>
