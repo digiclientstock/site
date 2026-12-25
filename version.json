@@ -1,7 +1,7 @@
 {
-  "version": "1.31.0",
-  "message": "Nouveau : la démonstration apprend à se servir de DigiGestion. Aide › « Ouvrir la démonstration… », puis « Que voulez-vous apprendre ? » : bons de livraison, chèques, clients, prix, stock, devis. Vos données ne changent pas.",
+  "version": "1.32.0",
+  "message": "Nouveau : toutes les unités de vente (pièce, set, kilo, litre, carton… ou la vôtre) et les pièces défectueuses à part, dans le même dépôt : DigiStock › Stock › « Pièces défectueuses… ».",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "3a7f3707508fdfa06a784e2c6fc4617f31e2965a0c6e10bef6da15c21fc1eb06"
+  "sha256": "293c27334cc326be31760db1d20a204dab3640e16a72ba2fccfd88b767470bdb"
 }
