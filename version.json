@@ -1,7 +1,7 @@
 {
-  "version": "1.32.0",
-  "message": "Nouveau : toutes les unités de vente (pièce, set, kilo, litre, carton… ou la vôtre) et les pièces défectueuses à part, dans le même dépôt : DigiStock › Stock › « Pièces défectueuses… ».",
+  "version": "1.33.0",
+  "message": "Nouveau : DigiGestion en français, en anglais ou en arabe (Outils › Paramètres › Affichage). Chaque ligne d'un bon suit l'unité de son article.",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "293c27334cc326be31760db1d20a204dab3640e16a72ba2fccfd88b767470bdb"
+  "sha256": "bee18de7814a8808729fc82eab7565ee00af7ebdf21dcf5a5687cf340d963693"
 }
