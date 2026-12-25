@@ -173,6 +173,33 @@ button{font:inherit;color:inherit}
   .hero-stage .win{transform:none}
   .f1{left:6px}.f2{right:6px}
 }
+
+/* Vidéo de présentation dans le héros : téléphone posé devant la fenêtre */
+.hero-stage.has-vid{padding-right:clamp(90px,12vw,175px);padding-block:26px 34px}
+.hv{position:absolute;z-index:4;right:0;top:50%;width:clamp(190px,20vw,295px);aspect-ratio:9/16;transform:translateY(-50%);border-radius:30px;padding:0;border:6px solid #0a1c22;background:#04161c;overflow:hidden;box-shadow:0 0 0 1px rgba(127,227,228,.35),0 40px 90px -20px rgba(0,0,0,.85),0 0 70px -10px rgba(31,181,184,.45)}
+.hv video{display:block;width:100%;height:100%;object-fit:cover;border-radius:24px;background:#04161c}
+.hv-btn{all:unset;box-sizing:border-box;position:absolute;inset:0;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;padding:0 10px 16px}
+.hv-btn:focus-visible{outline:3px solid #7fe3e4;outline-offset:-6px;border-radius:24px}
+.hv-pill{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;background:#fff;color:#06303b;font:700 13.5px/1.1 var(--f-body);box-shadow:0 10px 26px -8px rgba(0,0,0,.7);transition:transform .2s,opacity .3s;text-align:center}
+.hv-pill svg{width:14px;height:14px;flex:none}
+.hv-btn:hover .hv-pill{transform:scale(1.05)}
+.hv.son .hv-pill{opacity:0}
+.hv.son:hover .hv-pill{opacity:1}
+.hv .t2{display:none}.hv.son .t1{display:none}.hv.son .t2{display:inline}
+.hv-bar{position:absolute;left:0;bottom:0;height:4px;width:0;background:linear-gradient(90deg,#7fe3e4,#f3c06b);pointer-events:none}
+.hero-stage.has-vid .f1{left:-20px;bottom:0}.hero-stage.has-vid .f2{right:auto;left:22%;top:-14px}.hero-stage.has-vid .f3{display:none}
+@media (max-width:900px){
+  .hero-stage.has-vid{padding:0;display:grid;justify-items:center}
+  .hero-stage.has-vid .win,.hero-stage.has-vid .float{display:none}
+  .hv{position:relative;top:auto;right:auto;transform:none;width:min(66vw,280px)}
+  .hero .wrap{gap:0}
+  .hero .wrap>div:first-child{display:contents}
+  .hero .wrap>div:first-child>*{order:2}
+  .hero .wrap>div:first-child>.eyebrow,.hero .wrap>div:first-child>h1{order:0}
+  .hero .wrap>div:first-child>.eyebrow{justify-self:start}
+  .hero-stage.has-vid{order:1;margin:26px 0 8px}
+}
+@media (min-width:901px){.hero-stage.has-vid{align-self:start;margin-top:14px}}
 @media (max-width:520px){.float{display:none}}
 
 /* ---------- Bande chiffres ---------- */
@@ -976,10 +1003,15 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </div>
         <p class="hero-note only-mob">Le logiciel s'installe sur un ordinateur Windows. Écrivez-nous depuis votre téléphone : on vous envoie le lien et on vous aide à l'installer.</p>
       </div>
-      <div class="hero-stage" id="heroStage">
+      <div class="hero-stage has-vid" id="heroStage">
         <div class="win" id="heroWin">
           <div class="win-bar"><span class="wmark" aria-hidden="true">D</span>DigiGestion — DigiClient<div class="ctrl"><span><svg viewBox="0 0 10 10"><path d="M0 5h10" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10" stroke="currentColor"/></svg></span></div></div>
           <img class="shot" data-shot="dc_fiche" src="img/dc_fiche.webp" alt="Fiche client de DigiClient : historique des livraisons et paiements, solde du client et chèques pas encore encaissés" width="1800" height="1075">
+        </div>
+        <div class="hv" id="heroVid">
+          <video id="heroVideo" src="video/digigestion.mp4" poster="video/digigestion.jpg" muted autoplay loop playsinline preload="metadata" width="720" height="1280"></video>
+          <button class="hv-btn" type="button" aria-label="Regarder la vidéo avec le son"><span class="hv-pill"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span class="t1">Regarder avec le son</span><span class="t2">Couper le son</span></span></button>
+          <span class="hv-bar" id="heroVidBar"></span>
         </div>
         <div class="float f2"><span class="dot" style="background:rgba(95,227,160,.16);color:#5fe3a0"><svg><use href="#i-swap"/></svg></span><div><b>Synchronisé</b><small>3 postes · il y a 12 s</small></div></div>
         <div class="float f1"><span class="dot" style="background:rgba(243,192,107,.16);color:#f3c06b"><svg><use href="#i-cal"/></svg></span><div><b>16 320 DH</b><small>Échéances à 7 jours</small></div></div>
@@ -4190,6 +4222,21 @@ function runCounters(){
   });
 }
 if("IntersectionObserver" in window){ var co=new IntersectionObserver(function(e){ if(e[0].isIntersecting){ runCounters(); co.disconnect(); } }); co.observe($(".stats")); }
+
+/* --------------------- Héros : vidéo de présentation --------------------- */
+(function(){
+  var box=$("#heroVid"), v=$("#heroVideo"), bar=$("#heroVidBar"); if(!box||!v) return;
+  if(reduce){ v.removeAttribute("autoplay"); v.pause(); }
+  box.querySelector("button").addEventListener("click", function(){
+    if(box.classList.contains("son")){ v.muted=true; box.classList.remove("son"); return; }
+    v.muted=false; v.currentTime=0; box.classList.add("son");
+    var p=v.play(); if(p&&p.catch) p.catch(function(){ v.muted=true; box.classList.remove("son"); });
+  });
+  v.addEventListener("timeupdate", function(){ if(v.duration) bar.style.width=(100*v.currentTime/v.duration)+"%"; });
+  if("IntersectionObserver" in window) new IntersectionObserver(function(e){
+    if(!e[0].isIntersecting){ v.pause(); } else if(!reduce||box.classList.contains("son")){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); }
+  },{threshold:.2}).observe(box);
+})();
 
 /* --------------------- Héros : inclinaison 3D + zellige --------------------- */
 (function(){
