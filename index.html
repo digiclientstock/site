@@ -1,9 +1,9 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%231fb5b8%22/%3E%3Cstop offset=%221%22 stop-color=%22%2300708f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2238%22 fill=%22white%22 text-anchor=%22middle%22%3ED%3C/text%3E%3C/svg%3E">
 <script>
-/* Langue du site : fr (défaut), en, ary (darija). Même page, seuls les textes changent (langue/*.json). */
-(function(){var l="fr";try{var q=(location.search.match(/[?&]lang=(fr|en|ary)\b/)||[])[1];if(q){localStorage.setItem("digi-langue",q);history.replaceState(null,"",location.pathname+location.hash);}l=q||localStorage.getItem("digi-langue")||"fr";}catch(e){}
-if(!/^(en|ary)$/.test(l))l="fr";window.DIGI_LANG=l;if(l==="fr")return;var h=document.documentElement;h.lang=l;if(l==="ary")h.dir="rtl";h.classList.add("tr-wait");setTimeout(function(){h.classList.remove("tr-wait");},3000);
-window.DIGI_DICT=fetch("langue/"+l+".json").then(function(r){if(!r.ok)throw 0;return r.json();});})();
+/* Langue du site : / = français, /en/ = anglais, /darija/ = darija (pages fabriquées par outils/generer_langues.py).
+   Un ancien lien ?lang=… ou un choix déjà fait par le visiteur mène à la bonne adresse. */
+(function(){var l="fr",q;try{q=(location.search.match(/[?&]lang=(fr|en|ary)\b/)||[])[1];if(q)localStorage.setItem("digi-langue",q);l=q||localStorage.getItem("digi-langue")||"fr";}catch(e){l=q||"fr";}
+window.DIGI_LANG="fr";if(l==="en"||l==="ary"){location.replace((l==="en"?"/en/":"/darija/")+location.hash);return;}if(q)history.replaceState(null,"",location.pathname+location.hash);})();
 </script>
 <style>.tr-wait body{visibility:hidden}[lang=ary] body,[lang=ary] h1,[lang=ary] h2,[lang=ary] h3,[lang=ary] h4,[lang=ary] h5,[lang=ary] button,[lang=ary] input,[lang=ary] textarea,[lang=ary] select{font-family:Cairo,Tahoma,sans-serif;letter-spacing:0}
 .lang-btn{border:1px solid currentColor;border-radius:999px;background:none;padding:7px 11px;font:700 14px/1.2 Figtree,Cairo,Tahoma,sans-serif;color:inherit;cursor:pointer;white-space:nowrap}.tabs .lang-btn{display:none}
@@ -12,6 +12,11 @@ window.DIGI_DICT=fetch("langue/"+l+".json").then(function(r){if(!r.ok)throw 0;re
 <meta name="description" content="Logiciel de gestion pour entreprises au Maroc : clients, bons de livraison, chèques, factures et stock par dépôt. Marche sans internet. Essai gratuit 1 mois.">
 <meta name="theme-color" content="#06232c">
 <link rel="canonical" href="https://digiclientstock.com/">
+<link rel="alternate" hreflang="fr" href="https://digiclientstock.com/">
+<link rel="alternate" hreflang="en" href="https://digiclientstock.com/en/">
+<link rel="alternate" hreflang="ar-MA" href="https://digiclientstock.com/darija/">
+<link rel="alternate" hreflang="x-default" href="https://digiclientstock.com/">
+<noscript><style>.page{display:block}</style></noscript>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_MA">
 <meta property="og:site_name" content="DigiGestion">
@@ -25,7 +30,7 @@ window.DIGI_DICT=fetch("langue/"+l+".json").then(function(r){if(!r.ok)throw 0;re
 <meta name="twitter:image" content="https://digiclientstock.com/img/og.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"SoftwareApplication","name":"DigiGestion","alternateName":["Digi","DigiClient","DigiStock"],"applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.33.0","inLanguage":["fr","en","ar"],"url":"https://digiclientstock.com/","downloadUrl":"https://digiclientstock.com/telechargement/Installer_Digi.exe","image":"https://digiclientstock.com/img/og.jpg","description":"Gestion des clients, bons de livraison, chèques, effets, échéancier, factures et stock par dépôt pour grossistes et négociants au Maroc. Export comptable du mois pour le comptable (plan comptable marocain), scan des chèques par téléphone, multi-postes, fonctionne sans internet.","offers":[{"@type":"Offer","price":"0","priceCurrency":"MAD","description":"Essai gratuit 1 mois"},{"@type":"Offer","price":"150","priceCurrency":"MAD","description":"Licence mensuelle"},{"@type":"Offer","price":"400","priceCurrency":"MAD","description":"Licence 3 mois"},{"@type":"Offer","price":"1500","priceCurrency":"MAD","description":"Licence annuelle"},{"@type":"Offer","price":"5500","priceCurrency":"MAD","description":"Licence permanente"}],"areaServed":"MA"},
+ {"@type":"SoftwareApplication","name":"DigiGestion","alternateName":["DigiClient","DigiStock"],"applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.33.0","inLanguage":["fr","en","ar"],"url":"https://digiclientstock.com/","downloadUrl":"https://digiclientstock.com/telechargement/Installer_Digi.exe","image":"https://digiclientstock.com/img/og.jpg","description":"Gestion des clients, bons de livraison, chèques, effets, échéancier, factures et stock par dépôt pour grossistes et négociants au Maroc. Export comptable du mois pour le comptable (plan comptable marocain), scan des chèques par téléphone, multi-postes, fonctionne sans internet.","offers":[{"@type":"Offer","price":"0","priceCurrency":"MAD","description":"Essai gratuit 1 mois"},{"@type":"Offer","price":"150","priceCurrency":"MAD","description":"Licence mensuelle"},{"@type":"Offer","price":"400","priceCurrency":"MAD","description":"Licence 3 mois"},{"@type":"Offer","price":"1500","priceCurrency":"MAD","description":"Licence annuelle"},{"@type":"Offer","price":"5500","priceCurrency":"MAD","description":"Licence permanente"}],"areaServed":"MA"},
  {"@type":"Organization","name":"DigiGestion","url":"https://digiclientstock.com/","email":"digiclientstock@gmail.com","telephone":"+212678651359"}
 ]}
 </script>
@@ -131,14 +136,14 @@ button{font:inherit;color:inherit}
 /* ---------- Héros ---------- */
 .hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,#0e5568 0%,transparent 60%),radial-gradient(900px 500px at -10% 110%,#0b4352 0%,transparent 60%),var(--hero);color:var(--on-hero);overflow:hidden;isolation:isolate}
 .hero canvas.zellige{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.55}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:center;padding-block:clamp(48px,7vw,96px) clamp(56px,7vw,110px)}
-.hero h1{font-size:clamp(38px,5.4vw,70px);font-weight:800;letter-spacing:-.035em}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:center;padding-block:clamp(48px,4.6vw,88px) clamp(56px,7vw,110px)}
+.hero h1{font-size:clamp(38px,3.7vw,62px);font-weight:800;letter-spacing:-.035em}
 .hero h1 .hl{background:linear-gradient(100deg,#7fe3e4,var(--aqua) 40%,#f3c06b);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .lead{color:var(--on-hero-2);margin-top:20px}
-.hero .eyebrow{color:#7fe3e4;display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid rgba(127,227,228,.28);border-radius:999px;background:rgba(127,227,228,.06);margin-bottom:22px;letter-spacing:.1em}
+.hero .eyebrow{color:#7fe3e4;display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid rgba(127,227,228,.28);border-radius:999px;background:rgba(127,227,228,.06);margin-bottom:18px;letter-spacing:.04em;font-size:12px;line-height:1.3}
 .hero .eyebrow i{width:8px;height:8px;border-radius:50%;background:#5fe3a0;box-shadow:0 0 0 0 rgba(95,227,160,.7);animation:ping 2s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 9px rgba(95,227,160,0)}100%{box-shadow:0 0 0 0 rgba(95,227,160,0)}}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .hero .ctas .btn-ghost{color:var(--on-hero);border-color:rgba(232,244,245,.35)}
 .hero-meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;color:var(--on-hero-2);font-size:14px}
 .hero-meta span{display:inline-flex;align-items:center;gap:7px}
@@ -196,10 +201,11 @@ button{font:inherit;color:inherit}
   .hero .wrap>div:first-child{display:contents}
   .hero .wrap>div:first-child>*{order:2}
   .hero .wrap>div:first-child>.eyebrow,.hero .wrap>div:first-child>h1{order:0}
-  .hero .wrap>div:first-child>.eyebrow{justify-self:start}
+  .hero .wrap>div:first-child>.ctas{order:0;margin-top:20px}
+  .hero .wrap>div:first-child>.eyebrow{justify-self:start;margin-bottom:14px;letter-spacing:.05em;font-size:11.5px;line-height:1.3}
   .hero-stage.has-vid{order:1;margin:26px 0 8px}
 }
-@media (min-width:901px){.hero-stage.has-vid{align-self:start;margin-top:14px}}
+@media (min-width:901px){.hero-stage.has-vid{align-self:start;margin-top:56px}}
 @media (max-width:520px){.float{display:none}}
 
 /* ---------- Bande chiffres ---------- */
@@ -779,6 +785,7 @@ footer{border-top:1px solid var(--line);margin-top:20px;padding-block:40px 30px;
 footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
 footer h5{font:700 13px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 12px}
 footer a{color:var(--ink-2);display:block;padding:3px 0}
+footer .legal a{display:inline;padding:0}
 footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:var(--ink-3);font-size:13.5px}
 @media (max-width:800px){footer .wrap{grid-template-columns:1fr 1fr}}
 
@@ -880,6 +887,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 /* ---------- Prospects : CTA mobile, preuve ---------- */
 .only-mob{display:none!important}
 @media (max-width:760px){.only-desk{display:none!important}.only-mob{display:inline-flex!important}p.only-mob{display:block!important}}
+.ctas-mid{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:clamp(28px,4vw,44px)}
 .hero-note{margin-top:14px;font-size:13.5px;color:var(--on-hero-2);max-width:46ch}
 .proof{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center;padding:clamp(24px,4vw,44px);border-radius:22px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
 .proof-main{display:grid;gap:14px}
@@ -987,7 +995,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
     <canvas class="zellige" id="zellige" aria-hidden="true"></canvas>
     <div class="wrap">
       <div>
-        <a class="eyebrow eyebrow-link" href="#accueil" data-vers="langues"><i></i>Nouveau : en français, en anglais et en arabe</a>
+        <span class="eyebrow"><i></i>Logiciel de gestion pour grossistes et négociants au Maroc</span>
         <h1>Vos clients, vos chèques et votre stock. <span class="hl">Enfin au même endroit.</span></h1>
         <p class="lead">DigiGestion réunit deux logiciels en un : <b>DigiClient</b> pour les livraisons, paiements, échéances et factures, et <b>DigiStock</b> pour vos dépôts et votre inventaire. Pensé pour les grossistes, négociants et fabricants marocains, en dirhams, à la pièce, au kilo, au litre, au mètre ou au carton. En français, en anglais ou en arabe.</p>
         <div class="ctas">
@@ -1006,10 +1014,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="hero-stage has-vid" id="heroStage">
         <div class="win" id="heroWin">
           <div class="win-bar"><span class="wmark" aria-hidden="true">D</span>DigiGestion — DigiClient<div class="ctrl"><span><svg viewBox="0 0 10 10"><path d="M0 5h10" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10" stroke="currentColor"/></svg></span></div></div>
-          <img class="shot" data-shot="dc_fiche" src="img/dc_fiche.webp" alt="Fiche client de DigiClient : historique des livraisons et paiements, solde du client et chèques pas encore encaissés" width="1800" height="1075">
+          <img class="shot" data-shot="dc_fiche" loading="lazy" src="/img/dc_fiche.webp" alt="Fiche client de DigiClient : historique des livraisons et paiements, solde du client et chèques pas encore encaissés" width="1800" height="1075">
         </div>
         <div class="hv" id="heroVid">
-          <video id="heroVideo" src="video/digigestion-3.mp4" poster="video/digigestion.jpg" muted autoplay loop playsinline preload="metadata" width="720" height="1280"></video>
+          <video id="heroVideo" src="/video/digigestion-3.mp4" poster="/video/digigestion.jpg" muted autoplay loop playsinline preload="metadata" width="720" height="1280"></video>
           <button class="hv-btn" type="button" aria-label="Regarder la vidéo avec le son"><span class="hv-pill"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span class="t1">Regarder avec le son</span><span class="t2">Couper le son</span></span></button>
           <span class="hv-bar" id="heroVidBar"></span>
         </div>
@@ -1023,8 +1031,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
   <div class="stats">
     <div class="wrap">
       <div class="stat"><b class="count" data-to="2">2</b><span>modules dans un seul programme</span></div>
-      <div class="stat"><b class="count" data-to="20">20</b><span>pages de travail</span></div>
-      <div class="stat"><b class="count" data-to="6">6</b><span>modes de paiement suivis</span></div>
+      <div class="stat"><b>1 mois</b><span>d'essai gratuit, avec toutes les fonctions</span></div>
+      <div class="stat"><b class="count" data-to="3">3</b><span>langues : français, anglais, arabe</span></div>
       <div class="stat"><b><span class="count" data-to="15">15</span> s</b><span>entre deux synchronisations</span></div>
       <div class="stat"><b class="count" data-to="1">1</b><span>clic pour valider un chèque scanné</span></div>
       <div class="stat"><b>0 DH</b><span>de serveur cloud à payer</span></div>
@@ -1053,7 +1061,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
   <section class="sec" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Pourquoi Digi</span>
+        <span class="eyebrow">Pourquoi DigiGestion</span>
         <h2>Les trois soucis du négoce, réglés par le logiciel.</h2>
         <p class="lead">Un classeur Excel et la mémoire du patron ne suffisent plus quand les chèques s'accumulent et que la marchandise sort de trois dépôts.</p>
       </div>
@@ -1077,6 +1085,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <span class="tag">Multi-postes · Hors ligne</span>
         </article>
       </div>
+      <div class="ctas-mid rv">
+          <a class="btn btn-primary dl-link only-desk" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg>Essai gratuit 1 mois</a>
+          <a class="btn btn-primary only-mob wa-demo" href="https://wa.me/212678651359?text=Bonjour%2C%20je%20voudrais%20essayer%20DigiGestion%20%28essai%20gratuit%201%20mois%29.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Essai gratuit sur WhatsApp</a>
+          <a class="btn btn-ghost only-desk wa-demo" href="https://wa.me/212678651359?text=Bonjour%2C%20je%20voudrais%20essayer%20DigiGestion%20%28essai%20gratuit%201%20mois%29.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Une démo sur WhatsApp</a>
+      </div>
     </div>
   </section>
 
@@ -1092,7 +1105,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <div class="tour-view">
           <div class="win" id="tourWin">
             <div class="win-bar"><span class="wmark" aria-hidden="true">D</span><span id="tourTitle">DigiGestion</span><div class="ctrl"><span><svg viewBox="0 0 10 10"><path d="M0 5h10" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10" stroke="currentColor"/></svg></span></div></div>
-            <div class="tour-frame" id="tourFrame"><img class="shot zoomable" id="tourImg" src="img/dc_accueil.webp" alt="" width="1800" height="1075"></div>
+            <div class="tour-frame" id="tourFrame"><img class="shot zoomable" id="tourImg" src="/img/dc_accueil.webp" alt="" width="1800" height="1075"></div>
           </div>
           <div class="tour-cap">
             <div><h3 id="tourH">Tableau de bord</h3><p id="tourP"></p></div>
@@ -1126,7 +1139,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
             <li><svg><use href="#i-check"/></svg>Échéancier, impayés représentés, avoirs, encaissements</li>
             <li><svg><use href="#i-check"/></svg>Chiffre d'affaires, Informations, meilleur client noté /100</li>
           </ul>
-          <div class="thumb"><img src="img/dc_clients.webp" alt="Liste des clients dans DigiClient" width="1800" height="1075"></div>
+          <div class="thumb"><img src="/img/dc_clients.webp" alt="Liste des clients dans DigiClient" width="1800" height="1075"></div>
           <a class="btn btn-ghost" href="#digiclient">Tout DigiClient <svg><use href="#i-right"/></svg></a>
         </article>
         <article class="module stock rv">
@@ -1142,7 +1155,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
             <li><svg><use href="#i-check"/></svg>Fournisseurs : achats, règlements, solde dû, relevé</li>
             <li><svg><use href="#i-check"/></svg>Codes-barres, douchette et étiquettes à imprimer</li>
           </ul>
-          <div class="thumb"><img src="img/ds_stock.webp" alt="Stock par dépôt dans DigiStock" width="1800" height="1075"></div>
+          <div class="thumb"><img src="/img/ds_stock.webp" alt="Stock par dépôt dans DigiStock" width="1800" height="1075"></div>
           <a class="btn btn-ghost" href="#digistock">Tout DigiStock <svg><use href="#i-right"/></svg></a>
         </article>
         <div class="liaison rv">
@@ -1168,8 +1181,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <button type="button" data-langue="ar" aria-pressed="true" lang="ar">العربية</button>
         </div>
         <div class="langues-vues">
-          <div class="win"><img class="shot zoomable" id="langueEcran" src="img/ar_dc_accueil.webp" alt="Tableau de bord de DigiGestion en arabe" loading="lazy" width="1800" height="1075"></div>
-          <div class="win"><img class="zoomable" id="langueFacture" src="img/ar_doc_facture.webp" alt="Facture DigiGestion en arabe" loading="lazy" width="910" height="1025"></div>
+          <div class="win"><img class="shot zoomable" id="langueEcran" src="/img/ar_dc_accueil.webp" alt="Tableau de bord de DigiGestion en arabe" loading="lazy" width="1800" height="1075"></div>
+          <div class="win"><img class="zoomable" id="langueFacture" src="/img/ar_doc_facture.webp" alt="Facture DigiGestion en arabe" loading="lazy" width="910" height="1025"></div>
         </div>
         <p class="langues-note">Outils › Paramètres › Affichage › « Langue du logiciel ». Les noms de vos clients et de vos articles restent tels que vous les avez écrits.</p>
       </div>
@@ -1185,19 +1198,19 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       </div>
       <div class="news">
         <a class="nw big rv" href="#astuces" data-astuce="as-unites">
-          <img data-shot="dlg_bon_livraison" src="img/dlg_bon_livraison.webp" alt="Bon de livraison : farine en kilos, huile en litres, service à thé au set, tissu au mètre" loading="lazy" width="1704" height="672">
+          <img data-shot="dlg_bon_livraison" src="/img/dlg_bon_livraison.webp" alt="Bon de livraison : farine en kilos, huile en litres, service à thé au set, tissu au mètre" loading="lazy" width="1704" height="672">
           <div><span class="nw-tag">Nouveau · Unités</span><h3>Kilo, litre, set, mètre : sur le même bon</h3><p>Chaque ligne prend l'unité de son article. Le BL, la facture et le devis l'écrivent à côté de la quantité, avec un total par unité.</p></div>
         </a>
         <a class="nw big rv" href="#astuces" data-astuce="as-defectueux">
-          <img data-shot="ds_stock" src="img/ds_stock.webp" alt="Stock par dépôt avec la colonne Défectueux" loading="lazy" width="1800" height="1075">
+          <img data-shot="ds_stock" src="/img/ds_stock.webp" alt="Stock par dépôt avec la colonne Défectueux" loading="lazy" width="1800" height="1075">
           <div><span class="nw-tag">Nouveau · Stock</span><h3>Les pièces défectueuses à part</h3><p>17 en bon état et 3 cassées, dans le même dépôt : comptées à part, jamais proposées comme stock à vendre.</p></div>
         </a>
         <a class="nw big rv" href="#astuces" data-astuce="as-export-comptable">
-          <img data-shot="doc_export_comptable" src="img/doc_export_comptable.webp" alt="Export comptable du mois : une ligne par écriture, compte, client, ICE, débit et crédit" loading="lazy" width="1728" height="771">
+          <img data-shot="doc_export_comptable" src="/img/doc_export_comptable.webp" alt="Export comptable du mois : une ligne par écriture, compte, client, ICE, débit et crédit" loading="lazy" width="1728" height="771">
           <div><span class="nw-tag">Nouveau · Export comptable</span><h3>Le mois envoyé au comptable en un clic</h3><p>Ventes, encaissements, achats et stock dans un seul fichier Excel, au plan comptable marocain. Le comptable le lit tel quel ou l'importe dans son logiciel.</p></div>
         </a>
         <a class="nw big rv" href="#scan">
-          <img data-shot="dlg_scan_cheque" src="img/dlg_scan_cheque.webp" alt="Chèque scanné par téléphone : l'image à gauche, les champs déjà remplis à droite" loading="lazy" width="1548" height="900">
+          <img data-shot="dlg_scan_cheque" src="/img/dlg_scan_cheque.webp" alt="Chèque scanné par téléphone : l'image à gauche, les champs déjà remplis à droite" loading="lazy" width="1548" height="900">
           <div><span class="nw-tag">Scan par téléphone</span><h3>Le téléphone devient votre scanner</h3><p>Photographiez un chèque, un effet ou un BL : tout se remplit seul dans DigiClient. Vous vérifiez, vous cliquez « Valider ».</p></div>
         </a>
         <a class="nw rv" href="#astuces" data-astuce="as-langue"><svg><use href="#i-list"/></svg><h3>Français, anglais, arabe</h3><p>Une langue par ordinateur, et une autre pour les documents imprimés si vous voulez.</p></a>
@@ -1210,7 +1223,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <a class="nw rv" href="#astuces" data-astuce="as-entree-cheque"><svg><use href="#i-bolt"/></svg><h3>Chèque retrouvé avec Entrée</h3><p>Le numéro d'un chèque déjà saisi, puis Entrée : montant, mode et échéance se remplissent tout seuls.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-annuler-bl"><svg><use href="#i-ban"/></svg><h3>Annuler un BL</h3><p>Le client se désiste ? Le BL garde son numéro, ne compte plus, la marchandise revient en stock.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-informations"><svg><use href="#i-bulb"/></svg><h3>Onglet Informations</h3><p>Clients à relancer, clients à risque, stock qui dort, marge par article, comparaison avec l'an dernier.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-mode-comptable"><svg><use href="#i-lock"/></svg><h3>Mode comptable</h3><p>Numéros de factures donnés par Digi, sans trou ni doublon. Un BL s'annule, il ne se supprime plus.</p></a>
+        <a class="nw rv" href="#astuces" data-astuce="as-mode-comptable"><svg><use href="#i-lock"/></svg><h3>Mode comptable</h3><p>Numéros de factures donnés par DigiGestion, sans trou ni doublon. Un BL s'annule, il ne se supprime plus.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-menus-onglets"><svg><use href="#i-list"/></svg><h3>Menus rangés par thème</h3><p>Fichier et Outils s'ouvrent dans une fenêtre à onglets : Sauvegarde, Importer, Exporter… chaque bouton dit ce qu'il fait.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-guide"><svg><use href="#i-bulb"/></svg><h3>Guide complet (F1)</h3><p>Aide › « Guide de DigiGestion » : chaque écran, chaque bouton et « Comment faire… », avec une recherche.</p></a>
         <a class="nw rv" href="#astuces" data-astuce="as-maj"><svg><use href="#i-refresh"/></svg><h3>Mises à jour automatiques</h3><p>La nouvelle version se télécharge seule et s'installe maintenant ou à la fermeture. Vos données ne bougent pas.</p></a>
@@ -1227,7 +1240,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       </div>
       <div class="steps">
         <div class="step rv"><h3>Téléchargez l'installateur</h3><p>Un seul fichier. Double-clic, Suivant, Terminer : raccourci sur le Bureau, pare-feu réglé pour le réseau local.</p></div>
-        <div class="step rv"><h3>Envoyez votre code machine</h3><p>Au premier lancement, Digi affiche un code (et un bouton pour essayer tout de suite avec des données d'exemple). Envoyez-le par WhatsApp au <b class="mono">06 78 65 13 59</b> ou par e-mail.</p></div>
+        <div class="step rv"><h3>Envoyez votre code machine</h3><p>Au premier lancement, DigiGestion affiche un code (et un bouton pour essayer tout de suite avec des données d'exemple). Envoyez-le par WhatsApp au <b class="mono">06 78 65 13 59</b> ou par e-mail.</p></div>
         <div class="step rv"><h3>Recevez votre licence</h3><p>Vous recevez un fichier de licence. Chargez-le, créez votre compte administrateur, c'est parti. Importez vos clients depuis Excel.</p></div>
       </div>
       <p class="steps-after rv"><svg><use href="#i-refresh"/></svg><span>Ensuite, plus rien à faire : chaque nouvelle version se télécharge toute seule et s'installe quand vous le décidez.</span></p>
@@ -1272,7 +1285,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span><b>Devis et commandes en attente</b> et documents <b>sans suite</b> : un clic ouvre la liste</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dc_accueil" src="img/dc_accueil.webp" alt="Tableau de bord DigiClient" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_accueil" src="/img/dc_accueil.webp" alt="Tableau de bord DigiClient" loading="lazy" width="1800" height="1075"></div>
     </div>
 
     <div class="feat flip">
@@ -1290,7 +1303,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Solde de départ repris de votre ancien suivi, puis <b>report automatique</b> d'une année sur l'autre</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dc_fiche" src="img/dc_fiche.webp" alt="Fiche client avec historique coloré" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_fiche" src="/img/dc_fiche.webp" alt="Fiche client avec historique coloré" loading="lazy" width="1800" height="1075"></div>
     </div>
 
     <div class="feat">
@@ -1311,7 +1324,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
         <a class="btn btn-solid btn-sm" href="#simulateurs" style="justify-self:start">Essayer le simulateur de BL <svg><use href="#i-right"/></svg></a>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_livraison" src="img/dlg_bon_livraison.webp" alt="Saisie d'un bon de livraison multi-articles" loading="lazy" width="1704" height="672"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_livraison" src="/img/dlg_bon_livraison.webp" alt="Saisie d'un bon de livraison multi-articles" loading="lazy" width="1704" height="672"></div>
     </div>
 
     <div class="feat flip">
@@ -1329,8 +1342,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <a class="btn btn-solid btn-sm" href="#astuces" data-astuce="as-partiel" style="justify-self:start">Voir pas à pas <svg><use href="#i-right"/></svg></a>
       </div>
       <div class="shot-stack rv">
-        <div class="win"><img class="shot zoomable" data-shot="dc_documents" src="img/dc_documents.webp" alt="Page Devis et commandes avec statuts et reste à livrer" loading="lazy" width="1800" height="1075"></div>
-        <div class="win"><img class="shot zoomable" data-shot="dlg_livrer_commandes" src="img/dlg_livrer_commandes.webp" alt="Choisir les quantités à livrer" loading="lazy" width="1380" height="720"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dc_documents" src="/img/dc_documents.webp" alt="Page Devis et commandes avec statuts et reste à livrer" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_livrer_commandes" src="/img/dlg_livrer_commandes.webp" alt="Choisir les quantités à livrer" loading="lazy" width="1380" height="720"></div>
       </div>
     </div>
 
@@ -1340,7 +1353,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>Le client rend de la marchandise</h2>
         <p>Plusieurs articles d'un coup, comme un BL. Le solde du client baisse et la marchandise revient dans le dépôt choisi (« Retour vers »). Numéro proposé R-2026-0001, impression « Bon de retour ».</p>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_retour" src="img/dlg_bon_retour.webp" alt="Saisie d'un bon de retour" loading="lazy" width="1704" height="672"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_retour" src="/img/dlg_bon_retour.webp" alt="Saisie d'un bon de retour" loading="lazy" width="1704" height="672"></div>
     </div>
 
 
@@ -1365,7 +1378,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Ou <b>scannez le chèque</b> avec le téléphone : le paiement se remplit tout seul (<a href="#scan">voir le scan</a>)</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_reglements" src="img/dlg_reglements.webp" alt="Saisie de plusieurs paiements en une fois" loading="lazy" width="1500" height="672"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_reglements" src="/img/dlg_reglements.webp" alt="Saisie de plusieurs paiements en une fois" loading="lazy" width="1500" height="672"></div>
     </div>
 
     <div class="feat">
@@ -1381,7 +1394,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Import des échéances depuis Excel (.xls, .xlsx), .csv ou .ods</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dc_echeancier" src="img/dc_echeancier.webp" alt="Échéancier des chèques et effets" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_echeancier" src="/img/dc_echeancier.webp" alt="Échéancier des chèques et effets" loading="lazy" width="1800" height="1075"></div>
     </div>
 
     <div class="feat flip">
@@ -1398,8 +1411,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
       </div>
       <div class="shot-stack rv">
-        <div class="win"><img class="shot zoomable" data-shot="dc_ca" src="img/dc_ca.webp" alt="Chiffre d'affaires par client" loading="lazy" width="1800" height="1075"></div>
-        <div class="win"><img class="shot zoomable" data-shot="dc_statistiques" src="img/dc_statistiques.webp" alt="Statistiques de délai de paiement" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dc_ca" src="/img/dc_ca.webp" alt="Chiffre d'affaires par client" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dc_statistiques" src="/img/dc_statistiques.webp" alt="Statistiques de délai de paiement" loading="lazy" width="1800" height="1075"></div>
       </div>
     </div>
 
@@ -1414,7 +1427,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Chaque changement de prix est inscrit dans le journal</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dc_tarifs" src="img/dc_tarifs.webp" alt="Grille de tarifs par client" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_tarifs" src="/img/dc_tarifs.webp" alt="Grille de tarifs par client" loading="lazy" width="1800" height="1075"></div>
     </div>
 
     <div class="feat flip">
@@ -1431,8 +1444,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <a class="btn btn-solid btn-sm" href="#astuces" data-astuce="as-articles" style="justify-self:start">Voir comment <svg><use href="#i-right"/></svg></a>
       </div>
       <div class="shot-stack rv">
-        <div class="win"><img class="shot zoomable" data-shot="dc_articles" src="img/dc_articles.webp" alt="Page Articles de DigiClient" loading="lazy" width="1800" height="1075"></div>
-        <div class="win"><img class="shot zoomable" data-shot="dlg_fiche_article" src="img/dlg_fiche_article.webp" alt="Fiche d'un article : prix, seuil, stock par dépôt" loading="lazy" width="1080" height="816"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dc_articles" src="/img/dc_articles.webp" alt="Page Articles de DigiClient" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_fiche_article" src="/img/dlg_fiche_article.webp" alt="Fiche d'un article : prix, seuil, stock par dépôt" loading="lazy" width="1080" height="816"></div>
       </div>
     </div>
 
@@ -1442,7 +1455,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>La page Opérations pour les journées chargées</h2>
         <p>Plusieurs clients passent payer le même jour ? Saisissez tout à la suite, sans ouvrir chaque fiche. Le tableau montre toutes les opérations de la date choisie et le total payé.</p>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dc_operation" src="img/dc_operation.webp" alt="Onglet Opération : saisie du jour" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_operation" src="/img/dc_operation.webp" alt="Onglet Opération : saisie du jour" loading="lazy" width="1800" height="1075"></div>
     </div>
 
     <div class="feat flip">
@@ -1459,7 +1472,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
         <a class="btn btn-solid btn-sm" href="#astuces" data-astuce="as-annuler-bl" style="justify-self:start">Voir pas à pas <svg><use href="#i-right"/></svg></a>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_en_attente" src="img/dlg_en_attente.webp" alt="Fenêtre « En attente et sans suite » : devis et commandes en attente depuis X jours" loading="lazy" width="1380" height="744"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_en_attente" src="/img/dlg_en_attente.webp" alt="Fenêtre « En attente et sans suite » : devis et commandes en attente depuis X jours" loading="lazy" width="1380" height="744"></div>
     </div>
 
     <div class="feat">
@@ -1480,7 +1493,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <button type="button" data-info-tab="dc_informations_tendances" aria-pressed="false">Tendances</button>
         </div>
       </div>
-      <div class="win rv"><img class="shot zoomable" id="infoShot" data-shot="dc_informations" src="img/dc_informations.webp" alt="Onglet Informations : clients qui ne commandent plus, clients à risque, concentration du chiffre d'affaires" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" id="infoShot" data-shot="dc_informations" src="/img/dc_informations.webp" alt="Onglet Informations : clients qui ne commandent plus, clients à risque, concentration du chiffre d'affaires" loading="lazy" width="1800" height="1075"></div>
     </div>
 
     <div class="feat flip" id="comptable">
@@ -1492,9 +1505,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span><b>5 onglets</b> : Récap, Ventes, Encaissements, Achats et fournisseurs, Stock fin de mois</span></li>
           <li><svg><use href="#i-check"/></svg><span>Chaque BL = une facture : client 3421, ventes 7111 en HT, TVA 4455 ; chèques et effets 3425, banque 5141, caisse 5161, achats 6111, fournisseurs 4411</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Équilibré</b> : chaque onglet vérifie que le débit est égal au crédit</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Numéros de factures <b>donnés par Digi</b>, sans trou ni doublon ; un BL s'annule (il garde son numéro), il ne se supprime plus</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Numéros de factures <b>donnés par DigiGestion</b>, sans trou ni doublon ; un BL s'annule (il garde son numéro), il ne se supprime plus</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>ICE et IF</b> sur les fiches clients et fournisseurs, imprimés sur la facture ; comptes modifiables si votre comptable en veut d'autres</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Désactivé par défaut : sans comptable, Digi marche exactement comme avant</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Désactivé par défaut : sans comptable, DigiGestion marche exactement comme avant</span></li>
         </ul>
         <div class="seg seg-sub" role="group" aria-label="Écran du mode comptable">
           <button type="button" data-compta-shot="doc_export_comptable" aria-pressed="true">Le fichier Excel</button>
@@ -1502,7 +1515,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </div>
         <a class="btn btn-solid btn-sm" href="#astuces" data-astuce="as-export-comptable" style="justify-self:start">Voir pas à pas <svg><use href="#i-right"/></svg></a>
       </div>
-      <div class="win rv"><img class="shot zoomable" id="comptaShot" data-shot="doc_export_comptable" src="img/doc_export_comptable.webp" alt="Export comptable du mois : onglet Ventes, une ligne par écriture avec compte, client, ICE, débit et crédit" loading="lazy" width="1728" height="771"></div>
+      <div class="win rv"><img class="shot zoomable" id="comptaShot" data-shot="doc_export_comptable" src="/img/doc_export_comptable.webp" alt="Export comptable du mois : onglet Ventes, une ligne par écriture avec compte, client, ICE, débit et crédit" loading="lazy" width="1728" height="771"></div>
     </div>
   </div>
 
@@ -1519,9 +1532,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
       </div>
       <div class="docs">
-        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_bl.webp" alt="Bon de livraison imprimé" loading="lazy" width="910" height="1123"></div><figcaption><b>Bon de livraison</b> · métrage, pièces, net à payer</figcaption></figure>
-        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_facture.webp" alt="Facture imprimée avec TVA et montant en lettres" loading="lazy" width="910" height="1022"></div><figcaption><b>Facture</b> · HT, TVA, TTC et « Quatorze mille dix dirhams »</figcaption></figure>
-        <figure class="rv"><div class="paper"><img class="zoomable" src="img/doc_bc.webp" alt="Bon de commande imprimé" loading="lazy" width="910" height="1036"></div><figcaption><b>Bon de commande</b> · livraison prévue, signatures</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_bl.webp" alt="Bon de livraison imprimé" loading="lazy" width="910" height="1123"></div><figcaption><b>Bon de livraison</b> · métrage, pièces, net à payer</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_facture.webp" alt="Facture imprimée avec TVA et montant en lettres" loading="lazy" width="910" height="1022"></div><figcaption><b>Facture</b> · HT, TVA, TTC et « Quatorze mille dix dirhams »</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_bc.webp" alt="Bon de commande imprimé" loading="lazy" width="910" height="1036"></div><figcaption><b>Bon de commande</b> · livraison prévue, signatures</figcaption></figure>
       </div>
     </div>
   </section>
@@ -1574,7 +1587,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Le même stock sur tous les postes et tous les comptes, vérifié chaque minute</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="ds_stock" src="img/ds_stock.webp" alt="Stock par article et par dépôt" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="ds_stock" src="/img/ds_stock.webp" alt="Stock par article et par dépôt" loading="lazy" width="1800" height="1075"></div>
     </div>
     <div class="feat flip">
       <div class="txt rv">
@@ -1587,7 +1600,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Un mouvement n'est jamais appliqué deux fois, même reçu deux fois par le réseau</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="ds_mouvements" src="img/ds_mouvements.webp" alt="Historique des mouvements de stock" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="ds_mouvements" src="/img/ds_mouvements.webp" alt="Historique des mouvements de stock" loading="lazy" width="1800" height="1075"></div>
     </div>
     <div class="feat">
       <div class="txt rv">
@@ -1595,7 +1608,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>La liste de commande se fait toute seule</h2>
         <p>Les articles passés sous leur seuil, par dépôt, avec la quantité manquante. Même un article neuf jamais mouvementé est signalé.</p>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="ds_reappro" src="img/ds_reappro.webp" alt="Articles à réapprovisionner" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="ds_reappro" src="/img/ds_reappro.webp" alt="Articles à réapprovisionner" loading="lazy" width="1800" height="1075"></div>
     </div>
     <div class="feat flip">
       <div class="txt rv">
@@ -1609,7 +1622,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Aperçu avec zoom, impression et PDF ; les articles à 0 ne sont ni imprimés ni exportés</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="ds_inventaire" src="img/ds_inventaire.webp" alt="Inventaire valorisé" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="ds_inventaire" src="/img/ds_inventaire.webp" alt="Inventaire valorisé" loading="lazy" width="1800" height="1075"></div>
     </div>
     <div class="feat">
       <div class="txt rv">
@@ -1621,12 +1634,12 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span><b>Règlements</b> en espèces, chèque, effet ou virement ; « Marquer débité » quand le chèque passe</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Fiche fournisseur</b> : ce que vous devez en une ligne, relevé de compte, puis prix moyen et dernier prix par article</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Chiffre d'affaires</b> par fournisseur et par mois, avec la part de chacun</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Solde de départ (ce que vous lui deviez avant Digi)</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Solde de départ (ce que vous lui deviez avant DigiGestion)</span></li>
         </ul>
       </div>
       <div class="shot-stack rv">
-        <div class="win"><img class="shot zoomable" data-shot="ds_fournisseurs" src="img/ds_fournisseurs.webp" alt="Situation des fournisseurs : achats, réglé, dû" loading="lazy" width="1800" height="1075"></div>
-        <div class="win"><img class="shot zoomable" data-shot="ds_four_fiche" src="img/ds_four_fiche.webp" alt="Relevé de compte d'un fournisseur" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="ds_fournisseurs" src="/img/ds_fournisseurs.webp" alt="Situation des fournisseurs : achats, réglé, dû" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="ds_four_fiche" src="/img/ds_four_fiche.webp" alt="Relevé de compte d'un fournisseur" loading="lazy" width="1800" height="1075"></div>
       </div>
     </div>
 
@@ -1636,7 +1649,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>D'un dépôt à l'autre en une saisie</h2>
         <p>Sortie du dépôt de départ et entrée dans celui d'arrivée en même temps, avec un numéro T-… Supprimer le transfert remet tout comme avant.</p>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="ds_transferts" src="img/ds_transferts.webp" alt="Transferts entre dépôts" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="ds_transferts" src="/img/ds_transferts.webp" alt="Transferts entre dépôts" loading="lazy" width="1800" height="1075"></div>
     </div>
 
     <div class="feat">
@@ -1649,7 +1662,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>« Utiliser comme prix de revient » en un clic</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="ds_historique" src="img/ds_historique.webp" alt="Historique d'un article et prix moyen d'achat" loading="lazy" width="1800" height="1075"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="ds_historique" src="/img/ds_historique.webp" alt="Historique d'un article et prix moyen d'achat" loading="lazy" width="1800" height="1075"></div>
     </div>
 
     <div class="feat flip">
@@ -1663,8 +1676,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
       </div>
       <div class="shot-stack rv">
-        <div class="win"><img class="shot zoomable" data-shot="dlg_etiquettes" src="img/dlg_etiquettes.webp" alt="Choix des étiquettes à imprimer" loading="lazy" width="1200" height="768"></div>
-        <div class="paper"><img class="zoomable" src="img/doc_etiquettes.webp" alt="Planche d'étiquettes code-barres" loading="lazy" width="910" height="528"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_etiquettes" src="/img/dlg_etiquettes.webp" alt="Choix des étiquettes à imprimer" loading="lazy" width="1200" height="768"></div>
+        <div class="paper"><img class="zoomable" src="/img/doc_etiquettes.webp" alt="Planche d'étiquettes code-barres" loading="lazy" width="910" height="528"></div>
       </div>
     </div>
     <div class="feat flip">
@@ -1674,8 +1687,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <p>Saisissez la quantité comptée : l'écart est calculé et l'ajustement enregistré. Le <b>Bilan des pertes</b> liste toutes les casses d'une période avec leur valeur au prix de revient, pour justifier l'écart au comptable.</p>
       </div>
       <div class="shot-stack rv">
-        <div class="win"><img class="shot zoomable" data-shot="ds_comptage" src="img/ds_comptage.webp" alt="Comptage physique" loading="lazy" width="1800" height="1075"></div>
-        <div class="win"><img class="shot zoomable" data-shot="dlg_pertes" src="img/dlg_pertes.webp" alt="Bilan des pertes valorisé" loading="lazy" width="1320" height="672"></div>
+        <div class="win"><img class="shot zoomable" data-shot="ds_comptage" src="/img/ds_comptage.webp" alt="Comptage physique" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_pertes" src="/img/dlg_pertes.webp" alt="Bilan des pertes valorisé" loading="lazy" width="1320" height="672"></div>
       </div>
     </div>
   </div>
@@ -1753,7 +1766,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <li><svg><use href="#i-check"/></svg><span>Plusieurs documents à la suite ? « 1 scan à valider » s'affiche en bas à droite</span></li>
         </ul>
       </div>
-      <div class="win rv"><img class="shot zoomable" data-shot="dlg_scan_cheque" src="img/dlg_scan_cheque.webp" alt="Écran de validation d'un chèque scanné : image du chèque, champs remplis, date postdatée en orange" loading="lazy" width="1548" height="900"></div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_scan_cheque" src="/img/dlg_scan_cheque.webp" alt="Écran de validation d'un chèque scanné : image du chèque, champs remplis, date postdatée en orange" loading="lazy" width="1548" height="900"></div>
     </div>
 
     <div class="scan-grid">
@@ -1888,8 +1901,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           </ul>
         </div>
         <div class="shot-stack rv">
-          <div class="win"><img class="shot zoomable" data-shot="dlg_nouveau_compte" src="img/dlg_nouveau_compte.webp" alt="Création d'un compte employé avec ses accès" loading="lazy" width="864" height="574"></div>
-          <div class="win"><img class="shot zoomable" data-shot="dlg_login" src="img/dlg_login.webp" alt="Écran de connexion" loading="lazy" width="800" height="288"></div>
+          <div class="win"><img class="shot zoomable" data-shot="dlg_nouveau_compte" src="/img/dlg_nouveau_compte.webp" alt="Création d'un compte employé avec ses accès" loading="lazy" width="864" height="574"></div>
+          <div class="win"><img class="shot zoomable" data-shot="dlg_login" src="/img/dlg_login.webp" alt="Écran de connexion" loading="lazy" width="800" height="288"></div>
         </div>
       </div>
       <div class="feat flip" style="margin-top:40px">
@@ -1908,7 +1921,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
             <li><svg><use href="#i-check"/></svg><span>Une mise à jour ou une désinstallation ne touche jamais aux données</span></li>
           </ul>
         </div>
-        <div class="win rv"><img class="shot zoomable" data-shot="dlg_sauvegarde_drive" src="img/dlg_sauvegarde_drive.webp" alt="Paramètres › Sauvegarde : clé USB et Google Drive" loading="lazy" width="1800" height="1396"></div>
+        <div class="win rv"><img class="shot zoomable" data-shot="dlg_sauvegarde_drive" src="/img/dlg_sauvegarde_drive.webp" alt="Paramètres › Sauvegarde : clé USB et Google Drive" loading="lazy" width="1800" height="1396"></div>
       </div>
       <div class="feat" style="margin-top:40px">
         <div class="txt rv">
@@ -1920,7 +1933,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
             <button type="button" data-shot-theme="dark" aria-pressed="false">Sombre</button>
           </div>
         </div>
-        <div class="win rv"><img class="shot zoomable" data-shot="bienvenue" src="img/bienvenue.webp" alt="Écran d'accueil personnalisé" loading="lazy" width="1800" height="1075"></div>
+        <div class="win rv"><img class="shot zoomable" data-shot="bienvenue" src="/img/bienvenue.webp" alt="Écran d'accueil personnalisé" loading="lazy" width="1800" height="1075"></div>
       </div>
     </div>
   </section>
@@ -1952,10 +1965,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>Règles communes à tous les imports</h2>
         <div class="g-rules">
           <div><svg><use href="#i-list"/></svg><p><b>La première ligne contient les noms des colonnes.</b> Les données commencent à la ligne 2.</p></div>
-          <div><svg><use href="#i-swap"/></svg><p><b>L'ordre des colonnes est libre.</b> Les colonnes que Digi ne connaît pas sont simplement ignorées.</p></div>
+          <div><svg><use href="#i-swap"/></svg><p><b>L'ordre des colonnes est libre.</b> Les colonnes que DigiGestion ne connaît pas sont simplement ignorées.</p></div>
           <div><svg><use href="#i-search"/></svg><p><b>Majuscules et accents des en-têtes ignorés</b> (« Téléphone » = « telephone »), sauf pour les échéances.</p></div>
           <div><svg><use href="#i-file"/></svg><p><b>Formats lus :</b> .xlsx, .xls, .xlsm, .ods, .csv, .tsv, .txt. Seule la première feuille est lue (sauf le stock, voir plus bas).</p></div>
-          <div><svg><use href="#i-shield"/></svg><p><b>Aperçu avant import :</b> Digi montre chaque ligne et son problème. Rien n'est enregistré avant « Importer ».</p></div>
+          <div><svg><use href="#i-shield"/></svg><p><b>Aperçu avant import :</b> DigiGestion montre chaque ligne et son problème. Rien n'est enregistré avant « Importer ».</p></div>
           <div><svg><use href="#i-users"/></svg><p><b>Les noms sont comparés</b> sans tenir compte des majuscules, des accents mal codés et des espaces en trop.</p></div>
         </div>
         <div class="g-note"><b>Nombres :</b> écrivez <code>1200,50</code> ou <code>1200.50</code>. Évitez <code>1.200,50</code> (point des milliers) et le texte autour du nombre (<code>593 m</code>, <code>1200 dh</code>) : selon le fichier, la ligne est refusée ou le montant lu comme 0.</div>
@@ -1963,7 +1976,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 
       <section class="g-block" id="g-ordre">
         <h2>Dans quel ordre importer ?</h2>
-        <p class="g-sub">Certains fichiers ont besoin que les clients existent déjà dans Digi.</p>
+        <p class="g-sub">Certains fichiers ont besoin que les clients existent déjà dans DigiGestion.</p>
         <ol class="g-order">
           <li><b>Articles &amp; activités</b><span>la liste de vos articles et leur prix de base</span></li>
           <li><b>Clients</b><span>avec leur solde de départ</span></li>
@@ -2012,12 +2025,12 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
             <li>Solde écrit <code>1.200,50</code> ou <code>1200 DH</code> : lu comme <b>0</b>, sans message. Écrivez <code>1200,50</code>.</li>
-            <li>Client déjà dans Digi : vous choisissez « Ignorer » ou « Mettre à jour ». La mise à jour change ville, téléphone, commercial… mais <b>jamais</b> le solde ni l'historique.</li>
+            <li>Client déjà dans DigiGestion : vous choisissez « Ignorer » ou « Mettre à jour ». La mise à jour change ville, téléphone, commercial… mais <b>jamais</b> le solde ni l'historique.</li>
             <li>Les colonnes vides ne posent aucun problème.</li>
             <li>Téléphone, code client ou solde tapés comme nombres dans Excel : lus correctement.</li>
           </ul></div>
         </div>
-        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="modeles/modele_clients.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a><a class="btn btn-ghost btn-sm" href="modeles/modele_clients.csv" download><svg><use href="#i-dl"/></svg>Modèle CSV</a></div><!--/MODELES-->
+        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_clients.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a><a class="btn btn-ghost btn-sm" href="/modeles/modele_clients.csv" download><svg><use href="#i-dl"/></svg>Modèle CSV</a></div><!--/MODELES-->
       </article>
 
       <!-- ======================= 2. ARTICLES ======================= -->
@@ -2047,7 +2060,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </table></div>
         <div class="g-two">
           <div class="g-ko"><h4><svg><use href="#i-x"/></svg>Piège</h4><ul>
-            <li><b>Si les colonnes ne s'appellent pas exactement « Article » et « Activité »</b>, Digi lit le fichier dans l'ancien format : <b>chaque colonne devient une activité</b>. Un fichier « Désignation | Famille » créerait les activités « Désignation » et « Famille ».</li>
+            <li><b>Si les colonnes ne s'appellent pas exactement « Article » et « Activité »</b>, DigiGestion lit le fichier dans l'ancien format : <b>chaque colonne devient une activité</b>. Un fichier « Désignation | Famille » créerait les activités « Désignation » et « Famille ».</li>
             <li>Ligne sans article ou sans activité : ignorée.</li>
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
@@ -2055,7 +2068,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
             <li>Le bouton « Exporter la liste actuelle… » donne un fichier déjà au bon format.</li>
           </ul></div>
         </div>
-        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="modeles/modele_articles.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a></div><!--/MODELES-->
+        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_articles.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a></div><!--/MODELES-->
       </article>
 
       <!-- ======================= 3. TARIFS ======================= -->
@@ -2079,7 +2092,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <thead><tr><th>Colonne</th><th>Aussi accepté</th><th>À écrire</th></tr></thead>
           <tbody>
             <tr><td><b>Article</b> <span class="req">obligatoire</span></td><td>Nom article</td><td>Le nom de l'article.</td></tr>
-            <tr><td><b>Client</b></td><td>Nom client</td><td>Vide pour un prix de base. Sinon, un client <b>déjà présent dans Digi</b>.</td></tr>
+            <tr><td><b>Client</b></td><td>Nom client</td><td>Vide pour un prix de base. Sinon, un client <b>déjà présent dans DigiGestion</b>.</td></tr>
             <tr><td><b>Prix</b></td><td>—</td><td>Prix de base si la ligne n'a pas de client, prix spécial sinon.</td></tr>
             <tr><td><b>Prix de base</b></td><td>Prix base</td><td>Nombre supérieur à 0.</td></tr>
             <tr><td><b>Prix spécial</b></td><td>Prix special, Prix client</td><td>Nombre supérieur à 0.</td></tr>
@@ -2089,7 +2102,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           <div class="g-ko"><h4><svg><use href="#i-x"/></svg>Ligne refusée si</h4><ul>
             <li>Pas de colonne <b>Article</b> : tout le fichier est refusé.</li>
             <li>Article vide.</li>
-            <li>Client introuvable dans Digi.</li>
+            <li>Client introuvable dans DigiGestion.</li>
             <li>Prix illisible (<code>cinquante</code>, <code>55 dh</code> en minuscules) ou égal à 0 ou négatif.</li>
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
@@ -2098,7 +2111,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
             <li>L'import ne supprime jamais un tarif absent du fichier.</li>
           </ul></div>
         </div>
-        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="modeles/modele_tarifs.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a></div><!--/MODELES-->
+        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_tarifs.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a></div><!--/MODELES-->
       </article>
 
       <!-- ======================= 4. ECHEANCES ======================= -->
@@ -2122,11 +2135,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <div class="tbl-wrap"><table class="g-cols">
           <thead><tr><th>Colonne (titre exact)</th><th>À écrire</th></tr></thead>
           <tbody>
-            <tr><td><b>Client</b> <span class="req">obligatoire</span></td><td>Le nom du client <b>tel qu'il existe dans Digi</b>. Majuscules, accents, espaces en trop et « M. / Mme » au début sont tolérés.</td></tr>
+            <tr><td><b>Client</b> <span class="req">obligatoire</span></td><td>Le nom du client <b>tel qu'il existe dans DigiGestion</b>. Majuscules, accents, espaces en trop et « M. / Mme » au début sont tolérés.</td></tr>
             <tr><td><b>DateSaisie</b> <span class="req">obligatoire</span></td><td>Date de remise du chèque : vraie date Excel, ou texte <code>01/09/2026</code> (aussi <code>2026-09-01</code>, <code>01-09-2026</code>, <code>01/09/26</code>).</td></tr>
             <tr><td><b>MontantReg</b> <span class="req">obligatoire</span></td><td>Montant en <b>cellule Nombre</b> : <code>8400</code>, <code>15000,5</code>. Un montant en texte avec espaces (<code>5 000,50</code>) est lu comme 0.</td></tr>
             <tr><td><b>Mode Reglement</b> <span class="req">obligatoire</span></td><td><code>Chèque</code> ou <code>Cheque</code> → Chèque à échéance. <code>Traite</code> ou <code>Effet</code> → Effet. Rien d'autre.</td></tr>
-            <tr><td><b>Num</b> <span class="req">colonne obligatoire</span></td><td>Numéro du chèque ou de l'effet. Peut être vide : Digi crée alors un numéro provisoire « SN-… ».</td></tr>
+            <tr><td><b>Num</b> <span class="req">colonne obligatoire</span></td><td>Numéro du chèque ou de l'effet. Peut être vide : DigiGestion crée alors un numéro provisoire « SN-… ».</td></tr>
             <tr><td><b>DateEcheance</b> <span class="req">obligatoire</span></td><td>Date d'échéance : vraie date Excel, ou texte <code>30/11/2026</code>.</td></tr>
             <tr><td><b>Payeur</b></td><td>Facultatif. S'il diffère du client, il est noté dans la ligne (« Payeur : … »).</td></tr>
           </tbody>
@@ -2134,7 +2147,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <div class="g-two">
           <div class="g-ko"><h4><svg><use href="#i-x"/></svg>Refusé</h4><ul>
             <li>Titres différents : <code>Date saisie</code> (avec espace), <code>Montant</code>, <code>Mode règlement</code> (<b>avec accent</b>) ou <code>Date échéance</code> ne sont <b>pas reconnus</b> : tout le fichier est refusé.</li>
-            <li>Client vide ou introuvable dans Digi : ligne refusée. Importez d'abord vos clients.</li>
+            <li>Client vide ou introuvable dans DigiGestion : ligne refusée. Importez d'abord vos clients.</li>
             <li>Mode inconnu (<code>Virement</code>, <code>Espèce</code>, <code>LCN</code>…) : ligne refusée.</li>
             <li>Échéance vide ou illisible (<code>fin novembre</code>, <code>30.11.2026</code>) : ligne refusée.</li>
           </ul></div>
@@ -2144,7 +2157,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
             <li>Un chèque « En attente » baisse le Solde du client, pas son Instance : c'est normal.</li>
           </ul></div>
         </div>
-        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="modeles/modele_echeances.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a><a class="btn btn-ghost btn-sm" href="modeles/modele_echeances.xls" download><svg><use href="#i-dl"/></svg>Modèle .xls (ancien format)</a></div><!--/MODELES-->
+        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_echeances.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a><a class="btn btn-ghost btn-sm" href="/modeles/modele_echeances.xls" download><svg><use href="#i-dl"/></svg>Modèle .xls (ancien format)</a></div><!--/MODELES-->
       </article>
 
       <!-- ======================= 5. STOCK ======================= -->
@@ -2184,12 +2197,12 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
             <li>La quantité <b>remplace</b> le stock (ce n'est pas un ajout).</li>
-            <li>Classeur à plusieurs feuilles (.xlsx) : Digi trouve seul la feuille qui a les colonnes Article / Dépôt / Quantité.</li>
+            <li>Classeur à plusieurs feuilles (.xlsx) : DigiGestion trouve seul la feuille qui a les colonnes Article / Dépôt / Quantité.</li>
             <li>Même article et même dépôt sur deux lignes : la dernière ligne gagne.</li>
             <li>Une unité écrite autrement (<code>m</code>, <code>mètres</code>, <code>pièce</code>) n'est pas refusée mais s'affichera mal : écrivez <code>Mètre</code> ou <code>Quantité</code>.</li>
           </ul></div>
         </div>
-        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="modeles/modele_stock.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a></div><!--/MODELES-->
+        <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_stock.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a></div><!--/MODELES-->
       </article>
 
       <!-- ======================= VERIFICATEUR ======================= -->
@@ -2305,7 +2318,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 <section class="page" id="p-simulateurs" data-page="simulateurs">
   <div class="wrap page-hero">
     <span class="eyebrow">Simulateurs</span>
-    <h1>Essayez la logique de Digi, ici, maintenant.</h1>
+    <h1>Essayez la logique de DigiGestion, ici, maintenant.</h1>
     <p class="lead">Ces simulateurs reprennent les règles de calcul du logiciel : prix suggérés, remises, TVA sur prix TTC, montant en lettres, solde et instance, débit du stock. Les données sont fictives.</p>
   </div>
   <div class="wrap" style="display:grid;gap:36px;padding-bottom:80px">
@@ -2383,7 +2396,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
             <div class="range"><label for="rCh">Chèques et effets reçus par semaine <b id="oCh">25</b></label><input type="range" id="rCh" min="0" max="200" step="5" value="25"></div>
             <div class="range"><label for="rMin">Minutes par BL aujourd'hui (écrire, recopier, calculer) <b id="oMin">8</b></label><input type="range" id="rMin" min="3" max="20" step="1" value="8"></div>
             <div class="range"><label for="rInv">Heures par inventaire mensuel <b id="oInv">6</b></label><input type="range" id="rInv" min="0" max="30" step="1" value="6"></div>
-            <p style="font-size:13.5px;color:var(--ink-3)">Hypothèses : 2 minutes par BL avec Digi (prix et totaux automatiques), 3 minutes de suivi gagnées par chèque, inventaire réduit de moitié. Mois de 4,3 semaines.</p>
+            <p style="font-size:13.5px;color:var(--ink-3)">Hypothèses : 2 minutes par BL avec DigiGestion (prix et totaux automatiques), 3 minutes de suivi gagnées par chèque, inventaire réduit de moitié. Mois de 4,3 semaines.</p>
           </div>
           <div class="big-out"><span>Temps gagné chaque mois</span><b id="oHours">0 h</b><span id="oDays">soit 0 journée de travail</span></div>
         </div>
@@ -2474,7 +2487,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="faq">
         <details><summary>Faut-il une connexion internet ?</summary><p>Non pour le travail de tous les jours : DigiGestion fonctionne sur votre ordinateur et votre réseau local, et la licence se vérifie sans internet. Internet sert seulement au scan par téléphone, aux mises à jour automatiques, à la copie sur Google Drive et au VPN entre deux agences. Sans internet, tout le reste marche comme avant.</p></details>
         <details><summary>Puis-je scanner mes chèques avec mon téléphone ?</summary><p>Oui. Le chèque, l'effet ou le bon de livraison photographié arrive dans DigiClient déjà rempli : montant, numéro, échéance, client. Vous vérifiez, puis vous cliquez « Valider » : rien n'est enregistré sans ce clic. Le scan a besoin d'internet. <a href="#scan">Voir comment ça marche</a>.</p></details>
-        <details><summary>Sur quels ordinateurs fonctionne Digi ?</summary><p>Sur Windows (10 et 11). L'installateur place le programme dans « Program Files » et les données dans un dossier protégé, jamais touché par une mise à jour ou une désinstallation.</p></details>
+        <details><summary>Sur quels ordinateurs fonctionne DigiGestion ?</summary><p>Sur Windows (10 et 11). L'installateur place le programme dans « Program Files » et les données dans un dossier protégé, jamais touché par une mise à jour ou une désinstallation.</p></details>
         <details><summary>Combien de postes puis-je connecter ?</summary><p>Un poste principal héberge les données, et autant de postes secondaires que nécessaire s'y connectent sur le réseau local. Chaque employé a son propre compte, avec ses propres droits.</p></details>
         <details><summary>Où sont stockées mes données ?</summary><p>Chez vous, sur le poste principal. Vos clients, opérations et stock ne sont envoyés sur aucun serveur extérieur. Seules exceptions, si vous les activez : la copie sur votre propre Google Drive, et les images scannées, envoyées pour être lues puis gardées seulement sur votre PC. Sauvegarde automatique chaque jour, copie sur clé USB, export complet vers Excel à tout moment.</p></details>
         <details><summary>Je travaille avec Excel. Puis-je reprendre mes fichiers ?</summary><p>Oui : import des clients (avec leur solde et instance de départ), des échéances, des tarifs, de la correspondance article/activité et du stock initial. L'aperçu signale chaque ligne illisible avant l'import.</p></details>
@@ -2493,7 +2506,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
   <div class="wrap page-hero">
     <span class="eyebrow">Contact &amp; assistance</span>
     <h1>Une question ? Un essai ? Écrivez-nous.</h1>
-    <p class="lead">Réponse rapide par WhatsApp ou par e-mail. Pour activer votre licence, joignez simplement le code machine affiché par Digi.</p>
+    <p class="lead">Réponse rapide par WhatsApp ou par e-mail. Pour activer votre licence, joignez simplement le code machine affiché par DigiGestion.</p>
   </div>
   <div class="wrap" style="padding-bottom:80px">
     <div class="contact">
@@ -2518,7 +2531,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <div class="ccard rv">
           <span class="lab">Dans le logiciel</span>
           <p style="color:var(--ink-2)">Menu <b>Aide › Contact et assistance…</b> dans DigiClient comme dans DigiStock. Le numéro et l'e-mail figurent aussi dans la fenêtre de licence.</p>
-          <div class="win" style="margin-top:10px"><img class="shot" data-shot="dlg_licence" src="img/dlg_licence.webp" alt="Fenêtre de licence avec le code machine et le contact" loading="lazy" width="1120" height="344"></div>
+          <div class="win" style="margin-top:10px"><img class="shot" data-shot="dlg_licence" src="/img/dlg_licence.webp" alt="Fenêtre de licence avec le code machine et le contact" loading="lazy" width="1120" height="344"></div>
         </div>
       </div>
       <form class="cf rv" id="cf" novalidate>
@@ -2565,7 +2578,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
     <div><h5>Le logiciel</h5><a href="#digiclient">DigiClient</a><a href="#digistock">DigiStock</a><a href="#scan">Scan par téléphone</a><a href="#multiposte">Réseau &amp; sécurité</a><a href="#captures">Captures</a></div>
     <div><h5>Essayer</h5><a href="#simulateurs">Simulateurs</a><a href="#astuces">Astuces</a><a href="#guide">Guide des imports</a><a href="#tarifs">Licences</a><a class="dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener">Télécharger pour Windows</a></div>
     <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;word-break:break-all">digiclientstock@gmail.com</span><a href="#contact">Écrire un message</a></div>
-    <div class="legal"><span>© <span id="yr">2026</span> DigiGestion — DigiClient &amp; DigiStock. Tous droits réservés.</span><span>Captures réalisées avec des données de démonstration fictives.</span></div>
+    <div class="legal"><span>© <span id="yr">2026</span> DigiGestion — DigiClient &amp; DigiStock. Tous droits réservés.</span><span><a href="/" hreflang="fr" lang="fr" data-lang-lien="fr">Français</a> · <a href="/en/" hreflang="en" lang="en" data-lang-lien="en">English</a> · <a href="/darija/" hreflang="ar-MA" lang="ary" data-lang-lien="ary">الدارجة</a></span><span>Captures réalisées avec des données de démonstration fictives.</span></div>
   </div>
 </footer>
 
@@ -2580,11 +2593,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 </div>
 <div class="toast" id="toast" role="status"></div>
 <!-- =============================== ASSISTANT =============================== -->
-<button class="ai-fab" id="aiFab" type="button" aria-controls="aiPanel" aria-expanded="false"><span class="ai-dot"></span><svg><use href="#i-bolt"/></svg><span class="ai-fab-t">Une question sur Digi ?</span></button>
-<section class="ai-panel" id="aiPanel" role="dialog" aria-label="Assistant Digi" hidden>
+<button class="ai-fab" id="aiFab" type="button" aria-controls="aiPanel" aria-expanded="false"><span class="ai-dot"></span><svg><use href="#i-bolt"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
+<section class="ai-panel" id="aiPanel" role="dialog" aria-label="Assistant DigiGestion" hidden>
   <header class="ai-head">
     <span class="mark" aria-hidden="true">D</span>
-    <div><b>Assistant Digi</b><small id="aiMode">Prix, essai et utilisation du logiciel</small></div>
+    <div><b>Assistant DigiGestion</b><small id="aiMode">Prix, essai et utilisation du logiciel</small></div>
     <button class="ai-x" type="button" id="aiClose" aria-label="Fermer l'assistant"><svg><use href="#i-x"/></svg></button>
   </header>
   <div class="ai-log" id="aiLog" aria-live="polite"></div>
@@ -2768,11 +2781,11 @@ window.DIGI_KB = [
  cat:"Comptabilité",
  t:"Activer le mode comptable",
  k:"mode comptable activer desactiver comptabilite compta numerotation factures verrouiller numero bl suite sans trou doublon reglage parametre",
- a:"Le mode comptable est pour les entreprises qui donnent leurs chiffres à un comptable. Activé, Digi donne lui-même le numéro de chaque BL (= numéro de facture) et on ne peut plus le modifier, un BL s'annule au lieu de se supprimer, et l'export comptable du mois devient disponible.",
+ a:"Le mode comptable est pour les entreprises qui donnent leurs chiffres à un comptable. Activé, DigiGestion donne lui-même le numéro de chaque BL (= numéro de facture) et on ne peut plus le modifier, un BL s'annule au lieu de se supprimer, et l'export comptable du mois devient disponible.",
  s:["Outils › « Mode comptable… » (compte administrateur).","Cochez « Activer le mode comptable sur ce poste ».","Renseignez l'ICE et l'IF de votre entreprise ; vérifiez le « Prochain numéro de BL ».","« Enregistrer ». Faites de même sur chaque poste qui fait des BL."],
  p:"DigiClient › Outils › Mode comptable",
  img:"dlg_mode_comptable",
- n:"Désactivé par défaut : sans comptable, Digi marche exactement comme avant (BL modifiables et supprimables). Le réglage se fait poste par poste. On peut le désactiver à tout moment.",
+ n:"Désactivé par défaut : sans comptable, DigiGestion marche exactement comme avant (BL modifiables et supprimables). Le réglage se fait poste par poste. On peut le désactiver à tout moment.",
  q:"Activer le mode comptable ?",
  ic:"i-lock",
  b:["Outils › « Mode comptable… »","Cochez « Activer le mode comptable »","ICE de l'entreprise, puis « Enregistrer »"]},
@@ -2790,25 +2803,25 @@ window.DIGI_KB = [
  b:["Clients › modifier le client","Cases « ICE » et « IF »","Imprimé sur la facture"]},
 {id:"as-numero-facture",
  cat:"Comptabilité",
- t:"Numéros de factures : continuer la suite que j'avais avant Digi",
+ t:"Numéros de factures : continuer la suite que j'avais avant DigiGestion",
  k:"numero facture numerotation suite continuer derniere facture premier numero prochain numero commencer a partir de bl ancien logiciel nouveau client changer numero depart",
- a:"Dans Digi, le numéro de facture est le numéro du BL : automatique (année + compteur, 2600001, 2600002…), sans doublon. Si vous aviez déjà des factures avant Digi, indiquez le numéro qui suit votre dernière facture : Digi continue ensuite tout seul.",
+ a:"Dans DigiGestion, le numéro de facture est le numéro du BL : automatique (année + compteur, 2600001, 2600002…), sans doublon. Si vous aviez déjà des factures avant DigiGestion, indiquez le numéro qui suit votre dernière facture : DigiGestion continue ensuite tout seul.",
  s:["Outils › « Mode comptable… ».","« Prochain numéro de BL » : tapez le numéro qui suit votre dernière facture, par exemple 2600351.","« Enregistrer » : le prochain BL prendra ce numéro, puis 2600352, etc."],
  p:"DigiClient › Outils › Mode comptable › Prochain numéro de BL",
  img:"dlg_mode_comptable",
  n:"Le numéro commence toujours par l'année sur 2 chiffres (26 pour 2026), suivie de 5 chiffres. On ne peut jamais revenir en arrière (sinon deux factures auraient le même numéro). Le compteur repart à 00001 chaque 1er janvier.",
  q:"Continuer ma suite de factures ?",
  ic:"i-list",
- b:["Outils › « Mode comptable… »","« Prochain numéro de BL » : ex. 2600351","Digi continue tout seul"]},
+ b:["Outils › « Mode comptable… »","« Prochain numéro de BL » : ex. 2600351","DigiGestion continue tout seul"]},
 {id:"as-compta-bl-bloque",
  cat:"Comptabilité",
  t:"Mode comptable : je ne peux plus supprimer un BL ni changer son numéro",
  k:"supprimer bl impossible refuse bloque numero bl grise modifier numero mode comptable erreur bl supprimer client facture trou suite",
- a:"C'est voulu : en mode comptable, la suite des numéros de factures doit rester complète, sans trou ni doublon. Le numéro est donné par Digi et ne se modifie pas. Un BL ne se supprime pas : on l'annule, il garde son numéro avec la mention « annulé ».",
+ a:"C'est voulu : en mode comptable, la suite des numéros de factures doit rester complète, sans trou ni doublon. Le numéro est donné par DigiGestion et ne se modifie pas. Un BL ne se supprime pas : on l'annule, il garde son numéro avec la mention « annulé ».",
  s:["Erreur sur une ligne : fiche du client › cliquez sur le BL › « Bon de livraison ▾ » › « Modifier le BL » (on peut retirer une ligne, changer une quantité ou un prix).","Tout le BL est faux ou le client se désiste : « Bon de livraison ▾ » › « Annuler ce BL », puis refaites un BL (il prendra le numéro suivant).","Un client qui a des BL ne se supprime pas non plus : utilisez « Archiver »."],
  p:"DigiClient › Fiche client › Bon de livraison ▾",
  img:"dc_fiche",
- n:"Dans l'export comptable, un BL annulé apparaît en gris avec 0 : le comptable voit la suite complète. Un BL scanné prend aussi le numéro de Digi (pas celui écrit sur le papier). Pas de comptable ? Désactivez le mode comptable : tout redevient modifiable.",
+ n:"Dans l'export comptable, un BL annulé apparaît en gris avec 0 : le comptable voit la suite complète. Un BL scanné prend aussi le numéro de DigiGestion (pas celui écrit sur le papier). Pas de comptable ? Désactivez le mode comptable : tout redevient modifiable.",
  q:"BL impossible à supprimer ?",
  ic:"i-ban",
  b:["C'est le mode comptable","Erreur : « Modifier le BL »","Tout faux : « Annuler ce BL »"]},
@@ -2820,7 +2833,7 @@ window.DIGI_KB = [
  s:["Ventes : les factures (= BL), les bons de retour et avoirs en sens inverse, les BL annulés en gris à 0.","Encaissements : chèque ou effet reçu (3425), encaissé (banque 5141), revenu impayé (retour au client 3421) ; espèces en caisse 5161, virements et versements en banque.","Achats et fournisseurs : achats de DigiStock (6111 en HT, TVA récupérable 3455, fournisseur 4411) et paiements aux fournisseurs (effet remis : 4415, puis banque quand il est débité).","Stock fin de mois : quantité de tous les dépôts × prix de revient de chaque article.","Récap : les totaux du mois, la TVA du mois (collectée − récupérable) et des remarques à vérifier."],
  p:"Fichier « Export comptable AAAA-MM … .xlsx »",
  img:"doc_export_comptable",
- n:"Les prix de vente de Digi sont TTC : le HT et la TVA sont calculés comme sur la facture imprimée, au centime près. Les paiements en espèces ou virement encore « En attente » ne sont pas comptés (signalés dans le Récap). La TVA du mois est indicative : c'est le comptable qui fait la déclaration.",
+ n:"Les prix de vente de DigiGestion sont TTC : le HT et la TVA sont calculés comme sur la facture imprimée, au centime près. Les paiements en espèces ou virement encore « En attente » ne sont pas comptés (signalés dans le Récap). La TVA du mois est indicative : c'est le comptable qui fait la déclaration.",
  q:"Lire l'export comptable ?",
  ic:"i-file",
  b:["Une ligne = une écriture","VT ventes, BQ banque, CA caisse, AC achats","Chaque onglet : Équilibré ? OUI"]},
@@ -2840,7 +2853,7 @@ window.DIGI_KB = [
  cat:"Comptabilité",
  t:"Achats fournisseurs : prix HT ou TTC, TVA récupérable",
  k:"achat achats fournisseur ht ttc tva recuperable taux tva achat 20 14 10 7 prix d achat hors taxe toutes taxes export comptable digistock",
- a:"Dans DigiStock, un achat a un seul prix. Pour l'export comptable, Digi considère par défaut que ce prix est TTC avec 20 % de TVA, et sépare tout seul le HT et la TVA récupérable. Si vous saisissez vos prix d'achat hors taxe, ou avec un autre taux, changez-le une fois.",
+ a:"Dans DigiStock, un achat a un seul prix. Pour l'export comptable, DigiGestion considère par défaut que ce prix est TTC avec 20 % de TVA, et sépare tout seul le HT et la TVA récupérable. Si vous saisissez vos prix d'achat hors taxe, ou avec un autre taux, changez-le une fois.",
  s:["Outils › « Mode comptable… » › « Achats fournisseurs (DigiStock) ».","« Les prix d'achat saisis sont » : TTC (TVA comprise) ou HT (hors taxe).","« TVA sur les achats » : 20 %, 14 %, 10 %, 7 %…, puis « Enregistrer »."],
  p:"DigiClient › Outils › Mode comptable › Achats fournisseurs",
  img:"dlg_mode_comptable",
@@ -3004,7 +3017,7 @@ window.DIGI_KB = [
  cat:"Commandes & livraisons",
  t:"Livrer un bon de commande en partie (livraison partielle)",
  k:"partiel partielle partiellement livrer une partie seulement pas tout reste a livrer bon de commande transformer en bl bl en deux fois quantite moins livraison incomplete",
- a:"Au moment de transformer un bon de commande en BL, Digi vous demande ce qui part ligne par ligne. Baissez la quantité « À livrer » : le BL ne contient que ça, et le reste attend sur la commande.",
+ a:"Au moment de transformer un bon de commande en BL, DigiGestion vous demande ce qui part ligne par ligne. Baissez la quantité « À livrer » : le BL ne contient que ça, et le reste attend sur la commande.",
  s:["Page « Devis et commandes » : sélectionnez le bon de commande › « Transformer en bon de livraison ».","Une fenêtre affiche pour chaque ligne : Commandé, Déjà livré, Reste, À livrer. Tapez la quantité qui part maintenant (ex. 150 au lieu de 250). Mettez 0 pour une ligne qui ne part pas.","« Préparer le bon de livraison » : le BL s'ouvre déjà rempli, avec son numéro automatique. Choisissez la source (dépôt) puis « Enregistrer le BL ».","La commande passe « Partiellement livrée », la colonne « Reste à livrer » affiche ce qui manque et « BL lié » garde le numéro du BL. Recommencez plus tard pour le reste : elle passera « Livrée »."],
  p:"DigiClient › Devis et commandes › Transformer en bon de livraison",
  img:"dlg_livrer_commandes",
@@ -3227,7 +3240,7 @@ window.DIGI_KB = [
  a:"Page « Articles » › « Archiver » : l'article disparaît partout (liste, tarifs, DigiStock), mais son stock et son historique sont gardés. « Afficher : Archivés » puis « Réactiver » le remet.",
  s:["Page « Articles » › sélectionnez l'article › « Archiver »."],
  p:"Articles",
- n:"« Supprimer… » n'efface définitivement qu'un article sans aucun historique ; sinon Digi propose de l'archiver."},
+ n:"« Supprimer… » n'efface définitivement qu'un article sans aucun historique ; sinon DigiGestion propose de l'archiver."},
 {id:"as-transfert",
  cat:"Stock & articles",
  t:"Déplacer de la marchandise d'un dépôt à un autre",
@@ -3305,7 +3318,7 @@ window.DIGI_KB = [
  s:["Page « Articles » › double-clic sur l'article › champ « Code-barres » : scannez le code (EAN-13, EAN-8, UPC…).","Dans le BL, le bon de retour, le devis, les mouvements, les achats, les transferts ou la recherche : cliquez dans « Article » et scannez."],
  p:"Articles › fiche article",
  img:"dc_articles",
- n:"Un article sans code ? En imprimant ses étiquettes, Digi lui en crée un. La touche Entrée de la douchette ne valide pas la fenêtre.",
+ n:"Un article sans code ? En imprimant ses étiquettes, DigiGestion lui en crée un. La touche Entrée de la douchette ne valide pas la fenêtre.",
  q:"Utiliser une douchette ?",
  ic:"i-search",
  b:["Articles › fiche › scannez le code-barres","Dans le BL, cliquez dans « Article »","Scannez : l'article se met tout seul"]},
@@ -3324,7 +3337,7 @@ window.DIGI_KB = [
  cat:"Stock & articles",
  t:"Corriger un article mal écrit ou fusionner deux doublons",
  k:"renommer fusionner article doublon mal ecrit faute corriger nom article double",
- a:"Dans la page « Articles », modifiez le nom : il change partout (opérations, BL, tarifs, stock). Si le nouveau nom existe déjà, Digi propose de fusionner les deux articles, stocks additionnés.",
+ a:"Dans la page « Articles », modifiez le nom : il change partout (opérations, BL, tarifs, stock). Si le nouveau nom existe déjà, DigiGestion propose de fusionner les deux articles, stocks additionnés.",
  s:["Page « Articles » › double-clic sur l'article (ou « Modifier… »).","Tapez le bon nom › « Enregistrer ».","Nom déjà pris : acceptez la fusion proposée. (Aussi : Outils › « Renommer / fusionner un article… »)."],
  p:"Articles › Modifier…",
  n:"La fusion est refusée si les unités diffèrent (mètre / unité). Pratique pour les doublons « CHENILLE-NEW » / « CHENILLE NEW »."},
@@ -3343,7 +3356,7 @@ window.DIGI_KB = [
  s:["DigiStock › Fournisseurs : réglez la période en haut.","Onglet « Fournisseurs » : la situation de tous ; « Fiche fournisseur » : le relevé ligne par ligne et ce que vous lui achetez.","« Imprimer le relevé » depuis la fiche."],
  p:"DigiStock › Fournisseurs",
  img:"ds_fournisseurs",
- n:"Vous lui deviez déjà de l'argent avant Digi ? Fiche › « Modifier le fournisseur… » › Solde de départ.",
+ n:"Vous lui deviez déjà de l'argent avant DigiGestion ? Fiche › « Modifier le fournisseur… » › Solde de départ.",
  q:"Combien je dois à un fournisseur ?",
  ic:"i-users",
  b:["DigiStock › « Fournisseurs »","Colonne « Solde dû » de chaque fournisseur","« Fiche fournisseur » : le relevé ligne par ligne"]},
@@ -3377,10 +3390,10 @@ window.DIGI_KB = [
  img:"ds_four_ca"},
 {id:"as-postes",
  cat:"Réseau & comptes",
- t:"Installer Digi sur plusieurs ordinateurs",
+ t:"Installer DigiGestion sur plusieurs ordinateurs",
  k:"plusieurs postes ordinateurs reseau poste principal secondaire installer deuxieme pc magasin bureau synchronisation adresse",
  a:"Le premier ordinateur garde les données (poste principal). Sur les autres, choisissez « Ce poste se connecte à un poste déjà installé » et tapez l'adresse du principal. Ils se synchronisent toutes les 15 secondes.",
- s:["Installez Digi sur le poste principal en premier. Son adresse s'affiche dans Paramètres › Réseau.","Sur chaque autre PC : installez, puis à la première question choisissez « se connecte à un poste déjà installé ».","Tapez l'adresse du poste PRINCIPAL et testez la connexion."],
+ s:["Installez DigiGestion sur le poste principal en premier. Son adresse s'affiche dans Paramètres › Réseau.","Sur chaque autre PC : installez, puis à la première question choisissez « se connecte à un poste déjà installé ».","Tapez l'adresse du poste PRINCIPAL et testez la connexion."],
  p:"Première installation / Paramètres › Réseau",
  img:"dlg_choix_poste",
  n:"En bas de la fenêtre : « ● Connecté au poste principal — à jour (11:42:05) ». Installez toujours la nouvelle version sur le principal d'abord. Deux agences éloignées peuvent être reliées par un VPN privé (Tailscale)."},
@@ -3398,7 +3411,7 @@ window.DIGI_KB = [
  cat:"Réseau & comptes",
  t:"Le stock n'est pas le même sur tous les postes",
  k:"stock different postes pc ordinateurs pas pareil negatif ecart deux pc synchronisation stock faux",
- a:"Depuis la 1.18.5, Digi remet le même stock sur tous les postes tout seul : chaque livraison a exactement une sortie de stock, et le stock initial du poste principal est envoyé aux autres. Il suffit d'installer la dernière version, sur le poste principal d'abord.",
+ a:"Depuis la 1.18.5, DigiGestion remet le même stock sur tous les postes tout seul : chaque livraison a exactement une sortie de stock, et le stock initial du poste principal est envoyé aux autres. Il suffit d'installer la dernière version, sur le poste principal d'abord.",
  s:["Installez la dernière version sur le poste principal et ouvrez-le.","Installez-la ensuite sur les autres postes.","Fusionnez les articles en double (avec tiret / avec espace) dans la page « Articles » : le stock était sur l'un, les livraisons sur l'autre."],
  p:"Tous les postes",
  n:"Le bas de la fenêtre affiche l'heure de la dernière synchronisation : « ● Connecté au poste principal — à jour (11:42:05) »."},
@@ -3424,26 +3437,26 @@ window.DIGI_KB = [
  n:"Numéro de secours perdu aussi : contactez l'assistance au 06 78 65 13 59 depuis le poste principal."},
 {id:"as-pas-ouvre",
  cat:"Réseau & comptes",
- t:"Digi ne s'ouvre pas ou ne trouve pas le poste principal",
+ t:"DigiGestion ne s'ouvre pas ou ne trouve pas le poste principal",
  k:"ne s ouvre pas demarre pas plante bloque ecran blanc ouvre pas lancer erreur connexion poste principal introuvable ne repond pas",
- a:"Vérifiez d'abord que le poste principal est allumé avec Digi ouvert, et que les deux PC sont sur le même réseau. L'écran de connexion d'un poste secondaire a un bouton « Adresse du poste principal… » pour corriger l'adresse et tester la connexion.",
- s:["Sur le poste principal : Digi doit être ouvert. Son adresse est dans Paramètres › Réseau.","Sur le poste secondaire : écran de connexion › « Adresse du poste principal… » › « Tester la connexion ».","Toujours bloqué ? Contactez l'assistance au 06 78 65 13 59 (WhatsApp)."],
+ a:"Vérifiez d'abord que le poste principal est allumé avec DigiGestion ouvert, et que les deux PC sont sur le même réseau. L'écran de connexion d'un poste secondaire a un bouton « Adresse du poste principal… » pour corriger l'adresse et tester la connexion.",
+ s:["Sur le poste principal : DigiGestion doit être ouvert. Son adresse est dans Paramètres › Réseau.","Sur le poste secondaire : écran de connexion › « Adresse du poste principal… » › « Tester la connexion ».","Toujours bloqué ? Contactez l'assistance au 06 78 65 13 59 (WhatsApp)."],
  p:"Écran de connexion",
  n:"Un poste secondaire s'ouvre quand même hors ligne pour un compte déjà connecté sur ce poste dans les 30 derniers jours."},
 {id:"as-sauvegarde",
  cat:"Sauvegardes",
  t:"Sauvegarder et restaurer mes données",
  k:"sauvegarde sauvegarder restaurer restauration copie securite cle usb perte donnees ctrl+s zip",
- a:"Digi sauvegarde tout seul chaque matin et à la fermeture, DigiClient et DigiStock dans le même fichier. En plus : copie automatique sur clé USB et sur Google Drive. Restaurer remet les deux modules à la même date, sur le poste principal.",
+ a:"DigiGestion sauvegarde tout seul chaque matin et à la fermeture, DigiClient et DigiStock dans le même fichier. En plus : copie automatique sur clé USB et sur Google Drive. Restaurer remet les deux modules à la même date, sur le poste principal.",
  s:["Fichier › « Sauvegarder la base » (Ctrl+S) ou « Sauvegarder vers… ».","Paramètres › Sauvegarde : choisissez une fois le dossier sur la clé USB et/ou dans Google Drive ; les copies se font ensuite toutes seules.","Pour revenir en arrière : Fichier › « Restaurer une sauvegarde… » sur le poste principal."],
  p:"Fichier › Sauvegarder / Restaurer",
- n:"Avant de restaurer, Digi garde une copie complète de l'état actuel. Les postes secondaires proposent ensuite de reprendre les données restaurées."},
+ n:"Avant de restaurer, DigiGestion garde une copie complète de l'état actuel. Les postes secondaires proposent ensuite de reprendre les données restaurées."},
 {id:"as-drive",
  cat:"Sauvegardes",
  t:"Sauvegarde automatique sur Google Drive",
  k:"google drive cloud internet sauvegarde en ligne copie drive panne ordinateur vol perte pc gmail",
- a:"Avec l'application gratuite « Google Drive pour ordinateur », Digi dépose chaque jour une copie vérifiée de vos données dans un dossier de votre Drive. Si le PC tombe en panne ou est volé, rien n'est perdu.",
- s:["Installez « Google Drive pour ordinateur » et connectez votre compte Google (un lecteur G:\\Mon Drive apparaît).","Outils › Paramètres › Sauvegarde › « Choisir le dossier dans Google Drive… » (ex. G:\\Mon Drive\\Sauvegardes Digi).","Cochez la copie automatique, réglez « Copier tous les » (1 jour) et « Copies conservées » (30), puis Enregistrer."],
+ a:"Avec l'application gratuite « Google Drive pour ordinateur », DigiGestion dépose chaque jour une copie vérifiée de vos données dans un dossier de votre Drive. Si le PC tombe en panne ou est volé, rien n'est perdu.",
+ s:["Installez « Google Drive pour ordinateur » et connectez votre compte Google (un lecteur G:\\Mon Drive apparaît).","Outils › Paramètres › Sauvegarde › « Choisir le dossier dans Google Drive… » (ex. G:\\Mon Drive\\Sauvegardes DigiGestion).","Cochez la copie automatique, réglez « Copier tous les » (1 jour) et « Copies conservées » (30), puis Enregistrer."],
  p:"Outils › Paramètres › Sauvegarde",
  img:"dlg_sauvegarde_drive",
  n:"Copie immédiate : Fichier › « Copier maintenant sur Google Drive ». À activer sur le poste principal. Seuls les fichiers « digi_drive_… » sont touchés, jamais vos autres fichiers.",
@@ -3457,7 +3470,7 @@ window.DIGI_KB = [
  a:"Dans « Restaurer une sauvegarde », la case « Garder les comptes de ce poste » (cochée par défaut) reprend clients, opérations, tarifs et stock d'une sauvegarde, sans prendre ses noms d'utilisateur et mots de passe.",
  s:["Sur le poste principal : Fichier › « Restaurer une sauvegarde… ».","Choisissez le fichier de sauvegarde (.zip).","Laissez « Garder les comptes de ce poste » cochée, puis confirmez."],
  p:"Fichier › Restaurer une sauvegarde",
- n:"Avant de restaurer, Digi garde une copie complète de l'état actuel. Décochez la case pour reprendre aussi les comptes de la sauvegarde."},
+ n:"Avant de restaurer, DigiGestion garde une copie complète de l'état actuel. Décochez la case pour reprendre aussi les comptes de la sauvegarde."},
 {id:"as-export",
  cat:"Sauvegardes",
  t:"Récupérer toutes mes données dans Excel",
@@ -3518,7 +3531,7 @@ window.DIGI_KB = [
  cat:"Confort & affichage",
  t:"Obtenir ou renouveler ma licence",
  k:"licence obtenir renouveler expiration expire essai acheter abonnement code machine",
- a:"Au premier lancement, Digi affiche un code machine. Envoyez-le par WhatsApp au 06 78 65 13 59 ou à digiclientstock@gmail.com : vous recevez un fichier de licence à charger. La date d'expiration s'affiche en haut à droite du logiciel.",
+ a:"Au premier lancement, DigiGestion affiche un code machine. Envoyez-le par WhatsApp au 06 78 65 13 59 ou à digiclientstock@gmail.com : vous recevez un fichier de licence à charger. La date d'expiration s'affiche en haut à droite du logiciel.",
  s:["Copiez le code machine (« Copier le code machine »).","Envoyez-le avec la formule souhaitée (essai, mensuelle, 3 mois, annuelle, permanente).","« Charger le fichier de licence (.lic)… »."],
  p:"Fenêtre de licence",
  img:"dlg_licence",
@@ -3618,7 +3631,7 @@ function check(type, rows, ext, numericCells){
 
   if(type==="clients"){
     var M=mapHeads(heads,A_CLIENTS); R.cols=M.cols;
-    if(M.m["Nom"]===undefined){ R.fatal="Aucune colonne « Nom » reconnue dans la première ligne. Digi refuse tout le fichier."; R.miss=["Nom"]; }
+    if(M.m["Nom"]===undefined){ R.fatal="Aucune colonne « Nom » reconnue dans la première ligne. DigiGestion refuse tout le fichier."; R.miss=["Nom"]; }
     else{
       var seen={};
       lines.forEach(function(r,k){ var L=k+2;
@@ -3630,7 +3643,7 @@ function check(type, rows, ext, numericCells){
         ["Solde initial","Instance initiale"].forEach(function(c){ if(M.m[c]===undefined) return; var v=cell(r,M.m[c]); if(isEmpty(v)||typeof v==="number") return;
           var s=String(v).trim().split(" ").join("").split(",").join("."); if(isNaN(pyFloat(s))) add("w",L,"« "+c+" » = « "+v+" » sera lu comme 0. Écrivez par exemple 1200,50."); });
       });
-      R.info="Les clients déjà présents dans Digi (même nom) vous seront proposés en « Ignorer » ou « Mettre à jour ».";
+      R.info="Les clients déjà présents dans DigiGestion (même nom) vous seront proposés en « Ignorer » ou « Mettre à jour ».";
     }
   }
 
@@ -3650,7 +3663,7 @@ function check(type, rows, ext, numericCells){
     var idx={client: (low[0] && low[0].indexOf("client")>=0) ? find("client") : 0, date:find("datesaisie"), montant:find("montantreg"), mode:find("mode reglement"), num: find("numero")!==undefined ? find("numero") : find("num"), ech:find("dateecheance"), payeur:find("payeur")};
     var lab={client:"Client",date:"DateSaisie",montant:"MontantReg",mode:"Mode Reglement",num:"Num",ech:"DateEcheance",payeur:"Payeur"};
     R.cols=heads.map(function(h,i){ var t=null; Object.keys(idx).forEach(function(k){ if(idx[k]===i && !t) t=lab[k]; }); return {h:h,t:t}; });
-    if(R.miss.length && !R.fatal){ R.fatal="Colonnes introuvables : "+R.miss.join(", ")+". Les titres doivent être écrits comme dans le modèle (sans accent à « Reglement », « DateSaisie » et « DateEcheance » en un seul mot). Digi refuse tout le fichier."; }
+    if(R.miss.length && !R.fatal){ R.fatal="Colonnes introuvables : "+R.miss.join(", ")+". Les titres doivent être écrits comme dans le modèle (sans accent à « Reglement », « DateSaisie » et « DateEcheance » en un seul mot). DigiGestion refuse tout le fichier."; }
     if(!R.miss.length){
       lines.forEach(function(r,k){ var L=k+2;
         var cl=String(cell(r,idx.client)).trim(); if(!cl){ add("e",L,"Client manquant : ligne refusée."); return; }
@@ -3661,13 +3674,13 @@ function check(type, rows, ext, numericCells){
         var m=cell(r,idx.montant); if(typeof m!=="number"){ var f=pyFloat(String(m).trim().split(",").join(".")); if(isEmpty(m)||isNaN(f)) add("w",L,"Montant « "+txt(m)+" » sera lu comme 0. Mettez un nombre (cellule au format Nombre)."); }
         else if(m===0) add("w",L,"Montant à 0.");
       });
-      R.info="Chaque client doit déjà exister dans Digi, écrit de la même façon (majuscules, accents, espaces en trop et « M. / Mme » tolérés).";
+      R.info="Chaque client doit déjà exister dans DigiGestion, écrit de la même façon (majuscules, accents, espaces en trop et « M. / Mme » tolérés).";
     }
   }
 
   if(type==="tarifs"){
     var T=mapHeads(heads,A_TARIFS); R.cols=T.cols;
-    if(T.m["Article"]===undefined){ R.fatal="La colonne « Article » est obligatoire. Digi refuse tout le fichier."; R.miss=["Article"]; }
+    if(T.m["Article"]===undefined){ R.fatal="La colonne « Article » est obligatoire. DigiGestion refuse tout le fichier."; R.miss=["Article"]; }
     else lines.forEach(function(r,k){ var L=k+2;
       var art=String(cell(r,T.m["Article"])).trim(); if(!art){ add("e",L,"Article manquant : ligne refusée."); return; }
       var any=false, err=false;
@@ -3676,7 +3689,7 @@ function check(type, rows, ext, numericCells){
         if(f<=0){ add("e",L,"Prix nul ou négatif « "+txt(v)+" » : ligne refusée."); err=true; return; } any=true; });
       if(!err && !any) add("i",L,"Aucun prix : rien ne change pour « "+art+" ».");
     });
-    if(T.m["Client"]!==undefined) R.info="Les clients de la colonne Client doivent déjà exister dans Digi.";
+    if(T.m["Client"]!==undefined) R.info="Les clients de la colonne Client doivent déjà exister dans DigiGestion.";
   }
 
   if(type==="articles"){
@@ -3692,14 +3705,14 @@ function check(type, rows, ext, numericCells){
     } else {
       R.cols=heads.map(function(h){ return {h:h,t:isEmpty(h)?null:"Activité « "+h+" »"}; });
       R.fatal=null;
-      R.issues.push({lv:"w",line:1,msg:"Pas de colonnes « Article » et « Activité » : Digi lit le fichier dans l'ancien format et chaque colonne devient une activité ("+heads.filter(function(h){return !isEmpty(h);}).join(", ")+"). Si ce n'est pas voulu, renommez vos colonnes Article et Activité."});
+      R.issues.push({lv:"w",line:1,msg:"Pas de colonnes « Article » et « Activité » : DigiGestion lit le fichier dans l'ancien format et chaque colonne devient une activité ("+heads.filter(function(h){return !isEmpty(h);}).join(", ")+"). Si ce n'est pas voulu, renommez vos colonnes Article et Activité."});
     }
   }
 
   if(type==="stock"){
     var S=mapHeads(heads,A_STOCK); R.cols=S.cols;
     ["Article","Dépôt","Quantité"].forEach(function(c){ if(S.m[c]===undefined) R.miss.push(c); });
-    if(R.miss.length) R.fatal="Colonnes obligatoires introuvables : "+R.miss.join(", ")+". Digi refuse tout le fichier.";
+    if(R.miss.length) R.fatal="Colonnes obligatoires introuvables : "+R.miss.join(", ")+". DigiGestion refuse tout le fichier.";
     else{ var last={};
       lines.forEach(function(r,k){ var L=k+2;
         var a=String(cell(r,S.m["Article"])).trim(), d=String(cell(r,S.m["Dépôt"])).trim();
@@ -3758,7 +3771,7 @@ function readFile(f){
       analyse(parseCSV(t,ext), ext, f.name, false); };
     r.readAsArrayBuffer(f); return;
   }
-  if([".xlsx",".xlsm",".xls",".ods"].indexOf(ext)<0){ $("#vOut").innerHTML='<div class="v-fatal"><b>Format non reconnu ('+esc(ext||"sans extension")+').</b> Formats lus par Digi : .xlsx, .xlsm, .xls, .ods, .csv, .tsv, .txt.</div>'; return; }
+  if([".xlsx",".xlsm",".xls",".ods"].indexOf(ext)<0){ $("#vOut").innerHTML='<div class="v-fatal"><b>Format non reconnu ('+esc(ext||"sans extension")+').</b> Formats lus par DigiGestion : .xlsx, .xlsm, .xls, .ods, .csv, .tsv, .txt.</div>'; return; }
   $("#vOut").innerHTML='<div class="empty">Lecture du fichier…</div>';
   loadXLSX(function(err){
     if(err){ $("#vOut").innerHTML='<div class="v-fatal">Impossible de charger le lecteur Excel. Vérifiez votre connexion, ou enregistrez le fichier en CSV pour le vérifier.</div>'; return; }
@@ -3889,7 +3902,7 @@ var ORDER=["as-consultation-telephone","as-menus-onglets","as-guide","as-export-
 var CARDS = KB.filter(function(x){ return x.q; }).sort(function(a,b){ var i=ORDER.indexOf(a.id), j=ORDER.indexOf(b.id); return (i<0?99:i)-(j<0?99:j); });
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 var CAT_COL = {"Commandes & livraisons":"c1","Paiements & chèques":"c2","Clients & soldes":"c3","Stock & articles":"c4","Fournisseurs":"c5","Réseau & comptes":"c6","Sauvegardes":"c7","Confort & affichage":"c8","Comptabilité":"c9"};
-function shot(name){ var dark=document.querySelector('[data-shot-theme="dark"][aria-pressed="true"]'); return "img/"+name+(dark && name.indexOf("doc_")!==0 ? "_dark":"")+".webp"; }
+function shot(name){ var dark=document.querySelector('[data-shot-theme="dark"][aria-pressed="true"]'); return "/img/"+name+(dark && name.indexOf("doc_")!==0 ? "_dark":"")+".webp"; }
 function zoom(name, title){ var img=document.createElement("img"); img.className="zoomable"; img.src=shot(name); img.alt=title||""; img.style.display="none"; var host=$("#p-astuces"); host.appendChild(img); img.click(); setTimeout(function(){ img.remove(); },50); }
 
 /* ================= Moteur de recherche (cartes + assistant) ================= */
@@ -4051,14 +4064,14 @@ function suggest(ids){ var z=$("#aiSugg"); z.innerHTML=""; ids.forEach(function(
 function intents(n){
   if(BLOCK.test(n)) return REFUS;
   var words=n.split(" ");
-  if(/^(bonjour|salut|salam|slm|bonsoir|hello|coucou|cc|labas|sbah lkhir|msa lkhir)\b/.test(n) && words.length<5) return "Bonjour ! Dites-moi ce que vous voulez faire dans Digi, par exemple « livrer une commande en 2 fois » ou « activer la sauvegarde Google Drive ».";
+  if(/^(bonjour|salut|salam|slm|bonsoir|hello|coucou|cc|labas|sbah lkhir|msa lkhir)\b/.test(n) && words.length<5) return "Bonjour ! Dites-moi ce que vous voulez faire dans DigiGestion, par exemple « livrer une commande en 2 fois » ou « activer la sauvegarde Google Drive ».";
   if(/^(merci|mrc|chokran|choukran|shukran|top|super|parfait|ok merci)\b/.test(n)) return "Avec plaisir ! Une autre question ?";
   if(/\b(mac|macbook|imac|apple|macos|linux|chromebook|tablette|ipad|android|iphone|smartphone|portable|telephone|mobile)\b/.test(n) && /\b(marche|fonctionne|compatible|installer|utiliser|tourne|existe|version|sur|avec|application|appli|app)\b/.test(n) && !/\b(numero|appeler|joindre|scanner (un|le|les|mon)|whatsapp)\b/.test(n)) return "DigiGestion s'installe sur un ordinateur <b>Windows 10 ou 11</b>. Il n'existe pas de version Mac ni d'application à installer sur le téléphone. Le téléphone sert au <b>scan des chèques, effets et BL</b> : il envoie la photo au PC, qui remplit tout seul les champs. <button type=\"button\" class=\"linklike\" data-goto-page=\"scan\">Voir le scan →</button>";
   if(/\b(sans internet|sans connexion|hors connexion|pas d internet|pas de connexion|besoin d internet|faut internet|internet obligatoire|marche sans|fonctionne sans|internet coupe|coupure internet)\b/.test(n)) return "<p>Oui. DigiGestion fonctionne <b>sans internet</b> pour tout le travail de tous les jours : il est installé sur votre ordinateur, vos postes se synchronisent sur votre réseau local, et la licence se vérifie sans connexion.</p><p>Internet sert seulement au scan des chèques par téléphone, aux mises à jour automatiques, à la copie sur Google Drive et au VPN entre deux agences. Si internet coupe, tout le reste continue normalement.</p>";
   if(/\b(prix|tarif|tarifs|combien|cout|coute|couter|abonnement|cher|payer|paye|payant|gratuit)\b/.test(n) && !/\b(article|articles|client|clients|bl|bon|remise|special|revient|achat|moyen|tva|ttc|ht|modifier|changer|poste|postes|depot|depots|cheque|cheques|effet|effets|fournisseur|fournisseurs|livraison|facture|imprimer|scan|scanner)\b/.test(n)) return "<p class=\"ai-t\">Tarifs DigiGestion</p><ul><li><b>Essai gratuit 1 mois</b>, toutes les fonctions</li><li><b>150 DH</b> par mois, sans engagement</li><li><b>400 DH</b> les 3 mois (133 DH/mois)</li><li><b>1 500 DH</b> par an (125 DH/mois, 2 mois offerts)</li><li><b>5 500 DH</b> une seule fois : licence permanente</li></ul><p>Chaque licence comprend DigiClient + DigiStock, le multi-postes et l'assistance par WhatsApp.</p>"+waLink(WA_ESSAI,"Commencer l'essai gratuit")+" <button type=\"button\" class=\"linklike\" data-goto-page=\"tarifs\">Voir la page Tarifs →</button>";
   if(/\b(essai|essayer|tester|test|demo|demonstration|commencer|demarrer|acheter|commander|souscrire|interesse)\b/.test(n) && !/\b(scan|scanner|imprimante|impression|cheque|cheques|bl|article|client|facture|factures|numero|numeros|numerotation|comptable|compta)\b/.test(n)) return "<p>L'essai est <b>gratuit pendant 1 mois</b>, avec toutes les fonctions et vos vraies données. Si vous continuez, vous gardez tout, rien à ressaisir.</p><ol><li>Téléchargez l'installateur sur un PC Windows.</li><li>Envoyez le code machine affiché par WhatsApp.</li><li>Vous recevez votre fichier de licence et c'est parti.</li></ol><p>Vous êtes sur téléphone ? Écrivez-nous : on vous envoie le lien et on vous aide à installer.</p>"+waLink(WA_ESSAI,"Demander l'essai sur WhatsApp");
   /* 1.26.0 : comptabilité — question générale ; les questions précises passent par la base (as-export-comptable, as-ice…) */
-  if(/\b(comptable|comptables|comptabilite|compta|cgnc|plan comptable|fiduciaire|expert comptable|bilan comptable)\b/.test(n) && !/\b(ice|if|identifiant|achat|achats|ht|ttc|tva|compte|comptes|numero|numeros|numerotation|suite|supprimer|supprime|modifier|bloque|grise|sage|importer|import|importe|importation|logiciel du|son logiciel|lire|comprendre|debit|credit|journal|onglet|activer|desactiver|mode|cloture|cloturer|perte|pertes|inventaire|stock)\b/.test(n)) return "<p><b>Oui, DigiGestion est fait pour travailler avec votre comptable.</b> Chaque mois, Outils › « Export comptable du mois… » crée un fichier Excel au <b>plan comptable marocain (CGNC)</b> : ventes (chaque BL = une facture, HT + TVA), encaissements (chèques, effets, espèces, virements, impayés), achats et paiements fournisseurs, valeur du stock. Une ligne par écriture avec le compte, le client ou fournisseur, son <b>ICE</b>, le débit et le crédit.</p><p>Le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel (Sage ou un autre). Il faut d'abord activer le <b>mode comptable</b> : numéros de factures donnés par Digi, sans trou ni doublon. Inclus dans toutes les licences.</p><p class=\"ai-alt\"><button type=\"button\" class=\"linklike\" data-ask-id=\"as-export-comptable\">Faire l'export du mois</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-mode-comptable\">Activer le mode comptable</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-compta-logiciel\">Importer dans le logiciel du comptable</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-ice\">Mettre l'ICE des clients</button></p>";
+  if(/\b(comptable|comptables|comptabilite|compta|cgnc|plan comptable|fiduciaire|expert comptable|bilan comptable)\b/.test(n) && !/\b(ice|if|identifiant|achat|achats|ht|ttc|tva|compte|comptes|numero|numeros|numerotation|suite|supprimer|supprime|modifier|bloque|grise|sage|importer|import|importe|importation|logiciel du|son logiciel|lire|comprendre|debit|credit|journal|onglet|activer|desactiver|mode|cloture|cloturer|perte|pertes|inventaire|stock)\b/.test(n)) return "<p><b>Oui, DigiGestion est fait pour travailler avec votre comptable.</b> Chaque mois, Outils › « Export comptable du mois… » crée un fichier Excel au <b>plan comptable marocain (CGNC)</b> : ventes (chaque BL = une facture, HT + TVA), encaissements (chèques, effets, espèces, virements, impayés), achats et paiements fournisseurs, valeur du stock. Une ligne par écriture avec le compte, le client ou fournisseur, son <b>ICE</b>, le débit et le crédit.</p><p>Le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel (Sage ou un autre). Il faut d'abord activer le <b>mode comptable</b> : numéros de factures donnés par DigiGestion, sans trou ni doublon. Inclus dans toutes les licences.</p><p class=\"ai-alt\"><button type=\"button\" class=\"linklike\" data-ask-id=\"as-export-comptable\">Faire l'export du mois</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-mode-comptable\">Activer le mode comptable</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-compta-logiciel\">Importer dans le logiciel du comptable</button> · <button type=\"button\" class=\"linklike\" data-ask-id=\"as-ice\">Mettre l'ICE des clients</button></p>";
   if(/\b(sage|soft|odoo|logiciel actuel|deja un logiciel|autre logiciel|ancien logiciel|changer de logiciel|excel|cahier|carnet|papier)\b/.test(n) && !/\b(import|importer|export|exporter|fichier|modele|colonne|ctrl|comptable|comptables|comptabilite|compta|fiduciaire)\b/.test(n)) return "<p>Beaucoup de nos clients partaient d'Excel ou d'un autre logiciel. DigiGestion reprend vos clients, leurs soldes, vos échéances et votre stock <b>depuis votre fichier Excel ou l'export de votre logiciel, tel quel</b> : rien à ressaisir à la main.</p><p>Un de nos premiers clients avait déjà un logiciel de gestion : il a utilisé les deux en parallèle pendant un mois, puis il a gardé uniquement DigiGestion. Faites le même test avec l'essai gratuit d'un mois.</p>"+waLink("Bonjour, j'utilise actuellement : … Je voudrais comparer avec DigiGestion.","Comparer avec mon outil actuel")+" <button type=\"button\" class=\"linklike\" data-goto-page=\"guide\">Voir le guide des imports →</button>";
   if(/\b(adapte|convient|metier|activite|secteur|commerce|grossiste|negociant|fabricant|distributeur|quincaillerie|textile|tissu|alimentaire|materiaux|pharmacie|boutique|magasin de detail|epicerie)\b/.test(n) && /\b(pour|adapte|convient|marche|utiliser|est ce|bon pour)\b/.test(n)) return "<p>DigiGestion est pensé pour les entreprises qui <b>livrent des clients avec des bons de livraison</b> et sont payées en chèques, effets, virements ou espèces : grossistes, négociants, distributeurs et fabricants. Il gère aussi le stock par dépôt, au mètre, à la pièce, au kilo, au set ou dans l'unité de votre choix.</p><p>Dites-nous votre activité : on vous dit franchement si DigiGestion vous convient.</p>"+waLink("Bonjour, mon activité : … Est-ce que DigiGestion me convient ?","Décrire mon activité sur WhatsApp");
   if(/\b(formation|former|apprendre|accompagnement|accompagner|aide a l installation|installer chez|difficile|complique|facile)\b/.test(n)) return "<p>DigiGestion est fait pour être pris en main vite : les écrans sont en français, avec les mots du métier (BL, chèque, effet, instance). L'onglet <b>Aide</b> de ce site répond à plus de 60 situations, et l'assistance répond directement sur WhatsApp, y compris pour l'installation et l'import de vos fichiers.</p>"+waLink("Bonjour, j'aimerais de l'aide pour démarrer avec DigiGestion.","Demander de l'aide");
@@ -4170,7 +4183,7 @@ if(window.matchMedia){ matchMedia("(prefers-color-scheme: dark)").addEventListen
 var shotTheme = isDark() ? "dark" : "light";
 var NO_DARK = {doc_export_comptable:1};   // fichier Excel : pas de version sombre
 var SHOT_LANG=({en:{dc_accueil:"en_dc_accueil",dc_fiche:"en_dc_fiche",doc_facture:"en_doc_facture",ds_inventaire:"en_ds_inventaire"},ary:{dc_accueil:"ar_dc_accueil",dc_fiche:"ar_dc_fiche",doc_facture:"ar_doc_facture"}})[window.DIGI_LANG]||{};
-function shotSrc(name){ if(SHOT_LANG[name]) return "img/"+SHOT_LANG[name]+".webp"; return "img/"+name+(shotTheme==="dark" && !NO_DARK[name] ? "_dark" : "")+".webp"; }
+function shotSrc(name){ if(SHOT_LANG[name]) return "/img/"+SHOT_LANG[name]+".webp"; return "/img/"+name+(shotTheme==="dark" && !NO_DARK[name] ? "_dark" : "")+".webp"; }
 function setShotTheme(t){
   shotTheme = t;
   $$("img[data-shot]").forEach(function(img){ img.src = shotSrc(img.getAttribute("data-shot")); });
@@ -4191,7 +4204,7 @@ function route(){
   observeReveal();
   if(h==="multiposte") netStart(); else netStop();
   if(h==="guide") loadXLSX();
-  document.title = (h==="accueil" ? "DigiGestion — logiciel de gestion clients, chèques et stock au Maroc" : ({digiclient:"DigiClient",digistock:"DigiStock",scan:"Scan des chèques par téléphone",multiposte:"Réseau & sécurité",simulateurs:"Simulateurs",captures:"Captures d'écran",astuces:"Aide et astuces",guide:"Guide des imports",tarifs:"Licences & tarifs",contact:"Contact"})[h]+" · DigiGestion");
+  document.title = (h==="accueil" ? "DigiGestion : logiciel de gestion clients et stock au Maroc" : ({digiclient:"DigiClient",digistock:"DigiStock",scan:"Scan des chèques par téléphone",multiposte:"Réseau & sécurité",simulateurs:"Simulateurs",captures:"Captures d'écran",astuces:"Aide et astuces",guide:"Guide des imports",tarifs:"Licences & tarifs",contact:"Contact"})[h]+" · DigiGestion");
   if(h!=="scan" && window.scanStop) window.scanStop();
 }
 window.addEventListener("hashchange", route);
@@ -4312,7 +4325,7 @@ var TOUR = [
     $$("button",list).forEach(function(b){ b.setAttribute("aria-selected", b.dataset.id===s.id ? "true":"false"); });
     frame.classList.add("swap");
     setTimeout(function(){
-      img.setAttribute("data-shot", s.id); img.src=shotSrc(s.id); img.alt="Écran « "+s.t+" » de Digi";
+      img.setAttribute("data-shot", s.id); img.src=shotSrc(s.id); img.alt="Écran « "+s.t+" » de DigiGestion";
       img.setAttribute("height", 1075);
       $("#tourTitle").textContent = "DigiGestion — "+(s.id.indexOf("ds_")===0 ? "DigiStock" : "DigiClient")+" — "+s.t;
       $("#tourH").textContent=s.t; $("#tourP").textContent=s.p;
@@ -4413,8 +4426,8 @@ NO_DARK.ar_dc_accueil=NO_DARK.ar_dc_fiche=NO_DARK.en_dc_fiche=NO_DARK.ar_doc_fac
 $$("[data-langue]").forEach(function(b){ b.addEventListener("click", function(){
   var l=b.getAttribute("data-langue"), p=l==="fr" ? "" : l+"_", nom={fr:"français",en:"anglais",ar:"arabe"}[l], e=$("#langueEcran"), d=$("#langueFacture");
   $$("[data-langue]").forEach(function(x){ x.setAttribute("aria-pressed", x===b ? "true":"false"); });
-  e.src="img/"+p+"dc_accueil.webp"; e.alt="Tableau de bord de DigiGestion en "+nom;
-  d.src="img/"+p+"doc_facture.webp"; d.alt="Facture DigiGestion en "+nom;
+  e.src="/img/"+p+"dc_accueil.webp"; e.alt="Tableau de bord de DigiGestion en "+nom;
+  d.src="/img/"+p+"doc_facture.webp"; d.alt="Facture DigiGestion en "+nom;
 }); });
 $$("[data-vers]").forEach(function(a){ a.addEventListener("click", function(ev){
   var c=document.getElementById(a.getAttribute("data-vers")); if(c){ ev.preventDefault(); c.scrollIntoView({behavior:"smooth"}); }
@@ -4742,11 +4755,11 @@ $$("#cf button[type=submit]").forEach(function(b){ b.addEventListener("click", f
 $("#cf").addEventListener("submit", function(e){
   e.preventDefault();
   var f=function(id){ return ($(id).value||"").trim(); };
-  var lines=["Bonjour, je vous contacte depuis le site Digi.","","Objet : "+f("#cfSubject")];
+  var lines=["Bonjour, je vous contacte depuis le site DigiGestion.","","Objet : "+f("#cfSubject")];
   if(f("#cfName")) lines.push("Nom : "+f("#cfName")); if(f("#cfCo")) lines.push("Entreprise : "+f("#cfCo")); if(f("#cfCity")) lines.push("Ville : "+f("#cfCity"));
   lines.push("Nombre de postes : "+(f("#cfPosts")||"1")); if(f("#cfMsg")){ lines.push(""); lines.push(f("#cfMsg")); }
   var txt=lines.join("\n");
-  if(via==="mail") openLink("mailto:"+MAIL+"?subject="+encodeURIComponent("Digi — "+f("#cfSubject"))+"&body="+encodeURIComponent(txt));
+  if(via==="mail") openLink("mailto:"+MAIL+"?subject="+encodeURIComponent("DigiGestion — "+f("#cfSubject"))+"&body="+encodeURIComponent(txt));
   else openLink("https://wa.me/"+WA+"?text="+encodeURIComponent(txt));
   toast(via==="mail" ? "Votre messagerie s'ouvre avec le message prêt." : "WhatsApp s'ouvre avec le message prêt.");
 });
@@ -4761,8 +4774,9 @@ route();
 var L=window.DIGI_LANG||"fr";
 document.querySelectorAll(".lang-btn").forEach(function(b){
   if(b.dataset.lang===L){ b.dataset.lang="fr"; b.lang="fr"; b.textContent="FR"; }
-  b.addEventListener("click",function(){ try{localStorage.setItem("digi-langue",b.dataset.lang);}catch(e){} location.href=location.pathname+"?lang="+b.dataset.lang+location.hash; if(location.hash) location.reload(); });
+  b.addEventListener("click",function(){ try{localStorage.setItem("digi-langue",b.dataset.lang);}catch(e){} location.href={fr:"/",en:"/en/",ary:"/darija/"}[b.dataset.lang]+location.hash; });
 });
+document.querySelectorAll("[data-lang-lien]").forEach(function(a){ a.addEventListener("click",function(){ try{localStorage.setItem("digi-langue",a.getAttribute("data-lang-lien"));}catch(e){} }); });
 if(L==="fr"||!window.DIGI_DICT) return;
 if(L==="ary"){ var f=document.createElement("link"); f.rel="stylesheet"; f.href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"; document.head.appendChild(f); }
 document.querySelectorAll("option").forEach(function(o){ if(!o.hasAttribute("value")) o.value=o.textContent.trim(); });
@@ -4775,7 +4789,7 @@ window.DIGI_DICT.then(function(D){
     for(var i=0;i<RX.length;i++) if(RX[i][0].test(k)) return k.replace(RX[i][0],RX[i][1]); return null; }
   /* Darija : un numéro ou un montant avec des espaces doit rester dans le bon sens. */
   function ltr(s){ return EN||s.indexOf("\u2066")>=0 ? s : s.replace(/[+−-]?\d[\d.,]*(?:[ \u00a0\u202f]\d[\d.,]*)+(?:[ \u00a0]DH)?|\d[\d.,]*[ \u00a0]DH/g,"\u2066$&\u2069"); }
-  function skip(p){ if(!p||p.closest("script,style,code,[data-langue],.lang-btn,#aiLog")) return true; return false; }
+  function skip(p){ if(!p||p.closest("script,style,code,[data-langue],[data-lang-lien],.lang-btn,#aiLog")) return true; return false; }
   function node(n){ var p=n.parentElement; if(skip(p)) return; var s=n.nodeValue, r=t(s); if(r===null){ var z=ltr(s); if(z!==s) n.nodeValue=z; return; } var k=s.trim();
     /* Guide des imports : les noms de colonnes restent en français, le logiciel les attend ainsi. */
     if(k.length<18 && p.closest("[data-page=guide] table") && !/^(Colonne|À écrire|Aussi accepté|obligatoire|vide|avec accent)$/.test(k)) return;
@@ -4784,7 +4798,7 @@ window.DIGI_DICT.then(function(D){
     var w=document.createTreeWalker(e,4), a=[], n; while(n=w.nextNode()) a.push(n); a.forEach(node);
     [e].concat([].slice.call(e.querySelectorAll("[placeholder],[aria-label],[title]"))).forEach(function(x){ if(!x.getAttribute) return; ["placeholder","aria-label","title"].forEach(function(k){ var v=x.getAttribute(k), r=v&&t(v); if(r) x.setAttribute(k,r); }); }); }
   walk(document.body);
-  var T=EN?"DigiGestion: customer and stock management software":"DigiGestion: برنامج تسيير الكليان و السطوك", mt=function(){ if(document.title!==T) document.title=T; }; mt(); addEventListener("hashchange",function(){ setTimeout(mt,0); });
+  var T=window.DIGI_TITRE, mt=function(){ if(document.title!==T) document.title=T; }; mt(); addEventListener("hashchange",function(){ setTimeout(mt,0); });
   var o=new MutationObserver(function(m){ m.forEach(function(x){ if(x.type==="characterData") node(x.target); else [].forEach.call(x.addedNodes,walk); }); });
   o.observe(document.body,{childList:true,subtree:true,characterData:true});
 }).catch(function(){}).then(function(){ document.documentElement.classList.remove("tr-wait"); });
