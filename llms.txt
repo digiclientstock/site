@@ -1,0 +1,25 @@
+# DigiGestion
+
+> Logiciel de gestion pour entreprises au Maroc : clients, bons de livraison, chèques, factures et stock par dépôt. Marche sans internet. Essai gratuit 1 mois.
+
+DigiGestion est un logiciel de gestion pour Windows 10 et 11, fait au Maroc pour les grossistes, les négociants et les fabricants qui livrent des clients avec des bons de livraison et sont payés en espèces, par chèque ou par effet. Il réunit deux modules dans un seul programme : DigiClient (clients, bons de livraison, factures, paiements, échéancier des chèques, tarifs, devis et commandes) et DigiStock (stock par dépôt, mouvements, inventaire, fournisseurs, transferts).
+
+- Prix : essai gratuit 1 mois, puis 150 DH par mois, 400 DH les 3 mois, 1 500 DH par an, ou 5 500 DH en une fois pour la licence permanente. Toutes les licences ouvrent les deux modules et toutes les fonctions.
+- Internet : pas nécessaire pour le travail de tous les jours. Il sert au scan par téléphone, aux mises à jour, à la copie sur Google Drive et au lien entre deux agences.
+- Données : gardées sur l'ordinateur du client (poste principal), avec sauvegarde automatique.
+- Langues : français, anglais, arabe.
+- Contact : téléphone et WhatsApp 06 78 65 13 59, digiclientstock@gmail.com.
+
+## Pages
+
+- [Accueil](https://digiclientstock.com/): Logiciel de gestion pour entreprises au Maroc : clients, bons de livraison, chèques, factures et stock par dépôt. Marche sans internet. Essai gratuit 1 mois.
+- [DigiClient](https://digiclientstock.com/digiclient/): Suivez chaque client de la livraison à l'encaissement : BL, factures, paiements, échéancier des chèques et effets, impayés, devis et tarifs par client.
+- [DigiStock](https://digiclientstock.com/digistock/): Le stock de chaque dépôt à jour après chaque livraison : mouvements, transferts, inventaire valorisé, seuils, codes-barres, achats et fournisseurs.
+- [Scan par téléphone](https://digiclientstock.com/scan/): Photographiez un chèque, un effet ou un BL : montant, numéro, échéance et client se remplissent dans DigiGestion. Vous vérifiez, puis vous validez.
+- [Réseau & sécurité](https://digiclientstock.com/multiposte/): Plusieurs ordinateurs sur les mêmes données, même sans internet. Un compte par employé avec ses droits, sauvegarde automatique, copie USB et Google Drive.
+- [Simulateurs](https://digiclientstock.com/simulateurs/): Remplissez un bon de livraison, suivez le solde d'un client et estimez le temps gagné chaque mois. Tout se teste dans la page, sans rien installer.
+- [Captures](https://digiclientstock.com/captures/): Tous les écrans de DigiClient et DigiStock, sans retouche : fiche client, échéancier, stock, inventaire, bons de livraison et factures imprimés.
+- [Tarifs](https://digiclientstock.com/tarifs/): 150 DH par mois, 400 DH les 3 mois, 1 500 DH par an ou 5 500 DH une seule fois. DigiClient et DigiStock complets dans chaque licence. Essai gratuit 1 mois.
+- [Aide et astuces](https://digiclientstock.com/astuces/): Encaisser un chèque, annuler un BL, livrer une commande en deux fois, faire l'inventaire… Plus de 90 réponses pas à pas pour utiliser DigiGestion.
+- [Guide des imports](https://digiclientstock.com/guide/): Clients, soldes, chèques, tarifs et stock : les colonnes attendues, des modèles Excel à télécharger et un contrôle de votre fichier avant l'import.
+- [Contact](https://digiclientstock.com/contact/): Une question ou un essai ? Écrivez sur WhatsApp ou appelez le 06 78 65 13 59. Vous parlez directement à la personne qui développe DigiGestion.

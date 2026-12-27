@@ -1,0 +1,7 @@
+DigiGestion est un logiciel de gestion pour Windows 10 et 11, fait au Maroc pour les grossistes, les négociants et les fabricants qui livrent des clients avec des bons de livraison et sont payés en espèces, par chèque ou par effet. Il réunit deux modules dans un seul programme : DigiClient (clients, bons de livraison, factures, paiements, échéancier des chèques, tarifs, devis et commandes) et DigiStock (stock par dépôt, mouvements, inventaire, fournisseurs, transferts).
+
+- Prix : essai gratuit 1 mois, puis 150 DH par mois, 400 DH les 3 mois, 1 500 DH par an, ou 5 500 DH en une fois pour la licence permanente. Toutes les licences ouvrent les deux modules et toutes les fonctions.
+- Internet : pas nécessaire pour le travail de tous les jours. Il sert au scan par téléphone, aux mises à jour, à la copie sur Google Drive et au lien entre deux agences.
+- Données : gardées sur l'ordinateur du client (poste principal), avec sauvegarde automatique.
+- Langues : français, anglais, arabe.
+- Contact : téléphone et WhatsApp 06 78 65 13 59, digiclientstock@gmail.com.

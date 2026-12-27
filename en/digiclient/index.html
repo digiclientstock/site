@@ -1,0 +1,459 @@
+<!doctype html><!-- Fabriqué par outils/generer_site.py, ne pas modifier. f816180e5f3f -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Delivery notes, cheques and invoices: DigiClient</title>
+<script>
+window.DIGI_LANG="en";window.DIGI_BASE="/en/";window.DIGI_AIDE="/js/aide.js?v=ec5d1086";window.DIGI_DICT=fetch("/langue/en.json?v=43c18975").then(function(r){if(!r.ok)throw 0;return r.json();});
+(function(){var p="/en/";try{var t=localStorage.getItem("digi-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%231fb5b8%22/%3E%3Cstop offset=%221%22 stop-color=%22%2300708f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2238%22 fill=%22white%22 text-anchor=%22middle%22%3ED%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/img/icone-180.png">
+<link rel="preload" href="/polices/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=43910340">
+<meta name="theme-color" content="#06232c">
+<meta name="description" content="Track every customer from delivery to payment: delivery notes, invoices, payments, cheque due dates, unpaid cheques, quotes and prices per customer.">
+<link rel="canonical" href="https://digiclientstock.com/en/digiclient/">
+<link rel="alternate" hreflang="fr" href="https://digiclientstock.com/digiclient/">
+<link rel="alternate" hreflang="en" href="https://digiclientstock.com/en/digiclient/">
+<link rel="alternate" hreflang="ar-MA" href="https://digiclientstock.com/darija/digiclient/">
+<link rel="alternate" hreflang="x-default" href="https://digiclientstock.com/digiclient/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="DigiGestion">
+<meta property="og:url" content="https://digiclientstock.com/en/digiclient/">
+<meta property="og:title" content="Delivery notes, cheques and invoices: DigiClient">
+<meta property="og:description" content="Track every customer from delivery to payment: delivery notes, invoices, payments, cheque due dates, unpaid cheques, quotes and prices per customer.">
+<meta property="og:image" content="https://digiclientstock.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://digiclientstock.com/img/og.jpg">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DigiGestion", "item": "https://digiclientstock.com/en/"}, {"@type": "ListItem", "position": 2, "name": "DigiClient", "item": "https://digiclientstock.com/en/digiclient/"}]}]}
+</script>
+<script defer src="/js/site.js?v=10fc9a11"></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/telechargement/*","/modeles/*","/video/*","/img/*"]}}]},"eagerness":"moderate"}]}</script>
+</head><body data-page="digiclient">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4m0 4h.01M10.3 3.9L2.4 17.6A2 2 0 004.1 20.6h15.8a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.3-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.6a3.5 3.5 0 010 6.8M18.5 14.8c1.7.7 2.8 2.4 3 5.2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 00-1 1v16a1 1 0 001 1h12a1 1 0 001-1V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4a1 1 0 011-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a1 1 0 001 .8h9.2a1 1 0 001-.8L20 8H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 018 0v3.5"/></symbol>
+    <symbol id="i-net" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="5" rx="1"/><rect x="2.5" y="16.5" width="6" height="5" rx="1"/><rect x="15.5" y="16.5" width="6" height="5" rx="1"/><path d="M12 7.5v4.5M5.5 16.5V12h13v4.5"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l4 4v13a1 1 0 01-1 1H5a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></symbol>
+    <symbol id="i-usb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="10" height="13" rx="2"/><path d="M9 9V3h6v6M11 5.5h.01M13 5.5h.01"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 103-6.7L3 8M3 3v5h5M12 7v5l3 2"/></symbol>
+    <symbol id="i-import" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 12l-4-4m4 4l4-4M4 15v4a2 2 0 002 2h12a2 2 0 002-2v-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 00-2-2H5a2 2 0 00-2 2v9a2 2 0 002 2h3"/></symbol>
+    <symbol id="i-win" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5l7.5-1v7H3zM11.5 4.4L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></symbol>
+    <symbol id="i-wifi-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20M8.5 16.5a5 5 0 017 0M5 12.9a10 10 0 015.2-2.7M19 12.9a10 10 0 00-2-1.5M2 8.8a15 15 0 014.2-2.6M22 8.8A15 15 0 0010.7 5M12 20h.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3M7 12h10"/></symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 00-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0014.3 4.9L20 16M20 20v-4h-4"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0012 3z"/></symbol>
+    <symbol id="i-excel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9h17M3.5 14.5h17M9.5 9v11.5"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 6.1A10 10 0 0112 6c5.5 0 9 6 9 6a15.6 15.6 0 01-3 3.6M6.4 6.5A15.5 15.5 0 003 12s3.5 6 9 6a9 9 0 004.4-1.1M9.9 9.9a3 3 0 004.2 4.2"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h10v2M9 5v14M7 19h4M14 13v-1h6v1M17 12v7M15.5 19h3"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 000 18c1.4 0 2-1 2-2s-1-1.6-1-2.6 1-1.4 2-1.4h2a4 4 0 004-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="top">
+  <div class="wrap">
+    <a class="brand" href="/en/" aria-label="DigiGestion — accueil">
+      <span class="mark" aria-hidden="true">D</span>
+      <span>DigiGestion<small>Customers · Stock</small></span>
+    </a>
+    <nav class="tabs" id="tabs" aria-label="Sections du site">
+      <a href="/en/">Home</a>
+      <a href="/en/digiclient/" aria-current="page">DigiClient</a>
+      <a href="/en/digistock/">DigiStock</a>
+      <a href="/en/scan/" class="tab-new">Scan</a>
+      <a href="/en/captures/">Screenshots</a>
+      <a href="/en/tarifs/">Prices</a>
+      <a href="/en/astuces/">Help</a>
+      <a href="/en/contact/">Contact</a>
+      <button class="lang-btn" type="button" data-lang="ary" lang="ary">الدارجة</button><button class="lang-btn" type="button" data-lang="en" lang="en">EN</button>
+    </nav>
+    <button class="lang-btn" type="button" data-lang="ary" lang="ary">الدارجة</button><button class="lang-btn" type="button" data-lang="en" lang="en">EN</button>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème"><svg><use href="#i-moon"/></svg></button>
+    <a class="btn btn-primary nav-cta dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener"><svg><use href="#i-dl"/></svg>Download</a>
+    <button class="icon-btn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="tabs"><svg><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main>
+
+<section class="page active" id="p-digiclient" data-page="digiclient">
+  <div class="wrap page-hero">
+    <span class="eyebrow">DigiClient module</span>
+    <h1>Every dirham tracked, from delivery to payment.</h1>
+    <p class="lead">Eleven pages (Home, Customers, Customer account, Operations, Quotes and orders, Due dates, Turnover, Statistics, Insights, Items, Prices), cheque scanning by phone and all the tools to keep your customers' accounts without mistakes.</p>
+  </div>
+  <div class="wrap">
+    <div class="feat">
+      <div class="txt rv">
+        <span class="eyebrow">Home</span>
+        <h2>Your day at a glance</h2>
+        <p>The Home page gathers what matters, with nothing to enter.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span><b>This month's turnover</b> compared with last month</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Total balance due</b> by all active customers</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Current unpaid amounts</b> and <b>due in the next 7 days</b></span></li>
+          <li><svg><use href="#i-check"/></svg><span>Next due dates and <b>top customers</b> of the month</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Pending quotes and orders</b> and documents <b>closed without sale</b> : one click opens the list</span></li>
+        </ul>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_accueil" src="/img/dc_accueil.webp" alt="DigiClient dashboard" loading="lazy" width="1800" height="1075"></div>
+    </div>
+
+    <div class="feat flip">
+      <div class="txt rv">
+        <span class="eyebrow">Customer account</span>
+        <h2>The full history, with the balance on every line</h2>
+        <p>Deliveries in blue, payments in green, unpaid in red, credit notes in purple and orange. Lines of the same delivery note are grouped.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span><b>Customer balance</b> (what they owe), <b>Pending amount</b> (what is not cleared yet) and <b>Total unpaid</b> in red, at the top of the page</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Click a receipt: the line where the cheque was handed in <b>lights up</b></span></li>
+          <li><svg><use href="#i-check"/></svg><span>The <b>“Scan” button</b> : this customer's cheque, draft or delivery note, from the phone</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Filter by period, sort by date or due date</span></li>
+          <li><svg><use href="#i-check"/></svg><span>PDF statement, printing of delivery note and invoice</span></li>
+          <li><svg><use href="#i-check"/></svg><span>History of every change, customer by customer</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Opening balance taken from your old records, then <b>automatic carry-forward</b> from one year to the next</span></li>
+        </ul>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_fiche" src="/img/dc_fiche.webp" alt="Customer page with colour-coded history" loading="lazy" width="1800" height="1075"></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt rv">
+        <span class="eyebrow">Multi-item delivery note</span>
+        <h2>One note, several items, one “Save”</h2>
+        <p>The header is entered once: customer, date, note no., delivery type (Truck, Maroc Express, CTM… adjustable) and source warehouse. Then one line per item.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span><b>Price suggested automatically</b> : the customer's special price, otherwise the base price. A price typed by hand is never overwritten.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Discount as a <b>negotiated price</b> per unit or as an <b>amount</b> taken off the total</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Available stock is shown; the warehouse is debited on saving</span></li>
+          <li><svg><use href="#i-check"/></svg><span>All or nothing: if there is an error, nothing is half saved</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Automatic number</b> : 2600001, 2600002… and 2700001 on 1<sup>st</sup> January</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Barcode scanner</b> : scan the barcode, the item is added by itself</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Each line shows its unit: <b>« m »</b> or <b>« u. »</b></span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Delivery note scanned</b> by phone: it arrives here already filled in, each item's activity included</span></li>
+          <li><svg><use href="#i-check"/></svg><span>“Edit the whole note” reopens all the lines</span></li>
+        </ul>
+        <a class="btn btn-solid btn-sm" href="/en/simulateurs/" style="justify-self:start">Try the delivery note simulator <svg><use href="#i-right"/></svg></a>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_livraison" src="/img/dlg_bon_livraison.webp" alt="Entering a delivery note with several items" loading="lazy" width="1704" height="672"></div>
+    </div>
+
+    <div class="feat flip">
+      <div class="txt rv">
+        <span class="eyebrow">New · Quotes and orders</span>
+        <h2>From quote to delivery note, no retyping</h2>
+        <p>Prepare a quote or an order: customer, items, special prices suggested automatically, validity or expected delivery date. Nothing moves in the balance or the stock until the goods have left.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span>“Quote accepted → order” in one click</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>“Turn into a delivery note”</b> : the note opens already filled in</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Partial delivery</b> : you choose what leaves, the rest stays “to deliver”</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Several orders</b> from the same customer in one note</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Statuses tracked: In progress, Partly delivered, Delivered, Accepted, Refused…</span></li>
+        </ul>
+        <a class="btn btn-solid btn-sm" href="/en/astuces/#as-partiel" data-astuce="as-partiel" style="justify-self:start">See step by step <svg><use href="#i-right"/></svg></a>
+      </div>
+      <div class="shot-stack rv">
+        <div class="win"><img class="shot zoomable" data-shot="dc_documents" src="/img/dc_documents.webp" alt="Quotes and orders page with statuses and quantities left to deliver" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_livrer_commandes" src="/img/dlg_livrer_commandes.webp" alt="Choosing the quantities to deliver" loading="lazy" width="1380" height="720"></div>
+      </div>
+    </div>
+
+    <div class="feat" style="margin-top:40px">
+      <div class="txt rv">
+        <span class="eyebrow">New · Return note</span>
+        <h2>The customer returns goods</h2>
+        <p>Several items at once, like a delivery note. The customer's balance goes down and the goods return to the chosen warehouse (“Return to”). Suggested number R-2026-0001, “Return note” printout.</p>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_retour" src="/img/dlg_bon_retour.webp" alt="Entering a return note" loading="lazy" width="1704" height="672"></div>
+    </div>
+
+
+    <div class="feat flip">
+      <div class="txt rv">
+        <span class="eyebrow">Payments</span>
+        <h2>Cheques, drafts, cash: everything is traced</h2>
+        <p>“New payments” records in one go the five cheques a customer hands you. A post-dated cheque stays “Pending” until it is cleared.</p>
+        <div class="paylist">
+          <div class="pay"><b>Cash</b><span>Cleared immediately</span></div>
+          <div class="pay"><b>Transfer</b><span>Cleared immediately</span></div>
+          <div class="pay"><b>Cash deposit</b><span>Cleared immediately</span></div>
+          <div class="pay"><b>Sight cheque</b><span>Number tracked</span></div>
+          <div class="pay"><b>Post-dated cheque</b><span>Pending → Cleared</span></div>
+          <div class="pay"><b>Draft</b><span>Due date tracked</span></div>
+        </div>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span><b>Receipt</b> : pick the pending cheque from a list, everything fills itself in</span></li>
+          <li><svg><use href="#i-check"/></svg><span>The same cheque cannot be cleared twice</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Unpaid</b>, <b>financial credit note</b>, <b>goods return</b> (back into stock)</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Unpaid cheque handed in again by the customer: <b>“Present this cheque again”</b>, it is to be cleared again with the same number and amount</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Or <b>scan the cheque</b> with the phone: the payment fills itself in (<a href="/en/scan/">see the scan</a>)</span></li>
+        </ul>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_reglements" src="/img/dlg_reglements.webp" alt="Entering several payments at once" loading="lazy" width="1500" height="672"></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt rv">
+        <span class="eyebrow">Due dates</span>
+        <h2>All upcoming cheques, sorted by date</h2>
+        <p>Every pending cheque and draft, all customers together, with the days late or remaining. Late ones are red, this week's are orange.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span>“To clear” filter, period, search by customer or number</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>“Clear…”</b> straight from the due dates: cleared or returned unpaid, recorded in the customer's account</span></li>
+          <li><svg><use href="#i-check"/></svg><span>“Mark as settled” for an unpaid amount settled another way (cash…), direct access to the customer's account</span></li>
+          <li><svg><use href="#i-check"/></svg><span>“N cheque(s) late” alert, clickable on every tab</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Import due dates from Excel (.xls, .xlsx), .csv or .ods</span></li>
+        </ul>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_echeancier" src="/img/dc_echeancier.webp" alt="Due dates of cheques and bills" loading="lazy" width="1800" height="1075"></div>
+    </div>
+
+    <div class="feat flip">
+      <div class="txt rv">
+        <span class="eyebrow">Turnover &amp; statistics</span>
+        <h2>Who buys, who pays, and how fast</h2>
+        <p>Turnover is broken down by customer, city, sales rep, activity (Food, Home, Building…) and period. Statistics measure the real payment time: from delivery to clearance.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span>Free selection of customers, combined turnover of the selection</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Score /100</b> for each customer: amount cleared, payment time and unpaid amounts, in equal parts</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Best customer:</b> (the best score) and <b>best sales rep</b> of the period</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Number of receipts and unpaid items per customer</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Print and export to Excel, amounts as real numbers</span></li>
+        </ul>
+      </div>
+      <div class="shot-stack rv">
+        <div class="win"><img class="shot zoomable" data-shot="dc_ca" src="/img/dc_ca.webp" alt="Sales per customer" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dc_statistiques" src="/img/dc_statistiques.webp" alt="Payment delay statistics" loading="lazy" width="1800" height="1075"></div>
+      </div>
+    </div>
+
+    <div class="feat" style="margin-top:40px">
+      <div class="txt rv">
+        <span class="eyebrow">Prices</span>
+        <h2>Base price and special price per customer</h2>
+        <p>Double-click a price to change it: it is saved at once. The right price then appears automatically in the customer's delivery notes.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span>Excel/CSV import and export, printing of the price list</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Past operations are never changed</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Every price change is written in the log</span></li>
+        </ul>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_tarifs" src="/img/dc_tarifs.webp" alt="Price list per customer" loading="lazy" width="1800" height="1075"></div>
+    </div>
+
+    <div class="feat flip">
+      <div class="txt rv">
+        <span class="eyebrow">New · Items page</span>
+        <h2>All your items in one place</h2>
+        <p>One line per item: category, unit, total stock and stock in each warehouse, base price, number of special prices, minimum level, cost price, barcode. The same page exists in DigiClient and DigiStock.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span>Sort by column and filters: category, warehouse, <b>out of stock</b> (red), <b>below the minimum</b> (orange), without source, archived</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>A change applies everywhere</b> : renaming an item renames it in the operations, prices and stock</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Each warehouse's stock is corrected on the item page; each change becomes an adjustment visible in Movements</span></li>
+          <li><svg><use href="#i-check"/></svg><span>“Archive” hides it everywhere without losing anything; “Reactivate” brings it back</span></li>
+        </ul>
+        <a class="btn btn-solid btn-sm" href="/en/astuces/#as-articles" data-astuce="as-articles" style="justify-self:start">See how <svg><use href="#i-right"/></svg></a>
+      </div>
+      <div class="shot-stack rv">
+        <div class="win"><img class="shot zoomable" data-shot="dc_articles" src="/img/dc_articles.webp" alt="DigiClient Items page" loading="lazy" width="1800" height="1075"></div>
+        <div class="win"><img class="shot zoomable" data-shot="dlg_fiche_article" src="/img/dlg_fiche_article.webp" alt="Item page: price, threshold, stock per warehouse" loading="lazy" width="1080" height="816"></div>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div class="txt rv">
+        <span class="eyebrow">Quick entry</span>
+        <h2>The Operations page for busy days</h2>
+        <p>Several customers come to pay on the same day? Enter everything in a row, without opening each account. The table shows all operations of the chosen date and the total paid.</p>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dc_operation" src="/img/dc_operation.webp" alt="Operation tab: today&#x27;s entries" loading="lazy" width="1800" height="1075"></div>
+    </div>
+
+    <div class="feat flip">
+      <div class="txt rv">
+        <span class="eyebrow">New · Cancelled, pending and closed notes</span>
+        <h2>The customer backs out? Nothing is lost, nothing is counted twice.</h2>
+        <p>Customer account › “Delivery note ▾” › “Cancel this note”, with a reason if you want. Forgotten quotes and orders no longer disappear: they are all in one window.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span>The note <b>keeps its number</b> : no gap in the numbering</span></li>
+          <li><svg><use href="#i-check"/></svg><span>It no longer counts: not in the balance, the turnover or the statistics</span></li>
+          <li><svg><use href="#i-check"/></svg><span>The goods <b>return to stock</b>, on every computer; “Restore this note” puts everything back</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>“Pending and closed”</b> : quotes and orders not yet delivered (all years, “for X days”), refused, cancelled, and cancelled notes</span></li>
+          <li><svg><use href="#i-check"/></svg><span>A December quote no longer disappears on 1<sup>st</sup> January</span></li>
+        </ul>
+        <a class="btn btn-solid btn-sm" href="/en/astuces/#as-annuler-bl" data-astuce="as-annuler-bl" style="justify-self:start">See step by step <svg><use href="#i-right"/></svg></a>
+      </div>
+      <div class="win rv"><img class="shot zoomable" data-shot="dlg_en_attente" src="/img/dlg_en_attente.webp" alt="“Pending and dropped” window: quotes and orders waiting for X days" loading="lazy" width="1380" height="744"></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt rv">
+        <span class="eyebrow">New · Insights</span>
+        <h2>What your figures don't tell you by themselves</h2>
+        <p>Simple indicators, readable at a glance, that are not already on the home page. Three tabs: Customers, Items and stock, Trends.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span><b>Customers who stopped ordering</b> (to follow up) and <b>customers at risk</b> (unpaid or late cheques)</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Concentration</b> : the share of your biggest customers in your turnover</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Items that sell well</b>, <b>sleeping stock</b> and the money it ties up, <b>margin per item</b></span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Seasonality</b> : your turnover month by month compared with last year</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Every table goes to Excel; access is granted or not to each employee</span></li>
+        </ul>
+        <div class="seg seg-sub" role="group" aria-label="Sous-onglet des Informations">
+          <button type="button" data-info-tab="dc_informations" aria-pressed="true">Customers</button>
+          <button type="button" data-info-tab="dc_informations_stock" aria-pressed="false">Items and stock</button>
+          <button type="button" data-info-tab="dc_informations_tendances" aria-pressed="false">Trends</button>
+        </div>
+      </div>
+      <div class="win rv"><img class="shot zoomable" id="infoShot" data-shot="dc_informations" src="/img/dc_informations.webp" alt="Insights tab: customers who stopped ordering, customers at risk, sales concentration" loading="lazy" width="1800" height="1075"></div>
+    </div>
+
+    <div class="feat flip" id="comptable">
+      <div class="txt rv">
+        <span class="eyebrow">New · Accounting mode and monthly export</span>
+        <h2>Your month's figures, ready for your accountant</h2>
+        <p>Tools › “Monthly accounting export…”: an Excel file on the <b>Moroccan chart of accounts</b>, one line per entry. The same format for every accountant: read as is or imported into their software (Sage or another). Accounting mode guarantees a clean invoice sequence.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span><b>5 tabs</b> : Summary, Sales, Receipts, Purchases and suppliers, Month-end stock</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Each delivery note = one invoice: customer 3421, sales 7111 excl. VAT, VAT 4455; cheques and drafts 3425, bank 5141, cash 5161, purchases 6111, suppliers 4411</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Balanced</b> : each tab checks that debit equals credit</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Invoice numbers <b>given by DigiGestion</b>, no gaps or duplicates; a note is cancelled (it keeps its number), never deleted</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>ICE and IF</b> on customer and supplier pages, printed on the invoice; accounts can be changed if your accountant wants others</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Off by default: without an accountant, DigiGestion works exactly as before</span></li>
+        </ul>
+        <div class="seg seg-sub" role="group" aria-label="Écran du mode comptable">
+          <button type="button" data-compta-shot="doc_export_comptable" aria-pressed="true">The Excel file</button>
+          <button type="button" data-compta-shot="dlg_mode_comptable" aria-pressed="false">The settings</button>
+        </div>
+        <a class="btn btn-solid btn-sm" href="/en/astuces/#as-export-comptable" data-astuce="as-export-comptable" style="justify-self:start">See step by step <svg><use href="#i-right"/></svg></a>
+      </div>
+      <div class="win rv"><img class="shot zoomable" id="comptaShot" data-shot="doc_export_comptable" src="/img/doc_export_comptable.webp" alt="Monthly accounting export: Sales tab, one line per entry with account, customer, ICE, debit and credit" loading="lazy" width="1728" height="771"></div>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Documents</span>
+        <h2>Documents that look the part</h2>
+        <p class="lead">Delivery note, invoice, quote, order and return note: colour band, your logo, customer box, totals excl. and incl. VAT to the cent, amount in words, signature boxes, footer with RC, IF, ICE. Preview with zoom, PDF or print.</p>
+        <ul class="chips">
+          <li><svg><use href="#i-eye-off"/></svg><b>Hide before printing</b> : prices and amounts, VAT, logo, company name, footer</li>
+          <li><svg><use href="#i-search"/></svg><b>Zoom:</b> in the preview: Ctrl + wheel, full page or width</li>
+          <li><svg><use href="#i-box"/></svg>Each line shows its unit, <b>« m »</b> or <b>« u. »</b></li>
+        </ul>
+      </div>
+      <div class="docs">
+        <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_bl.webp" alt="Printed delivery note" loading="lazy" width="910" height="1123"></div><figcaption><b>Delivery note</b> · length, pieces, net to pay</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_facture.webp" alt="Printed invoice with VAT and amount in words" loading="lazy" width="910" height="1022"></div><figcaption><b>Invoice</b> · excl. VAT, VAT, incl. VAT and the amount in words</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_bc.webp" alt="Printed order" loading="lazy" width="910" height="1036"></div><figcaption><b>Purchase order</b> · expected delivery, signatures</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Included tools</span>
+        <h2>The small tools that prevent big mistakes</h2>
+      </div>
+      <div class="grid-tools">
+        <div class="tool tool-new rv"><h4><svg><use href="#i-lock"/></svg>Period closing</h4><p>Locks finished months: no old note changed by mistake. Each month reopens on its own, when you want.</p><span class="path">Tools › Period closing</span></div>
+        <div class="tool tool-new rv"><h4><svg><use href="#i-excel"/></svg>Everything to Excel</h4><p>The table on screen, with its filters and sorting, as a real Excel file. Amounts as numbers, dates as dates.</p><span class="path">File › Export the table (Ctrl+E)</span></div>
+        <div class="tool tool-new rv"><h4><svg><use href="#i-import"/></svg>Import templates</h4><p>An Excel file with the right columns, examples and instructions, in every import screen.</p><span class="path">Import screen › Download a template…</span></div>
+        <div class="tool tool-new rv"><h4><svg><use href="#i-mobile"/></svg>Scan by phone</h4><p>Cheques, drafts and delivery notes read by themselves. You check, you confirm.</p><span class="path">Tools › Scan by phone…</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-history"/></svg>Change log</h4><p>Who created, changed or deleted what, and when. The content of a deleted operation stays readable.</p><span class="path">Tools › Change log</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-search"/></svg>Data check</h4><p>Finds unreadable dates, unpaid items without a matching cheque, deliveries without an activity.</p><span class="path">Tools › Data check</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-tag"/></svg>Rename / merge an item</h4><p>Corrects a name everywhere (operations, notes, prices, stock). Two duplicates? They are merged, stock added up.</p><span class="path">Tools › Rename / merge</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-import"/></svg>Excel imports</h4><p>Customers (with opening balance and pending amount), due dates, item/activity list, prices, opening stock.</p><span class="path">File › Import…</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-file"/></svg>Full export</h4><p>All your data (customers, operations, due dates, prices) in a single Excel file readable without the software.</p><span class="path">File › Export all data</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-list"/></svg>Sorting by activity</h4><p>Attaches old deliveries to an activity in one go, for a properly broken-down turnover.</p><span class="path">Tools › Sort the operations</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-box"/></svg>All units</h4><p>Piece, set, kilo, litre, metre, carton… Each item has its unit, right through to printed documents.</p><span class="path">Items › Edit…</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-users"/></svg>Sales reps &amp; cities</h4><p>Attach each customer to a sales rep and filter turnover, balances and statistics by rep.</p><span class="path">Settings › Lists</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-plus"/></svg>New item everywhere</h4><p>An item created in DigiClient is also created in DigiStock, directly in the chosen warehouses.</p><span class="path">Settings › Lists › Items › Add…</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-cal"/></svg>Working year</h4><p>Choose the year at the bottom of the menu: each page shows only that year. The balance at 31/12 is carried forward by itself.</p><span class="path">Left menu › Working year</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-truck"/></svg>Delivery types</h4><p>Truck, Maroc Express, CTM, Pick-up… your own list, offered in every note.</p><span class="path">Settings › Lists › Delivery types</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-bolt"/></svg>Balance recalculation</h4><p>Recalculates every customer's balance and pending amount at once, after an import for example.</p><span class="path">Tools › Recalculate all balances</span></div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- =============================== DIGISTOCK =============================== -->
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/en/" style="padding:0"><span class="mark" aria-hidden="true">D</span><span>DigiGestion<small>Customers · Stock</small></span></a>
+      <p style="margin-top:12px;max-width:36ch">Customers, payments, due dates and stock for wholesalers, traders and manufacturers in Morocco.</p>
+    </div>
+    <div><h5>The software</h5><a href="/en/digiclient/">DigiClient</a><a href="/en/digistock/">DigiStock</a><a href="/en/scan/">Scan by phone</a><a href="/en/multiposte/">Network &amp; security</a><a href="/en/captures/">Screenshots</a></div>
+    <div><h5>Try it</h5><a href="/en/simulateurs/">Simulators</a><a href="/en/astuces/">Tips</a><a href="/en/guide/">Import guide</a><a href="/en/tarifs/">Licences</a><a class="dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener">Download for Windows</a></div>
+    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;word-break:break-all">digiclientstock@gmail.com</span><a href="/en/contact/">Write a message</a></div>
+    <div class="legal"><span>© <span id="yr">2026</span> DigiGestion — DigiClient &amp; DigiStock. All rights reserved.</span><span><a href="/digiclient/" hreflang="fr" lang="fr" data-lang-lien="fr">Français</a> · <a href="/en/digiclient/" hreflang="en" lang="en" data-lang-lien="en">English</a> · <a href="/darija/digiclient/" hreflang="ar-MA" lang="ary" data-lang-lien="ary">الدارجة</a></span><span>Screenshots made with fictional demo data.</span></div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Capture agrandie">
+  <div class="stage"><img id="lbImg" src="" alt=""></div>
+  <div class="bar">
+    <button class="lb-btn" type="button" id="lbPrev" aria-label="Précédente"><svg><use href="#i-left"/></svg></button>
+    <div style="flex:1;min-width:200px"><b id="lbT"></b><p id="lbD"></p></div>
+    <button class="lb-btn" type="button" id="lbNext" aria-label="Suivante"><svg><use href="#i-right"/></svg></button>
+    <button class="lb-btn" type="button" id="lbClose" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<!-- =============================== ASSISTANT =============================== -->
+<button class="ai-fab" id="aiFab" type="button" aria-label="A question about DigiGestion?" aria-controls="aiPanel" aria-expanded="false"><span class="ai-dot"></span><svg><use href="#i-bolt"/></svg><span class="ai-fab-t">A question about DigiGestion?</span></button>
+<section class="ai-panel" id="aiPanel" role="dialog" aria-label="DigiGestion assistant" hidden>
+  <header class="ai-head">
+    <span class="mark" aria-hidden="true">D</span>
+    <div><b>DigiGestion assistant</b><small id="aiMode">Price, trial and using the software (answers in French)</small></div>
+    <button class="ai-x" type="button" id="aiClose" aria-label="Fermer l'assistant"><svg><use href="#i-x"/></svg></button>
+  </header>
+  <div class="ai-log" id="aiLog" aria-live="polite"></div>
+  <div class="ai-sugg" id="aiSugg"></div>
+  <form class="ai-form" id="aiForm" autocomplete="off">
+    <label for="aiIn" class="sr-only">Your question</label>
+    <input class="in" id="aiIn" placeholder="E.g. comment livrer une commande en partie ? (French)" maxlength="400">
+    <button class="btn btn-primary btn-sm" type="submit" aria-label="Send"><svg><use href="#i-right"/></svg></button>
+  </form>
+</section>
+</body></html>

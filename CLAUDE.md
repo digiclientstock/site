@@ -1,7 +1,11 @@
 # Site DigiGestion
 
-- `index.html` est la page française et la seule à modifier. `en/index.html` et `darija/index.html` sont fabriquées : après chaque changement de `index.html` ou de `langue/*.json`, lancer `python3 outils/generer_langues.py` et committer le résultat (`-v` liste les textes sans traduction).
-- Un texte français changé doit aussi changer de clé dans `langue/en.json` et `langue/ary.json`, sinon il reste en français dans les deux autres pages.
-- Chemins absolus (`/img/…`, `/video/…`, `/langue/…`) : la même page est servie à trois adresses.
+- Tout s'écrit dans `_source/site.html` (textes, style, scripts), `_source/pages.json` (titre et description de chaque page pour Google) et `langue/*.json`. Ensuite : `python3 outils/generer_site.py`, puis committer le tout (`-v` liste les textes sans traduction).
+- Fabriqués, ne jamais modifier à la main : `index.html`, les dossiers `tarifs/`, `scan/`… `en/`, `darija/`, `404.html`, `site.css`, `js/`, `sitemap.xml`, `llms.txt`. Le script s'arrête s'il en trouve un modifié : reporter la modification dans `_source/`, puis `--force`.
+- Une adresse par partie du site : chaque `<section class="page" data-page="tarifs">` devient `/tarifs/`, `/en/tarifs/`, `/darija/tarifs/`. Dans la source, un lien s'écrit `href="#tarifs"` : le script met la vraie adresse. Nouvelle partie = une section + une entrée dans `pages.json`.
+- Un script ne tourne que si ses éléments sont sur la page : tester leur présence avant de s'en servir.
+- Un texte français changé doit aussi changer de clé dans `langue/en.json` et `langue/ary.json`, sinon il reste en français dans les deux autres langues.
+- Nouvelle version du logiciel : bloc « GUIDE DE DIGIGESTION », fiches `DIGI_KB`, section `#nouveautes`, réponse « quoi de neuf » et `softwareVersion` se changent dans `_source/site.html`. Prix changés : aussi `_source/pages.json`, `_source/presentation.txt` et les messages WhatsApp.
+- Chemins absolus (`/img/…`, `/video/…`, `/langue/…`).
 - Écrire « DigiGestion », jamais « Digi » seul (sauf « Digi Scan » et les vrais chemins de fichiers).
 - `version.json` et `telechargement/` servent aux mises à jour des clients : n'y toucher que pour publier une version.

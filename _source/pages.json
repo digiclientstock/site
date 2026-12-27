@@ -1,0 +1,200 @@
+{
+ "accueil": {
+  "fr": {
+   "nom": "Accueil",
+   "titre": "DigiGestion : logiciel de gestion clients et stock au Maroc",
+   "description": "Logiciel de gestion pour entreprises au Maroc : clients, bons de livraison, chèques, factures et stock par dépôt. Marche sans internet. Essai gratuit 1 mois.",
+   "partage": "DigiGestion : vos clients, vos chèques et votre stock au même endroit"
+  },
+  "en": {
+   "nom": "Home",
+   "titre": "DigiGestion: customer and stock management software in Morocco",
+   "description": "Management software for businesses in Morocco: customers, delivery notes, cheques, invoices and stock per warehouse. Works offline. 1 month free trial.",
+   "partage": "DigiGestion: your customers, cheques and stock in one place"
+  },
+  "ary": {
+   "nom": "الاستقبال",
+   "titre": "DigiGestion: برنامج تسيير الكليان و السطوك فالمغرب",
+   "description": "برنامج التسيير للشركات فالمغرب: الكليان، بونات التسليم، الشيكات، الفاكتورات و السطوك ديال كل مستودع. خدام بلا أنترنيت. جرب شهر فابور.",
+   "partage": "DigiGestion: الكليان، الشيكات و السطوك ديالك فبلاصة وحدة"
+  }
+ },
+ "digiclient": {
+  "fr": {
+   "nom": "DigiClient",
+   "titre": "Bons de livraison, chèques et factures : DigiClient",
+   "description": "Suivez chaque client de la livraison à l'encaissement : BL, factures, paiements, échéancier des chèques et effets, impayés, devis et tarifs par client."
+  },
+  "en": {
+   "nom": "DigiClient",
+   "titre": "Delivery notes, cheques and invoices: DigiClient",
+   "description": "Track every customer from delivery to payment: delivery notes, invoices, payments, cheque due dates, unpaid cheques, quotes and prices per customer."
+  },
+  "ary": {
+   "nom": "DigiClient",
+   "titre": "بونات التسليم، الشيكات و الفاكتورات: DigiClient",
+   "description": "تبع كل كليان من التسليم حتى للخلاص: البونات، الفاكتورات، الخلاص، استحقاقات الشيكات و الكمبيالات، غير المؤدى، الدوفي و الأثمنة."
+  }
+ },
+ "digistock": {
+  "fr": {
+   "nom": "DigiStock",
+   "titre": "Gestion de stock par dépôt et inventaire : DigiStock",
+   "description": "Le stock de chaque dépôt à jour après chaque livraison : mouvements, transferts, inventaire valorisé, seuils, codes-barres, achats et fournisseurs."
+  },
+  "en": {
+   "nom": "DigiStock",
+   "titre": "Stock per warehouse and inventory: DigiStock",
+   "description": "Stock in every warehouse, updated after each delivery: movements, transfers, valued inventory, thresholds, barcodes, purchases and suppliers."
+  },
+  "ary": {
+   "nom": "DigiStock",
+   "titre": "تسيير السطوك بالمستودع و الجرد: DigiStock",
+   "description": "السطوك ديال كل مستودع كيتبدل مع كل تسليم: الحركات، التحويل، الجرد بالقيمة، الحد، الكود بار، المشتريات و الموردين."
+  }
+ },
+ "scan": {
+  "fr": {
+   "nom": "Scan par téléphone",
+   "titre": "Scanner un chèque ou un BL avec le téléphone | DigiGestion",
+   "description": "Photographiez un chèque, un effet ou un BL : montant, numéro, échéance et client se remplissent dans DigiGestion. Vous vérifiez, puis vous validez."
+  },
+  "en": {
+   "nom": "Scan by phone",
+   "titre": "Scan a cheque or delivery note by phone | DigiGestion",
+   "description": "Photograph a cheque, a bill or a delivery note: amount, number, due date and customer are filled in for you in DigiGestion. You check, then confirm."
+  },
+  "ary": {
+   "nom": "المسح بالتيليفون",
+   "titre": "تمسح شيك ولا بون بالتيليفون | DigiGestion",
+   "description": "صور شيك، كمبيالة ولا بون: المبلغ، النمرة، التاريخ و الكليان كيتعمرو بوحدهم فDigiGestion. كتشوف واش صحيح، و كتأكد."
+  }
+ },
+ "multiposte": {
+  "fr": {
+   "nom": "Réseau & sécurité",
+   "titre": "Plusieurs postes, comptes employés, sauvegardes | DigiGestion",
+   "description": "Plusieurs ordinateurs sur les mêmes données, même sans internet. Un compte par employé avec ses droits, sauvegarde automatique, copie USB et Google Drive."
+  },
+  "en": {
+   "nom": "Network & security",
+   "titre": "Several computers, staff accounts, backups | DigiGestion",
+   "description": "Several computers sharing the same data, even offline. One account per employee with their own rights, automatic backup, USB and Google Drive copies."
+  },
+  "ary": {
+   "nom": "الشبكة و الأمان",
+   "titre": "بزاف ديال البيسيات، حسابات الخدامة و النسخ | DigiGestion",
+   "description": "بزاف ديال البيسيات على نفس المعلومات، حتى بلا أنترنيت. حساب لكل خدام بالصلاحيات ديالو، نسخة احتياطية أوتوماتيك، USB و Google Drive."
+  }
+ },
+ "simulateurs": {
+  "fr": {
+   "nom": "Simulateurs",
+   "titre": "Simulateurs : BL, solde client, temps gagné | DigiGestion",
+   "description": "Remplissez un bon de livraison, suivez le solde d'un client et estimez le temps gagné chaque mois. Tout se teste dans la page, sans rien installer."
+  },
+  "en": {
+   "nom": "Simulators",
+   "titre": "Simulators: delivery note, balance, time saved | DigiGestion",
+   "description": "Fill in a delivery note, follow a customer's balance and estimate the time saved each month. Try it all on the page, with nothing to install."
+  },
+  "ary": {
+   "nom": "المحاكيات",
+   "titre": "المحاكيات: بون التسليم، الرصيد و الوقت | DigiGestion",
+   "description": "عمر بون التسليم، تبع الرصيد ديال كليان و حسب شحال ديال الوقت غادي تربح كل شهر. كلشي كيتجرب هنا، بلا ما تنزل والو."
+  }
+ },
+ "captures": {
+  "fr": {
+   "nom": "Captures",
+   "titre": "Captures d'écran du logiciel DigiGestion",
+   "description": "Tous les écrans de DigiClient et DigiStock, sans retouche : fiche client, échéancier, stock, inventaire, bons de livraison et factures imprimés."
+  },
+  "en": {
+   "nom": "Screenshots",
+   "titre": "DigiGestion software screenshots",
+   "description": "Every DigiClient and DigiStock screen, unretouched: customer file, due dates, stock, inventory, printed delivery notes and invoices."
+  },
+  "ary": {
+   "nom": "تصاور",
+   "titre": "تصاور ديال شاشات DigiGestion",
+   "description": "الشاشات ديال DigiClient و DigiStock كاملين، بلا روتوش: ورقة الكليان، الاستحقاقات، السطوك، الجرد، البونات و الفاكتورات المطبوعين."
+  }
+ },
+ "tarifs": {
+  "fr": {
+   "nom": "Tarifs",
+   "titre": "Prix de DigiGestion : essai 1 mois, puis dès 125 DH/mois",
+   "description": "150 DH par mois, 400 DH les 3 mois, 1 500 DH par an ou 5 500 DH une seule fois. DigiClient et DigiStock complets dans chaque licence. Essai gratuit 1 mois."
+  },
+  "en": {
+   "nom": "Prices",
+   "titre": "DigiGestion prices: free month, then from 125 DH/month",
+   "description": "150 DH a month, 400 DH for 3 months, 1,500 DH a year or 5,500 DH once. Full DigiClient and DigiStock in every licence. 1 month free trial."
+  },
+  "ary": {
+   "nom": "الأثمنة",
+   "titre": "ثمن DigiGestion: شهر فابور، و من بعد ابتداء من 125 درهم",
+   "description": "150 درهم فالشهر، 400 درهم ل3 شهور، 1500 درهم فالعام ولا 5500 درهم مرة وحدة. DigiClient و DigiStock كاملين فكل رخصة. جرب شهر فابور."
+  }
+ },
+ "astuces": {
+  "fr": {
+   "nom": "Aide et astuces",
+   "titre": "Aide DigiGestion : comment faire, pas à pas",
+   "description": "Encaisser un chèque, annuler un BL, livrer une commande en deux fois, faire l'inventaire… Plus de 90 réponses pas à pas pour utiliser DigiGestion."
+  },
+  "en": {
+   "nom": "Help and tips",
+   "titre": "DigiGestion help: how to, step by step",
+   "description": "Cash a cheque, cancel a delivery note, deliver an order in two parts, count your stock: short step-by-step answers for using DigiGestion."
+  },
+  "ary": {
+   "nom": "مساعدة و نصائح",
+   "titre": "مساعدة DigiGestion: كيفاش تدير، خطوة بخطوة",
+   "description": "تحصل شيك، تلغي بون، تسلم طلبية على جوج مرات، دير الجرد… أجوبة قصيرة خطوة بخطوة باش تخدم بDigiGestion."
+  }
+ },
+ "guide": {
+  "fr": {
+   "nom": "Guide des imports",
+   "titre": "Importer ses fichiers Excel dans DigiGestion : guide",
+   "description": "Clients, soldes, chèques, tarifs et stock : les colonnes attendues, des modèles Excel à télécharger et un contrôle de votre fichier avant l'import."
+  },
+  "en": {
+   "nom": "Import guide",
+   "titre": "Import your Excel files into DigiGestion: guide",
+   "description": "Customers, balances, cheques, prices and stock: the expected columns, Excel templates to download and a check of your file before importing."
+  },
+  "ary": {
+   "nom": "دليل الاستيراد",
+   "titre": "تدخل ملفات Excel ديالك لDigiGestion: الدليل",
+   "description": "الكليان، الأرصدة، الشيكات، الأثمنة و السطوك: الأعمدة المطلوبة، موديلات Excel للتنزيل و مراقبة الملف ديالك قبل الاستيراد."
+  }
+ },
+ "contact": {
+  "fr": {
+   "nom": "Contact",
+   "titre": "Contact et essai gratuit 1 mois | DigiGestion",
+   "description": "Une question ou un essai ? Écrivez sur WhatsApp ou appelez le 06 78 65 13 59. Vous parlez directement à la personne qui développe DigiGestion."
+  },
+  "en": {
+   "nom": "Contact",
+   "titre": "Contact and 1 month free trial | DigiGestion",
+   "description": "A question or a trial? Message us on WhatsApp or call +212 678 651 359. You talk directly to the person who develops DigiGestion."
+  },
+  "ary": {
+   "nom": "اتصل",
+   "titre": "اتصل بنا و جرب شهر فابور | DigiGestion",
+   "description": "عندك سؤال ولا بغيتي تجرب؟ كتب فواتساب ولا عيط ل 06 78 65 13 59. كتهضر نيشان مع اللي صاوب DigiGestion."
+  }
+ },
+ "introuvable": {
+  "fr": {
+   "nom": "Page introuvable",
+   "titre": "Page introuvable | DigiGestion",
+   "description": ""
+  },
+  "cache": true
+ }
+}
