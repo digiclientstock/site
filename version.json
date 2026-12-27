@@ -2,7 +2,7 @@
   "version": "1.35.0",
   "message": "Nouveau : vos statistiques sur le téléphone (stock qui dort, clients qui ne commandent plus, marges). Le scan par téléphone est réservé à l'administrateur.",
   "lien": "https://digiclientstock.com",
-  "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
+  "installateur": "https://raw.githubusercontent.com/digiclientstock/site/main/telechargement/Installer_Digi.exe",
   "sha256": "8863319a443d2c454b306d3aa09ff57814d03e0b05e4fbbf374fbcb387a7148e",
   "signature": "xwRjhPkI9xGZVrTvmEFaF1IQeXmzCCWKIFyTZ9RstTWNnPR9wUGsVAoU2D0sZBUbzBPv65H+zu1VlS8MWO87BQ=="
 }
