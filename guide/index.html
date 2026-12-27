@@ -1,15 +1,15 @@
-<!doctype html><!-- Fabriqué par outils/generer_site.py, ne pas modifier. 17ca2f7ce896 -->
+<!doctype html><!-- Fabriqué par outils/generer_site.py, ne pas modifier. 10329c03332f -->
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Importer ses fichiers Excel dans DigiGestion : guide</title>
 <script>
-window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71e77";
+window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=b16421a2";
 (function(){var q,l;try{q=(location.search.match(/[?&]lang=(fr|en|ary)\b/)||[])[1];if(q)localStorage.setItem("digi-langue",q);l=localStorage.getItem("digi-langue");}catch(e){}l=q||l;var p={en:"/en/",ary:"/darija/"}[l]||"/";if(p!=="/"){location.replace(p+"guide/"+location.hash);return;}if(q)history.replaceState(null,"",location.pathname+location.hash);try{var t=localStorage.getItem("digi-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%231fb5b8%22/%3E%3Cstop offset=%221%22 stop-color=%22%2300708f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2238%22 fill=%22white%22 text-anchor=%22middle%22%3ED%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="/img/icone-180.png">
 <link rel="preload" href="/polices/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/polices/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/site.css?v=43910340">
+<link rel="stylesheet" href="/site.css?v=43cb5bbe">
 <meta name="theme-color" content="#06232c">
 <meta name="description" content="Clients, soldes, chèques, tarifs et stock : les colonnes attendues, des modèles Excel à télécharger et un contrôle de votre fichier avant l&#x27;import.">
 <link rel="canonical" href="https://digiclientstock.com/guide/">
@@ -32,7 +32,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
 {"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DigiGestion", "item": "https://digiclientstock.com/"}, {"@type": "ListItem", "position": 2, "name": "Guide des imports", "item": "https://digiclientstock.com/guide/"}]}]}
 </script>
 <script defer src="/js/guide.js?v=db4643d6"></script>
-<script defer src="/js/site.js?v=10fc9a11"></script>
+<script defer src="/js/site.js?v=8a2b6c84"></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/telechargement/*","/modeles/*","/video/*","/img/*"]}}]},"eagerness":"moderate"}]}</script>
 </head><body data-page="guide">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -46,6 +46,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
     <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
     <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
     <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4a1 1 0 011-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+    <symbol id="i-bubble" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1121 11.5z"/><path d="M9.6 9.2a2.5 2.5 0 114 2c-.8.6-1.4 1-1.4 1.9M12.2 15.9v.01"/></symbol>
     <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
     <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
     <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></symbol>
@@ -115,15 +116,14 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
 
 <section class="page active" id="p-guide" data-page="guide">
   <div class="wrap page-hero">
-    <span class="eyebrow">Guide des imports</span>
     <h1>Vos fichiers Excel dans DigiGestion, sans ligne refusée.</h1>
-    <p class="lead">Les 5 fichiers que DigiGestion sait importer, avec le nom exact de chaque colonne, ce qu'il faut écrire dedans et ce qui fait refuser une ligne. Vous pouvez aussi vérifier votre fichier ici avant de l'importer. Les modèles sont aussi dans le logiciel : bouton « Télécharger un modèle… » dans chaque écran d'import, avec une feuille « Mode d'emploi ».</p>
+    <p class="lead">Les 5 fichiers que DigiGestion sait importer, avec le nom exact de chaque colonne, ce qu'il faut écrire dedans et ce qui fait refuser une ligne. Vous pouvez aussi vérifier votre fichier ici avant de l'importer. Les modèles sont aussi dans le logiciel : bouton « Télécharger un modèle… » dans chaque écran d'import, avec une feuille « Mode d'emploi ».</p>
   </div>
 
   <div class="wrap g-layout">
     <nav class="g-toc" aria-label="Sommaire du guide">
       <a href="/guide/" data-g="g-regles">Règles communes</a>
-      <a href="/guide/" data-g="g-ordre">Dans quel ordre ?</a>
+      <a href="/guide/" data-g="g-ordre">Dans quel ordre ?</a>
       <a href="/guide/" data-g="g-clients"><b>1</b> Clients</a>
       <a href="/guide/" data-g="g-articles"><b>2</b> Articles &amp; activités</a>
       <a href="/guide/" data-g="g-tarifs"><b>3</b> Tarifs</a>
@@ -139,16 +139,16 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
         <div class="g-rules">
           <div><svg><use href="#i-list"/></svg><p><b>La première ligne contient les noms des colonnes.</b> Les données commencent à la ligne 2.</p></div>
           <div><svg><use href="#i-swap"/></svg><p><b>L'ordre des colonnes est libre.</b> Les colonnes que DigiGestion ne connaît pas sont simplement ignorées.</p></div>
-          <div><svg><use href="#i-search"/></svg><p><b>Majuscules et accents des en-têtes ignorés</b> (« Téléphone » = « telephone »), sauf pour les échéances.</p></div>
-          <div><svg><use href="#i-file"/></svg><p><b>Formats lus :</b> .xlsx, .xls, .xlsm, .ods, .csv, .tsv, .txt. Seule la première feuille est lue (sauf le stock, voir plus bas).</p></div>
-          <div><svg><use href="#i-shield"/></svg><p><b>Aperçu avant import :</b> DigiGestion montre chaque ligne et son problème. Rien n'est enregistré avant « Importer ».</p></div>
+          <div><svg><use href="#i-search"/></svg><p><b>Majuscules et accents des en-têtes ignorés</b> (« Téléphone » = « telephone »), sauf pour les échéances.</p></div>
+          <div><svg><use href="#i-file"/></svg><p><b>Formats lus :</b> .xlsx, .xls, .xlsm, .ods, .csv, .tsv, .txt. Seule la première feuille est lue (sauf le stock, voir plus bas).</p></div>
+          <div><svg><use href="#i-shield"/></svg><p><b>Aperçu avant import :</b> DigiGestion montre chaque ligne et son problème. Rien n'est enregistré avant « Importer ».</p></div>
           <div><svg><use href="#i-users"/></svg><p><b>Les noms sont comparés</b> sans tenir compte des majuscules, des accents mal codés et des espaces en trop.</p></div>
         </div>
-        <div class="g-note"><b>Nombres :</b> écrivez <code>1200,50</code> ou <code>1200.50</code>. Évitez <code>1.200,50</code> (point des milliers) et le texte autour du nombre (<code>593 m</code>, <code>1200 dh</code>) : selon le fichier, la ligne est refusée ou le montant lu comme 0.</div>
+        <div class="g-note"><b>Nombres :</b> écrivez <code>1200,50</code> ou <code>1200.50</code>. Évitez <code>1.200,50</code> (point des milliers) et le texte autour du nombre (<code>593 m</code>, <code>1200 dh</code>) : selon le fichier, la ligne est refusée ou le montant lu comme 0.</div>
       </section>
 
       <section class="g-block" id="g-ordre">
-        <h2>Dans quel ordre importer ?</h2>
+        <h2>Dans quel ordre importer ?</h2>
         <p class="g-sub">Certains fichiers ont besoin que les clients existent déjà dans DigiGestion.</p>
         <ol class="g-order">
           <li><b>Articles &amp; activités</b><span>la liste de vos articles et leur prix de base</span></li>
@@ -186,21 +186,21 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
             <tr><td><b>Téléphone</b></td><td>Tel, Tél</td><td>Texte libre.</td></tr>
             <tr><td><b>Adresse</b></td><td>—</td><td>Texte libre.</td></tr>
             <tr><td><b>Notes</b></td><td>Note</td><td>Texte libre.</td></tr>
-            <tr><td><b>Solde initial</b></td><td>Solde, Solde initiale, Intitulé solde</td><td>Ce que le client doit au départ : <code>4800</code>, <code>12000,50</code>, <code>12 000</code>. Négatif = avance : <code>-350</code>.</td></tr>
+            <tr><td><b>Solde initial</b></td><td>Solde, Solde initiale, Intitulé solde</td><td>Ce que le client doit au départ : <code>4800</code>, <code>12000,50</code>, <code>12 000</code>. Négatif = avance : <code>-350</code>.</td></tr>
             <tr><td><b>Instance initiale</b></td><td>Instance, Instance initial</td><td>Même écriture que le solde.</td></tr>
           </tbody>
         </table></div>
         <div class="g-two">
           <div class="g-ko"><h4><svg><use href="#i-x"/></svg>Refusé</h4><ul>
-            <li>Pas de colonne <b>Nom</b> : tout le fichier est refusé.</li>
-            <li>Nom vide : la ligne est refusée.</li>
-            <li>Même nom deux fois dans le fichier : la 2<sup>e</sup> ligne est refusée.</li>
+            <li>Pas de colonne <b>Nom</b> : tout le fichier est refusé.</li>
+            <li>Nom vide : la ligne est refusée.</li>
+            <li>Même nom deux fois dans le fichier : la 2<sup>e</sup> ligne est refusée.</li>
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
-            <li>Solde écrit <code>1.200,50</code> ou <code>1200 DH</code> : lu comme <b>0</b>, sans message. Écrivez <code>1200,50</code>.</li>
-            <li>Client déjà dans DigiGestion : vous choisissez « Ignorer » ou « Mettre à jour ». La mise à jour change ville, téléphone, commercial… mais <b>jamais</b> le solde ni l'historique.</li>
+            <li>Solde écrit <code>1.200,50</code> ou <code>1200 DH</code> : lu comme <b>0</b>, sans message. Écrivez <code>1200,50</code>.</li>
+            <li>Client déjà dans DigiGestion : vous choisissez « Ignorer » ou « Mettre à jour ». La mise à jour change ville, téléphone, commercial… mais <b>jamais</b> le solde ni l'historique.</li>
             <li>Les colonnes vides ne posent aucun problème.</li>
-            <li>Téléphone, code client ou solde tapés comme nombres dans Excel : lus correctement.</li>
+            <li>Téléphone, code client ou solde tapés comme nombres dans Excel : lus correctement.</li>
           </ul></div>
         </div>
         <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_clients.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a><a class="btn btn-ghost btn-sm" href="/modeles/modele_clients.csv" download><svg><use href="#i-dl"/></svg>Modèle CSV</a></div><!--/MODELES-->
@@ -228,17 +228,17 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
           <tbody>
             <tr><td><b>Article</b> <span class="req">obligatoire</span></td><td>Nom article</td><td>Le nom de l'article, écrit comme dans vos bons.</td></tr>
             <tr><td><b>Activité</b> <span class="req">obligatoire</span></td><td>Catégorie</td><td>Tissage, Broderie… Une activité nouvelle est ajoutée aux Paramètres.</td></tr>
-            <tr><td><b>Prix de base</b></td><td>Prix base, Prix</td><td>Prix TTC : <code>55</code>, <code>55,5</code>. Facultatif.</td></tr>
+            <tr><td><b>Prix de base</b></td><td>Prix base, Prix</td><td>Prix TTC : <code>55</code>, <code>55,5</code>. Facultatif.</td></tr>
           </tbody>
         </table></div>
         <div class="g-two">
           <div class="g-ko"><h4><svg><use href="#i-x"/></svg>Piège</h4><ul>
-            <li><b>Si les colonnes ne s'appellent pas exactement « Article » et « Activité »</b>, DigiGestion lit le fichier dans l'ancien format : <b>chaque colonne devient une activité</b>. Un fichier « Désignation | Famille » créerait les activités « Désignation » et « Famille ».</li>
-            <li>Ligne sans article ou sans activité : ignorée.</li>
+            <li><b>Si les colonnes ne s'appellent pas exactement « Article » et « Activité »</b>, DigiGestion lit le fichier dans l'ancien format : <b>chaque colonne devient une activité</b>. Un fichier « Désignation | Famille » créerait les activités « Désignation » et « Famille ».</li>
+            <li>Ligne sans article ou sans activité : ignorée.</li>
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
-            <li>Ancien format accepté : une colonne par activité (titre = nom de l'activité), les articles en dessous. Pas de prix dans ce format.</li>
-            <li>Le bouton « Exporter la liste actuelle… » donne un fichier déjà au bon format.</li>
+            <li>Ancien format accepté : une colonne par activité (titre = nom de l'activité), les articles en dessous. Pas de prix dans ce format.</li>
+            <li>Le bouton « Exporter la liste actuelle… » donne un fichier déjà au bon format.</li>
           </ul></div>
         </div>
         <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_articles.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a></div><!--/MODELES-->
@@ -251,7 +251,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
           <div><h2>Tarifs</h2><p class="path">DigiClient › onglet Tarifs › Importer des tarifs…</p></div>
           <span class="imp-badge">DigiClient</span>
         </header>
-        <p class="g-sub">Prix de base des articles et prix spéciaux par client. Une ligne sans client = prix de base ; avec un client = prix spécial.</p>
+        <p class="g-sub">Prix de base des articles et prix spéciaux par client. Une ligne sans client = prix de base ; avec un client = prix spécial.</p>
         <div class="xl-wrap" tabindex="0"><table class="xl">
           <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>
           <tbody>
@@ -273,14 +273,14 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
         </table></div>
         <div class="g-two">
           <div class="g-ko"><h4><svg><use href="#i-x"/></svg>Ligne refusée si</h4><ul>
-            <li>Pas de colonne <b>Article</b> : tout le fichier est refusé.</li>
+            <li>Pas de colonne <b>Article</b> : tout le fichier est refusé.</li>
             <li>Article vide.</li>
             <li>Client introuvable dans DigiGestion.</li>
             <li>Prix illisible (<code>cinquante</code>, <code>55 dh</code> en minuscules) ou égal à 0 ou négatif.</li>
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
-            <li>Écritures acceptées : <code>55</code> <code>55,5</code> <code>1 200,50</code> <code>1.200,50</code> <code>1,200.50</code> <code>55 DH</code>.</li>
-            <li>Un prix <b>vide</b> ne change rien : le tarif existant est gardé.</li>
+            <li>Écritures acceptées : <code>55</code> <code>55,5</code> <code>1 200,50</code> <code>1.200,50</code> <code>1,200.50</code> <code>55 DH</code>.</li>
+            <li>Un prix <b>vide</b> ne change rien : le tarif existant est gardé.</li>
             <li>L'import ne supprime jamais un tarif absent du fichier.</li>
           </ul></div>
         </div>
@@ -294,8 +294,8 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
           <div><h2>Échéances (chèques et effets en attente)</h2><p class="path">DigiClient › Fichier › Importer les échéances…</p></div>
           <span class="imp-badge">DigiClient</span>
         </header>
-        <p class="g-sub">Chaque ligne devient un paiement « En attente » dans la fiche du client et apparaît dans l'Échéancier. C'est l'import le plus strict : suivez le modèle à la lettre.</p>
-        <div class="g-note warn"><b>Fichier .xlsx, .xls, .csv ou .ods.</b> Gardez <b>exactement</b> les titres de colonnes du modèle (ci-dessous) : c'est le seul import où leur orthographe compte.</div>
+        <p class="g-sub">Chaque ligne devient un paiement « En attente » dans la fiche du client et apparaît dans l'Échéancier. C'est l'import le plus strict : suivez le modèle à la lettre.</p>
+        <div class="g-note warn"><b>Fichier .xlsx, .xls, .csv ou .ods.</b> Gardez <b>exactement</b> les titres de colonnes du modèle (ci-dessous) : c'est le seul import où leur orthographe compte.</div>
         <div class="xl-wrap" tabindex="0"><table class="xl">
           <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead>
           <tbody>
@@ -308,26 +308,26 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
         <div class="tbl-wrap" tabindex="0"><table class="g-cols">
           <thead><tr><th>Colonne (titre exact)</th><th>À écrire</th></tr></thead>
           <tbody>
-            <tr><td><b>Client</b> <span class="req">obligatoire</span></td><td>Le nom du client <b>tel qu'il existe dans DigiGestion</b>. Majuscules, accents, espaces en trop et « M. / Mme » au début sont tolérés.</td></tr>
-            <tr><td><b>DateSaisie</b> <span class="req">obligatoire</span></td><td>Date de remise du chèque : vraie date Excel, ou texte <code>01/09/2026</code> (aussi <code>2026-09-01</code>, <code>01-09-2026</code>, <code>01/09/26</code>).</td></tr>
-            <tr><td><b>MontantReg</b> <span class="req">obligatoire</span></td><td>Montant en <b>cellule Nombre</b> : <code>8400</code>, <code>15000,5</code>. Un montant en texte avec espaces (<code>5 000,50</code>) est lu comme 0.</td></tr>
+            <tr><td><b>Client</b> <span class="req">obligatoire</span></td><td>Le nom du client <b>tel qu'il existe dans DigiGestion</b>. Majuscules, accents, espaces en trop et « M. / Mme » au début sont tolérés.</td></tr>
+            <tr><td><b>DateSaisie</b> <span class="req">obligatoire</span></td><td>Date de remise du chèque : vraie date Excel, ou texte <code>01/09/2026</code> (aussi <code>2026-09-01</code>, <code>01-09-2026</code>, <code>01/09/26</code>).</td></tr>
+            <tr><td><b>MontantReg</b> <span class="req">obligatoire</span></td><td>Montant en <b>cellule Nombre</b> : <code>8400</code>, <code>15000,5</code>. Un montant en texte avec espaces (<code>5 000,50</code>) est lu comme 0.</td></tr>
             <tr><td><b>Mode Reglement</b> <span class="req">obligatoire</span></td><td><code>Chèque</code> ou <code>Cheque</code> → Chèque à échéance. <code>Traite</code> ou <code>Effet</code> → Effet. Rien d'autre.</td></tr>
-            <tr><td><b>Num</b> <span class="req">colonne obligatoire</span></td><td>Numéro du chèque ou de l'effet. Peut être vide : DigiGestion crée alors un numéro provisoire « SN-… ».</td></tr>
-            <tr><td><b>DateEcheance</b> <span class="req">obligatoire</span></td><td>Date d'échéance : vraie date Excel, ou texte <code>30/11/2026</code>.</td></tr>
-            <tr><td><b>Payeur</b></td><td>Facultatif. S'il diffère du client, il est noté dans la ligne (« Payeur : … »).</td></tr>
+            <tr><td><b>Num</b> <span class="req">colonne obligatoire</span></td><td>Numéro du chèque ou de l'effet. Peut être vide : DigiGestion crée alors un numéro provisoire « SN-… ».</td></tr>
+            <tr><td><b>DateEcheance</b> <span class="req">obligatoire</span></td><td>Date d'échéance : vraie date Excel, ou texte <code>30/11/2026</code>.</td></tr>
+            <tr><td><b>Payeur</b></td><td>Facultatif. S'il diffère du client, il est noté dans la ligne (« Payeur : … »).</td></tr>
           </tbody>
         </table></div>
         <div class="g-two">
           <div class="g-ko"><h4><svg><use href="#i-x"/></svg>Refusé</h4><ul>
-            <li>Titres différents : <code>Date saisie</code> (avec espace), <code>Montant</code>, <code>Mode règlement</code> (<b>avec accent</b>) ou <code>Date échéance</code> ne sont <b>pas reconnus</b> : tout le fichier est refusé.</li>
-            <li>Client vide ou introuvable dans DigiGestion : ligne refusée. Importez d'abord vos clients.</li>
-            <li>Mode inconnu (<code>Virement</code>, <code>Espèce</code>, <code>LCN</code>…) : ligne refusée.</li>
-            <li>Échéance vide ou illisible (<code>fin novembre</code>, <code>30.11.2026</code>) : ligne refusée.</li>
+            <li>Titres différents : <code>Date saisie</code> (avec espace), <code>Montant</code>, <code>Mode règlement</code> (<b>avec accent</b>) ou <code>Date échéance</code> ne sont <b>pas reconnus</b> : tout le fichier est refusé.</li>
+            <li>Client vide ou introuvable dans DigiGestion : ligne refusée. Importez d'abord vos clients.</li>
+            <li>Mode inconnu (<code>Virement</code>, <code>Espèce</code>, <code>LCN</code>…) : ligne refusée.</li>
+            <li>Échéance vide ou illisible (<code>fin novembre</code>, <code>30.11.2026</code>) : ligne refusée.</li>
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
-            <li>Réimporter le même fichier ne crée pas de doublons : un titre déjà présent (même client, mode, numéro, montant, échéance) est ignoré.</li>
-            <li>Ancien fichier .xls de votre logiciel précédent : toujours accepté, tel quel.</li>
-            <li>Un chèque « En attente » baisse le Solde du client, pas son Instance : c'est normal.</li>
+            <li>Réimporter le même fichier ne crée pas de doublons : un titre déjà présent (même client, mode, numéro, montant, échéance) est ignoré.</li>
+            <li>Ancien fichier .xls de votre logiciel précédent : toujours accepté, tel quel.</li>
+            <li>Un chèque « En attente » baisse le Solde du client, pas son Instance : c'est normal.</li>
           </ul></div>
         </div>
         <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_echeances.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a><a class="btn btn-ghost btn-sm" href="/modeles/modele_echeances.xls" download><svg><use href="#i-dl"/></svg>Modèle .xls (ancien format)</a></div><!--/MODELES-->
@@ -355,7 +355,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
           <tbody>
             <tr><td><b>Article</b> <span class="req">obligatoire</span></td><td>Nom article</td><td>Le nom de l'article.</td></tr>
             <tr><td><b>Dépôt</b> <span class="req">obligatoire</span></td><td>Depot, Magasin, Entrepôt</td><td>Le nom du dépôt.</td></tr>
-            <tr><td><b>Quantité</b> <span class="req">obligatoire</span></td><td>Qté, Stock</td><td>Un nombre seul : <code>593</code>, <code>593,5</code>, <code>1 200,50</code>. Case vide = stock inchangé.</td></tr>
+            <tr><td><b>Quantité</b> <span class="req">obligatoire</span></td><td>Qté, Stock</td><td>Un nombre seul : <code>593</code>, <code>593,5</code>, <code>1 200,50</code>. Case vide = stock inchangé.</td></tr>
             <tr><td><b>Prix de revient</b></td><td>Prix revient, Coût, Coût de revient, Coût unitaire, Prix de coût</td><td>Nombre positif. Vide = prix actuel conservé.</td></tr>
             <tr><td><b>Seuil</b></td><td>Seuil réappro, Seuil de réapprovisionnement</td><td>Nombre. Pour un article qui existe déjà, il est mis à jour. Vide = seuil actuel conservé.</td></tr>
             <tr><td><b>Unité</b></td><td>—</td><td>Exactement <code>Mètre</code> ou <code>Quantité</code>. Vide = Quantité pour un article nouveau, unité actuelle conservée sinon.</td></tr>
@@ -363,16 +363,16 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
         </table></div>
         <div class="g-two">
           <div class="g-ko"><h4><svg><use href="#i-x"/></svg>Refusé</h4><ul>
-            <li>Une des 3 colonnes Article, Dépôt, Quantité manque : tout le fichier.</li>
-            <li>Article ou dépôt vide : ligne refusée.</li>
-            <li>Quantité, seuil ou prix avec du texte (<code>593 m</code>, <code>abc</code>, <code>1.200,50</code>) : ligne refusée.</li>
-            <li>Prix de revient négatif : ligne refusée.</li>
+            <li>Une des 3 colonnes Article, Dépôt, Quantité manque : tout le fichier.</li>
+            <li>Article ou dépôt vide : ligne refusée.</li>
+            <li>Quantité, seuil ou prix avec du texte (<code>593 m</code>, <code>abc</code>, <code>1.200,50</code>) : ligne refusée.</li>
+            <li>Prix de revient négatif : ligne refusée.</li>
           </ul></div>
           <div class="g-ok"><h4><svg><use href="#i-check"/></svg>Bon à savoir</h4><ul>
             <li>La quantité <b>remplace</b> le stock (ce n'est pas un ajout).</li>
-            <li>Classeur à plusieurs feuilles (.xlsx) : DigiGestion trouve seul la feuille qui a les colonnes Article / Dépôt / Quantité.</li>
-            <li>Même article et même dépôt sur deux lignes : la dernière ligne gagne.</li>
-            <li>Une unité écrite autrement (<code>m</code>, <code>mètres</code>, <code>pièce</code>) n'est pas refusée mais s'affichera mal : écrivez <code>Mètre</code> ou <code>Quantité</code>.</li>
+            <li>Classeur à plusieurs feuilles (.xlsx) : DigiGestion trouve seul la feuille qui a les colonnes Article / Dépôt / Quantité.</li>
+            <li>Même article et même dépôt sur deux lignes : la dernière ligne gagne.</li>
+            <li>Une unité écrite autrement (<code>m</code>, <code>mètres</code>, <code>pièce</code>) n'est pas refusée mais s'affichera mal : écrivez <code>Mètre</code> ou <code>Quantité</code>.</li>
           </ul></div>
         </div>
         <!--MODELES--><div class="g-dl"><a class="btn btn-solid btn-sm" href="/modeles/modele_stock.xlsx" download><svg><use href="#i-dl"/></svg>Modèle Excel</a></div><!--/MODELES-->
@@ -381,7 +381,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       <!-- ======================= VERIFICATEUR ======================= -->
       <section class="g-block" id="g-verif">
         <div class="sim">
-          <div class="sim-head"><h3>Vérifier mon fichier avant de l'importer</h3><span class="badge">Rien n'est envoyé : tout se passe dans votre navigateur</span></div>
+          <div class="sim-head"><h3>Vérifier mon fichier avant de l'importer</h3><span class="badge">Rien n'est envoyé : tout se passe dans votre navigateur</span></div>
           <div class="sim-body">
             <div class="v-top">
               <label class="drop" id="vDrop" for="vFile">
@@ -403,7 +403,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
                 <button class="btn btn-ghost btn-sm" type="button" id="vDemo">Essayer avec un fichier d'exemple</button>
               </div>
             </div>
-            <div id="vOut" aria-live="polite"><div class="empty">Le résultat apparaîtra ici : colonnes reconnues, lignes refusées et pourquoi.</div></div>
+            <div id="vOut" aria-live="polite"><div class="empty">Le résultat apparaîtra ici : colonnes reconnues, lignes refusées et pourquoi.</div></div>
           </div>
         </div>
       </section>
@@ -422,7 +422,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
     </div>
     <div><h5>Le logiciel</h5><a href="/digiclient/">DigiClient</a><a href="/digistock/">DigiStock</a><a href="/scan/">Scan par téléphone</a><a href="/multiposte/">Réseau &amp; sécurité</a><a href="/captures/">Captures</a></div>
     <div><h5>Essayer</h5><a href="/simulateurs/">Simulateurs</a><a href="/astuces/">Astuces</a><a href="/guide/">Guide des imports</a><a href="/tarifs/">Licences</a><a class="dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener">Télécharger pour Windows</a></div>
-    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;word-break:break-all">digiclientstock@gmail.com</span><a href="/contact/">Écrire un message</a></div>
+    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;font-size:13.5px;letter-spacing:-.01em">digiclientstock@gmail.com</span><a href="/contact/">Écrire un message</a></div>
     <div class="legal"><span>© <span id="yr">2026</span> DigiGestion — DigiClient &amp; DigiStock. Tous droits réservés.</span><span><a href="/guide/" hreflang="fr" lang="fr" data-lang-lien="fr">Français</a> · <a href="/en/guide/" hreflang="en" lang="en" data-lang-lien="en">English</a> · <a href="/darija/guide/" hreflang="ar-MA" lang="ary" data-lang-lien="ary">الدارجة</a></span><span>Captures réalisées avec des données de démonstration fictives.</span></div>
   </div>
 </footer>
@@ -438,7 +438,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
 </div>
 <div class="toast" id="toast" role="status"></div>
 <!-- =============================== ASSISTANT =============================== -->
-<button class="ai-fab" id="aiFab" type="button" aria-label="Une question sur DigiGestion ?" aria-controls="aiPanel" aria-expanded="false"><span class="ai-dot"></span><svg><use href="#i-bolt"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
+<button class="ai-fab" id="aiFab" type="button" aria-label="Une question sur DigiGestion ?" aria-controls="aiPanel" aria-expanded="false"><svg><use href="#i-bubble"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
 <section class="ai-panel" id="aiPanel" role="dialog" aria-label="Assistant DigiGestion" hidden>
   <header class="ai-head">
     <span class="mark" aria-hidden="true">D</span>

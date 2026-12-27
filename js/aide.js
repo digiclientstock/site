@@ -1,4 +1,4 @@
-/* Fabriqué par outils/generer_site.py, ne pas modifier. 2be71e77bcc0 */
+/* Fabriqué par outils/generer_site.py, ne pas modifier. b16421a2c41c */
 /* Base de connaissances DigiGestion 1.35.0 : sert à l'onglet Astuces ET à l'assistant.
    id, cat, t (titre), k (mots-clés), a (réponse), s (étapes), p (où), img (capture), n (bon à savoir),
    q / ic / b : carte ludique (question courte, icône, 3 étapes courtes). */
@@ -1014,10 +1014,7 @@ var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySel
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 var KB = window.DIGI_KB || [];
 var byId = {}; KB.forEach(function(x){ byId[x.id]=x; });
-var ORDER=["as-consultation-telephone","as-menus-onglets","as-guide","as-export-comptable","as-mode-comptable","as-compta-bl-bloque","as-numero-facture","as-ice","as-compta-logiciel","as-compta-achats","as-compta-comptes","as-compta-lire","as-scan","as-annuler-bl","as-representer","as-maj","as-informations","as-cloture","as-en-attente","as-masquer","as-excel","as-partiel","as-regrouper","as-drive","as-articles","as-devis","as-encaisser","as-impaye","as-paiements","as-retour","as-transfert","as-douchette","as-etiquettes","as-note","as-annee","as-comptes","as-horsligne","as-four","as-reglement-four","as-numero","as-design"];
-var CARDS = KB.filter(function(x){ return x.q; }).sort(function(a,b){ var i=ORDER.indexOf(a.id), j=ORDER.indexOf(b.id); return (i<0?99:i)-(j<0?99:j); });
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-var CAT_COL = {"Commandes & livraisons":"c1","Paiements & chèques":"c2","Clients & soldes":"c3","Stock & articles":"c4","Fournisseurs":"c5","Réseau & comptes":"c6","Sauvegardes":"c7","Confort & affichage":"c8","Comptabilité":"c9"};
 function shot(name){ var dark=document.querySelector('[data-shot-theme="dark"][aria-pressed="true"]'); return "/img/"+name+(dark && name.indexOf("doc_")!==0 ? "_dark":"")+".webp"; }
 function zoom(name, title){ var img=document.createElement("img"); img.className="zoomable"; img.src=shot(name); img.alt=title||""; img.style.display="none"; var host=$(".page"); host.appendChild(img); img.click(); setTimeout(function(){ img.remove(); },50); }
 
@@ -1040,34 +1037,7 @@ function search(text){
 }
 window.digiSearch=search;
 
-/* ================= Cartes à retourner ================= */
-var seen={}; try{ seen=JSON.parse(localStorage.getItem("digi-astuces")||"{}")||{}; }catch(e){ seen={}; }
-function saveSeen(){ try{ localStorage.setItem("digi-astuces", JSON.stringify(seen)); }catch(e){} }
-function progress(){
-  var n=CARDS.filter(function(x){ return seen[x.id]; }).length;
-  $("#asCount").textContent=n; $("#asTotal").textContent=CARDS.length; $("#asBar").style.width=(n/CARDS.length*100)+"%";
-  var b=$("#asBadge"); var was=!b.hidden; b.hidden = n<CARDS.length; if(!b.hidden && !was && n===CARDS.length && !reduce){ b.classList.add("pop"); }
-}
-var cards=$("#asCards");
-if(cards){
-  CARDS.forEach(function(x){
-    var c=document.createElement("div"); c.className="flip "+(CAT_COL[x.cat]||"c1"); c.id="card-"+x.id; c.dataset.id=x.id;
-    c.innerHTML='<button type="button" class="flip-in" aria-expanded="false">'+
-      '<span class="flip-f"><span class="flip-ic"><svg><use href="#'+x.ic+'"/></svg></span><span class="flip-q">'+esc(x.q)+'</span><span class="flip-cat">'+esc(x.cat)+'</span><span class="flip-seen" aria-hidden="true"><svg><use href="#i-check"/></svg></span></span>'+
-      '<span class="flip-b"><span class="flip-bq">'+esc(x.q)+'</span><ol>'+x.b.map(function(s){ return '<li>'+esc(s)+'</li>'; }).join("")+'</ol></span>'+
-      '</button><div class="flip-acts">'+(x.img?'<button type="button" class="flip-a" data-zoom="'+x.img+'">Voir l\'écran</button>':'')+'<button type="button" class="flip-a" data-more="'+x.id+'">Plus de détails</button></div>';
-    cards.appendChild(c);
-  });
-  cards.addEventListener("click", function(e){
-    var z=e.target.closest("[data-zoom]"); if(z){ zoom(z.dataset.zoom, byId[z.closest(".flip").dataset.id].t); return; }
-    var m=e.target.closest("[data-more]"); if(m){ openFiche(m.dataset.more); return; }
-    var b=e.target.closest(".flip-in"); if(!b) return;
-    var c=b.parentNode, on=c.classList.toggle("on"); b.setAttribute("aria-expanded", on?"true":"false");
-    if(on && !seen[c.dataset.id]){ seen[c.dataset.id]=1; saveSeen(); c.classList.add("seen"); progress(); }
-  });
-  CARDS.forEach(function(x){ if(seen[x.id]){ var c=$("#card-"+x.id); if(c) c.classList.add("seen"); } });
-  progress();
-}
+var cards=$("#asRep");   // présent seulement sur la page Aide
 
 /* ================= Fiche complète (fenêtre) ================= */
 var modal=$("#asModal"), lastFocus=null;
@@ -1113,15 +1083,11 @@ if(q){
 
 /* ================= Liens « astuce » depuis tout le site ================= */
 function openAstuce(id){
-  var card=document.getElementById("card-"+id);
-  var go=function(){
-    if(card){ card.scrollIntoView({behavior: reduce?"auto":"smooth", block:"center"}); setTimeout(function(){ if(!card.classList.contains("on")) $(".flip-in",card).click(); card.classList.add("flash"); setTimeout(function(){ card.classList.remove("flash"); },1600); }, reduce?0:450); }
-    else openFiche(id);
-  };
-  if(cards) go(); else location.href=window.DIGI_BASE+"astuces/#"+id;
+  if(!cards) location.href=window.DIGI_BASE+"astuces/#"+id;
+  else if(location.hash==="#"+id) viser(); else location.hash=id;
 }
 /* Une adresse /astuces/#as-… ouvre la réponse complète, écrite dans la page. */
-function viser(){ var d=document.getElementById(location.hash.slice(1)); if(d&&d.tagName==="DETAILS"){ d.open=true; d.scrollIntoView({block:"start",behavior:"instant"}); } else if(byId[location.hash.slice(1)]) openFiche(location.hash.slice(1)); }
+function viser(){ var d=document.getElementById(location.hash.slice(1)); if(d&&d.tagName==="DETAILS"){ d.closest(".qr").open=true; d.open=true; d.scrollIntoView({block:"start",behavior:"instant"}); } else if(byId[location.hash.slice(1)]) openFiche(location.hash.slice(1)); }
 if(cards){ if(document.readyState==="complete") viser(); else addEventListener("load",viser); addEventListener("hashchange",viser); }
 window.digiOpenAstuce=openAstuce;
 document.addEventListener("click", function(e){

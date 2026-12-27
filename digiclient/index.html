@@ -1,15 +1,15 @@
-<!doctype html><!-- Fabriqué par outils/generer_site.py, ne pas modifier. 720af8edbb46 -->
+<!doctype html><!-- Fabriqué par outils/generer_site.py, ne pas modifier. 6a0b9f2675c1 -->
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bons de livraison, chèques et factures : DigiClient</title>
 <script>
-window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71e77";
+window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=b16421a2";
 (function(){var q,l;try{q=(location.search.match(/[?&]lang=(fr|en|ary)\b/)||[])[1];if(q)localStorage.setItem("digi-langue",q);l=localStorage.getItem("digi-langue");}catch(e){}l=q||l;var p={en:"/en/",ary:"/darija/"}[l]||"/";if(p!=="/"){location.replace(p+"digiclient/"+location.hash);return;}if(q)history.replaceState(null,"",location.pathname+location.hash);try{var t=localStorage.getItem("digi-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%231fb5b8%22/%3E%3Cstop offset=%221%22 stop-color=%22%2300708f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2238%22 fill=%22white%22 text-anchor=%22middle%22%3ED%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="/img/icone-180.png">
 <link rel="preload" href="/polices/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/polices/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/site.css?v=43910340">
+<link rel="stylesheet" href="/site.css?v=43cb5bbe">
 <meta name="theme-color" content="#06232c">
 <meta name="description" content="Suivez chaque client de la livraison à l&#x27;encaissement : BL, factures, paiements, échéancier des chèques et effets, impayés, devis et tarifs par client.">
 <link rel="canonical" href="https://digiclientstock.com/digiclient/">
@@ -31,7 +31,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DigiGestion", "item": "https://digiclientstock.com/"}, {"@type": "ListItem", "position": 2, "name": "DigiClient", "item": "https://digiclientstock.com/digiclient/"}]}]}
 </script>
-<script defer src="/js/site.js?v=10fc9a11"></script>
+<script defer src="/js/site.js?v=8a2b6c84"></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/telechargement/*","/modeles/*","/video/*","/img/*"]}}]},"eagerness":"moderate"}]}</script>
 </head><body data-page="digiclient">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -45,6 +45,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
     <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
     <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
     <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4a1 1 0 011-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+    <symbol id="i-bubble" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1121 11.5z"/><path d="M9.6 9.2a2.5 2.5 0 114 2c-.8.6-1.4 1-1.4 1.9M12.2 15.9v.01"/></symbol>
     <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
     <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
     <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></symbol>
@@ -118,8 +119,9 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
     <h1>Chaque dirham suivi, de la livraison à l'encaissement.</h1>
     <p class="lead">Onze pages (Accueil, Clients, Fiche client, Opérations, Devis et commandes, Échéancier, Chiffre d'affaires, Statistiques, Informations, Articles, Tarifs), le scan des chèques par téléphone et tous les outils pour tenir les comptes de vos clients sans erreur.</p>
   </div>
+  <nav class="saut" aria-label="Sur cette page"><div class="wrap"><a href="#dc-accueil">Accueil</a><a href="#dc-fiche-client">Fiche client</a><a href="#dc-bon-de-livraison-multi-articles">Bon de livraison multi-articles</a><a href="#dc-devis-et-commandes">Devis et commandes</a><a href="#dc-bon-de-retour">Bon de retour</a><a href="#dc-paiements">Paiements</a><a href="#dc-echeancier">Échéancier</a><a href="#dc-chiffre-d-affaires-statistiques">Chiffre d'affaires &amp; statistiques</a><a href="#dc-tarifs">Tarifs</a><a href="#dc-page-articles">Page Articles</a><a href="#dc-saisie-rapide">Saisie rapide</a><a href="#dc-bl-annule-en-attente-et-sans-suite">BL annulé, en attente et sans suite</a><a href="#dc-informations">Informations</a><a href="#dc-mode-comptable-et-export-du-mois">Mode comptable et export du mois</a></div></nav>
   <div class="wrap">
-    <div class="feat">
+    <div id="dc-accueil" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Accueil</span>
         <h2>Votre journée en un coup d'œil</h2>
@@ -129,21 +131,21 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
           <li><svg><use href="#i-check"/></svg><span><b>Solde total dû</b> par l'ensemble des clients actifs</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Impayés en cours</b> et <b>échéances des 7 prochains jours</b></span></li>
           <li><svg><use href="#i-check"/></svg><span>Prochaines échéances et <b>top clients</b> du mois</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Devis et commandes en attente</b> et documents <b>sans suite</b> : un clic ouvre la liste</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Devis et commandes en attente</b> et documents <b>sans suite</b> : un clic ouvre la liste</span></li>
         </ul>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="dc_accueil" src="/img/dc_accueil.webp" alt="Tableau de bord DigiClient" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-fiche-client" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Fiche client</span>
         <h2>L'historique complet, avec le solde à chaque ligne</h2>
         <p>Livraisons en bleu, paiements en vert, impayés en rouge, avoirs en violet et orange. Les lignes d'un même bon de livraison sont regroupées.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span><b>Solde client</b> (ce qu'il doit), <b>Instance</b> (ce qui n'est pas encore encaissé) et <b>Total impayé</b> en rouge, en haut de la fiche</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Cliquez sur un encaissement : la ligne où le chèque a été remis <b>s'allume</b></span></li>
-          <li><svg><use href="#i-check"/></svg><span>Bouton <b>« Scanner »</b> : chèque, effet ou BL de ce client, depuis le téléphone</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Cliquez sur un encaissement : la ligne où le chèque a été remis <b>s'allume</b></span></li>
+          <li><svg><use href="#i-check"/></svg><span>Bouton <b>« Scanner »</b> : chèque, effet ou BL de ce client, depuis le téléphone</span></li>
           <li><svg><use href="#i-check"/></svg><span>Filtre par période, tri par date ou par échéance</span></li>
           <li><svg><use href="#i-check"/></svg><span>Relevé de compte PDF, impression du BL et de la facture</span></li>
           <li><svg><use href="#i-check"/></svg><span>Historique de chaque modification, client par client</span></li>
@@ -153,38 +155,38 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       <div class="win rv"><img class="shot zoomable" data-shot="dc_fiche" src="/img/dc_fiche.webp" alt="Fiche client avec historique coloré" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat">
+    <div id="dc-bon-de-livraison-multi-articles" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Bon de livraison multi-articles</span>
-        <h2>Un bon, plusieurs articles, un seul « Enregistrer »</h2>
-        <p>L'en-tête est saisi une fois : client, date, N° BL, type de livraison (Camion, Maroc Express, CTM… réglables) et dépôt source. Ensuite, une ligne par article.</p>
+        <h2>Un bon, plusieurs articles, un seul « Enregistrer »</h2>
+        <p>L'en-tête est saisi une fois : client, date, N° BL, type de livraison (Camion, Maroc Express, CTM… réglables) et dépôt source. Ensuite, une ligne par article.</p>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span><b>Prix suggéré automatiquement</b> : tarif spécial du client, sinon prix de base. Un prix tapé à la main n'est jamais écrasé.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Prix suggéré automatiquement</b> : tarif spécial du client, sinon prix de base. Un prix tapé à la main n'est jamais écrasé.</span></li>
           <li><svg><use href="#i-check"/></svg><span>Remise en <b>prix négocié</b> par unité ou en <b>montant</b> retiré du total</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Le stock disponible s'affiche ; le dépôt est débité à l'enregistrement</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Tout ou rien : en cas d'erreur, rien n'est enregistré à moitié</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Numéro automatique</b> : 2600001, 2600002… et 2700001 au 1<sup>er</sup> janvier</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Douchette</b> : scannez le code-barres, l'article se met tout seul</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Chaque ligne affiche son unité : <b>« m »</b> ou <b>« u. »</b></span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>BL scanné</b> par téléphone : il arrive ici déjà rempli, l'activité de chaque article comprise</span></li>
-          <li><svg><use href="#i-check"/></svg><span>« Modifier le BL complet » rouvre toutes les lignes</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Le stock disponible s'affiche ; le dépôt est débité à l'enregistrement</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Tout ou rien : en cas d'erreur, rien n'est enregistré à moitié</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Numéro automatique</b> : 2600001, 2600002… et 2700001 au 1<sup>er</sup> janvier</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Douchette</b> : scannez le code-barres, l'article se met tout seul</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Chaque ligne affiche son unité : <b>« m »</b> ou <b>« u. »</b></span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>BL scanné</b> par téléphone : il arrive ici déjà rempli, l'activité de chaque article comprise</span></li>
+          <li><svg><use href="#i-check"/></svg><span>« Modifier le BL complet » rouvre toutes les lignes</span></li>
         </ul>
         <a class="btn btn-solid btn-sm" href="/simulateurs/" style="justify-self:start">Essayer le simulateur de BL <svg><use href="#i-right"/></svg></a>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_livraison" src="/img/dlg_bon_livraison.webp" alt="Saisie d'un bon de livraison multi-articles" loading="lazy" width="1704" height="672"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-devis-et-commandes" class="feat flip">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Devis et commandes</span>
+        <span class="eyebrow">Devis et commandes</span>
         <h2>Du devis au bon de livraison, sans ressaisie</h2>
-        <p>Préparez un devis ou un bon de commande : client, articles, prix spéciaux proposés tout seuls, date de validité ou de livraison prévue. Rien ne bouge dans le solde ni dans le stock tant que la marchandise n'est pas partie.</p>
+        <p>Préparez un devis ou un bon de commande : client, articles, prix spéciaux proposés tout seuls, date de validité ou de livraison prévue. Rien ne bouge dans le solde ni dans le stock tant que la marchandise n'est pas partie.</p>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span>« Devis accepté → bon de commande » en un clic</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>« Transformer en bon de livraison »</b> : le BL s'ouvre déjà rempli</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Livraison partielle</b> : vous choisissez ce qui part, le reste reste « à livrer »</span></li>
+          <li><svg><use href="#i-check"/></svg><span>« Devis accepté → bon de commande » en un clic</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>« Transformer en bon de livraison »</b> : le BL s'ouvre déjà rempli</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Livraison partielle</b> : vous choisissez ce qui part, le reste reste « à livrer »</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Plusieurs bons de commande</b> du même client dans un seul BL</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Statuts suivis : En cours, Partiellement livrée, Livrée, Accepté, Refusé…</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Statuts suivis : En cours, Partiellement livrée, Livrée, Accepté, Refusé…</span></li>
         </ul>
         <a class="btn btn-solid btn-sm" href="/astuces/#as-partiel" data-astuce="as-partiel" style="justify-self:start">Voir pas à pas <svg><use href="#i-right"/></svg></a>
       </div>
@@ -194,21 +196,21 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       </div>
     </div>
 
-    <div class="feat" style="margin-top:40px">
+    <div id="dc-bon-de-retour" class="feat" style="margin-top:40px">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Bon de retour</span>
+        <span class="eyebrow">Bon de retour</span>
         <h2>Le client rend de la marchandise</h2>
-        <p>Plusieurs articles d'un coup, comme un BL. Le solde du client baisse et la marchandise revient dans le dépôt choisi (« Retour vers »). Numéro proposé R-2026-0001, impression « Bon de retour ».</p>
+        <p>Plusieurs articles d'un coup, comme un BL. Le solde du client baisse et la marchandise revient dans le dépôt choisi (« Retour vers »). Numéro proposé R-2026-0001, impression « Bon de retour ».</p>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_retour" src="/img/dlg_bon_retour.webp" alt="Saisie d'un bon de retour" loading="lazy" width="1704" height="672"></div>
     </div>
 
 
-    <div class="feat flip">
+    <div id="dc-paiements" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Paiements</span>
-        <h2>Chèques, effets, espèces : tout est tracé</h2>
-        <p>« Nouveaux paiements » enregistre en une fois les cinq chèques qu'un client vous remet. Un chèque à échéance reste « En attente » jusqu'à son encaissement.</p>
+        <h2>Chèques, effets, espèces : tout est tracé</h2>
+        <p>« Nouveaux paiements » enregistre en une fois les cinq chèques qu'un client vous remet. Un chèque à échéance reste « En attente » jusqu'à son encaissement.</p>
         <div class="paylist">
           <div class="pay"><b>Espèce</b><span>Encaissé immédiatement</span></div>
           <div class="pay"><b>Virement</b><span>Encaissé immédiatement</span></div>
@@ -218,40 +220,40 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
           <div class="pay"><b>Effet</b><span>Échéance suivie</span></div>
         </div>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span><b>Encaissement</b> : choisissez le chèque en attente dans une liste, tout se remplit seul</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Encaissement</b> : choisissez le chèque en attente dans une liste, tout se remplit seul</span></li>
           <li><svg><use href="#i-check"/></svg><span>Un même chèque ne peut pas être encaissé deux fois</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Impayé</b>, <b>avoir financier</b>, <b>avoir marchandise</b> (avec retour en stock)</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Chèque impayé que le client redonne : <b>« Représenter ce chèque »</b>, il revient à encaisser avec le même numéro et le même montant</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Ou <b>scannez le chèque</b> avec le téléphone : le paiement se remplit tout seul (<a href="/scan/">voir le scan</a>)</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Chèque impayé que le client redonne : <b>« Représenter ce chèque »</b>, il revient à encaisser avec le même numéro et le même montant</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Ou <b>scannez le chèque</b> avec le téléphone : le paiement se remplit tout seul (<a href="/scan/">voir le scan</a>)</span></li>
         </ul>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="dlg_reglements" src="/img/dlg_reglements.webp" alt="Saisie de plusieurs paiements en une fois" loading="lazy" width="1500" height="672"></div>
     </div>
 
-    <div class="feat">
+    <div id="dc-echeancier" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Échéancier</span>
         <h2>Tous les chèques à venir, triés par date</h2>
         <p>Chaque chèque et effet en attente, tous clients confondus, avec le nombre de jours de retard ou restants. Les retards sont en rouge, ceux de la semaine en orange.</p>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span>Filtre « À encaisser », période, recherche par client ou numéro</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>« Encaisser… »</b> directement depuis l'échéancier : encaissé ou revenu impayé, enregistré dans la fiche du client</span></li>
-          <li><svg><use href="#i-check"/></svg><span>« Marquer réglé » pour un impayé réglé autrement (espèces…), accès direct à la fiche du client</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Alerte « N chèque(s) en retard » cliquable sur tous les onglets</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Filtre « À encaisser », période, recherche par client ou numéro</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>« Encaisser… »</b> directement depuis l'échéancier : encaissé ou revenu impayé, enregistré dans la fiche du client</span></li>
+          <li><svg><use href="#i-check"/></svg><span>« Marquer réglé » pour un impayé réglé autrement (espèces…), accès direct à la fiche du client</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Alerte « N chèque(s) en retard » cliquable sur tous les onglets</span></li>
           <li><svg><use href="#i-check"/></svg><span>Import des échéances depuis Excel (.xls, .xlsx), .csv ou .ods</span></li>
         </ul>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="dc_echeancier" src="/img/dc_echeancier.webp" alt="Échéancier des chèques et effets" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-chiffre-d-affaires-statistiques" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Chiffre d'affaires &amp; statistiques</span>
         <h2>Qui achète, qui paie, et en combien de temps</h2>
-        <p>Le CA se ventile par client, ville, commercial, activité (Alimentation, Maison, Bâtiment…) et période. Les statistiques mesurent le vrai délai de paiement : de la livraison à l'encaissement.</p>
+        <p>Le CA se ventile par client, ville, commercial, activité (Alimentation, Maison, Bâtiment…) et période. Les statistiques mesurent le vrai délai de paiement : de la livraison à l'encaissement.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span>Sélection libre de clients, CA cumulé de la sélection</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Note /100</b> pour chaque client : montant encaissé, délai de paiement et impayés, à parts égales</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Note /100</b> pour chaque client : montant encaissé, délai de paiement et impayés, à parts égales</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Meilleur client</b> (la meilleure note) et <b>meilleur commercial</b> de la période</span></li>
           <li><svg><use href="#i-check"/></svg><span>Nombre d'encaissements et d'impayés par client</span></li>
           <li><svg><use href="#i-check"/></svg><span>Impression et export vers Excel, montants en vrais nombres</span></li>
@@ -263,11 +265,11 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       </div>
     </div>
 
-    <div class="feat" style="margin-top:40px">
+    <div id="dc-tarifs" class="feat" style="margin-top:40px">
       <div class="txt rv">
         <span class="eyebrow">Tarifs</span>
         <h2>Prix de base et prix spécial par client</h2>
-        <p>Double-cliquez sur un prix pour le modifier : c'est enregistré tout de suite. Le bon prix apparaît ensuite automatiquement dans les bons de livraison du client.</p>
+        <p>Double-cliquez sur un prix pour le modifier : c'est enregistré tout de suite. Le bon prix apparaît ensuite automatiquement dans les bons de livraison du client.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span>Import et export Excel/CSV, impression de la grille</span></li>
           <li><svg><use href="#i-check"/></svg><span>Les anciennes opérations ne sont jamais modifiées</span></li>
@@ -277,16 +279,16 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       <div class="win rv"><img class="shot zoomable" data-shot="dc_tarifs" src="/img/dc_tarifs.webp" alt="Grille de tarifs par client" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-page-articles" class="feat flip">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Page Articles</span>
+        <span class="eyebrow">Page Articles</span>
         <h2>Tous vos articles au même endroit</h2>
-        <p>Une ligne par article : catégorie, unité, stock total et stock de chaque dépôt, prix de base, nombre de prix spéciaux, seuil, prix de revient, code-barres. La même page existe dans DigiClient et dans DigiStock.</p>
+        <p>Une ligne par article : catégorie, unité, stock total et stock de chaque dépôt, prix de base, nombre de prix spéciaux, seuil, prix de revient, code-barres. La même page existe dans DigiClient et dans DigiStock.</p>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span>Tri par colonne et filtres : catégorie, dépôt, <b>en rupture</b> (rouge), <b>sous le seuil</b> (orange), sans source, archivés</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Un changement s'applique partout</b> : renommer un article le renomme dans les opérations, les tarifs et le stock</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Le stock de chaque dépôt se corrige dans la fiche ; chaque changement devient un ajustement visible dans Mouvements</span></li>
-          <li><svg><use href="#i-check"/></svg><span>« Archiver » le fait disparaître partout sans rien perdre ; « Réactiver » le remet</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Tri par colonne et filtres : catégorie, dépôt, <b>en rupture</b> (rouge), <b>sous le seuil</b> (orange), sans source, archivés</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Un changement s'applique partout</b> : renommer un article le renomme dans les opérations, les tarifs et le stock</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Le stock de chaque dépôt se corrige dans la fiche ; chaque changement devient un ajustement visible dans Mouvements</span></li>
+          <li><svg><use href="#i-check"/></svg><span>« Archiver » le fait disparaître partout sans rien perdre ; « Réactiver » le remet</span></li>
         </ul>
         <a class="btn btn-solid btn-sm" href="/astuces/#as-articles" data-astuce="as-articles" style="justify-self:start">Voir comment <svg><use href="#i-right"/></svg></a>
       </div>
@@ -296,25 +298,25 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       </div>
     </div>
 
-    <div class="feat">
+    <div id="dc-saisie-rapide" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Saisie rapide</span>
         <h2>La page Opérations pour les journées chargées</h2>
-        <p>Plusieurs clients passent payer le même jour ? Saisissez tout à la suite, sans ouvrir chaque fiche. Le tableau montre toutes les opérations de la date choisie et le total payé.</p>
+        <p>Plusieurs clients passent payer le même jour ? Saisissez tout à la suite, sans ouvrir chaque fiche. Le tableau montre toutes les opérations de la date choisie et le total payé.</p>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="dc_operation" src="/img/dc_operation.webp" alt="Onglet Opération : saisie du jour" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-bl-annule-en-attente-et-sans-suite" class="feat flip">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · BL annulé, en attente et sans suite</span>
-        <h2>Le client se désiste ? Rien ne se perd, rien ne se compte en trop.</h2>
-        <p>Fiche client › « Bon de livraison ▾ » › « Annuler ce BL », avec un motif si vous voulez. Les devis et commandes oubliés, eux, ne disparaissent plus : ils sont tous réunis dans une seule fenêtre.</p>
+        <span class="eyebrow">BL annulé, en attente et sans suite</span>
+        <h2>Le client se désiste ? Rien ne se perd, rien ne se compte en trop.</h2>
+        <p>Fiche client › « Bon de livraison ▾ » › « Annuler ce BL », avec un motif si vous voulez. Les devis et commandes oubliés, eux, ne disparaissent plus : ils sont tous réunis dans une seule fenêtre.</p>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span>Le BL <b>garde son numéro</b> : aucun trou dans la suite des BL</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Il ne compte plus : ni dans le solde, ni dans le chiffre d'affaires, ni dans les statistiques</span></li>
-          <li><svg><use href="#i-check"/></svg><span>La marchandise <b>revient dans le stock</b>, sur tous les postes ; « Rétablir ce BL » remet tout comme avant</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>« En attente et sans suite »</b> : devis et commandes pas encore livrés (toutes années, « depuis X jours »), refusés, annulés, et BL annulés</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Le BL <b>garde son numéro</b> : aucun trou dans la suite des BL</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Il ne compte plus : ni dans le solde, ni dans le chiffre d'affaires, ni dans les statistiques</span></li>
+          <li><svg><use href="#i-check"/></svg><span>La marchandise <b>revient dans le stock</b>, sur tous les postes ; « Rétablir ce BL » remet tout comme avant</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>« En attente et sans suite »</b> : devis et commandes pas encore livrés (toutes années, « depuis X jours »), refusés, annulés, et BL annulés</span></li>
           <li><svg><use href="#i-check"/></svg><span>Un devis de décembre ne disparaît plus au 1<sup>er</sup> janvier</span></li>
         </ul>
         <a class="btn btn-solid btn-sm" href="/astuces/#as-annuler-bl" data-astuce="as-annuler-bl" style="justify-self:start">Voir pas à pas <svg><use href="#i-right"/></svg></a>
@@ -322,17 +324,17 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       <div class="win rv"><img class="shot zoomable" data-shot="dlg_en_attente" src="/img/dlg_en_attente.webp" alt="Fenêtre « En attente et sans suite » : devis et commandes en attente depuis X jours" loading="lazy" width="1380" height="744"></div>
     </div>
 
-    <div class="feat">
+    <div id="dc-informations" class="feat">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Informations</span>
+        <span class="eyebrow">Informations</span>
         <h2>Ce que vos chiffres ne vous disent pas tout seuls</h2>
-        <p>Des indicateurs simples, lisibles d'un coup d'œil, qui ne sont pas déjà sur l'accueil. Trois onglets : Clients, Articles et stock, Tendances.</p>
+        <p>Des indicateurs simples, lisibles d'un coup d'œil, qui ne sont pas déjà sur l'accueil. Trois onglets : Clients, Articles et stock, Tendances.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span><b>Clients qui ne commandent plus</b> (à relancer) et <b>clients à risque</b> (impayés ou chèques en retard)</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Concentration</b> : la part de vos plus gros clients dans le chiffre d'affaires</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Concentration</b> : la part de vos plus gros clients dans le chiffre d'affaires</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Articles qui marchent</b>, <b>stock qui dort</b> et l'argent qu'il immobilise, <b>marge par article</b></span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Saisonnalité</b> : votre CA mois par mois comparé à l'an dernier</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Chaque tableau part vers Excel ; l'accès se donne ou non à chaque employé</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Saisonnalité</b> : votre CA mois par mois comparé à l'an dernier</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Chaque tableau part vers Excel ; l'accès se donne ou non à chaque employé</span></li>
         </ul>
         <div class="seg seg-sub" role="group" aria-label="Sous-onglet des Informations">
           <button type="button" data-info-tab="dc_informations" aria-pressed="true">Clients</button>
@@ -343,18 +345,18 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       <div class="win rv"><img class="shot zoomable" id="infoShot" data-shot="dc_informations" src="/img/dc_informations.webp" alt="Onglet Informations : clients qui ne commandent plus, clients à risque, concentration du chiffre d'affaires" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip" id="comptable">
+    <div id="dc-mode-comptable-et-export-du-mois" class="feat flip" id="comptable">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Mode comptable et export du mois</span>
+        <span class="eyebrow">Mode comptable et export du mois</span>
         <h2>Vos chiffres du mois, prêts pour votre comptable</h2>
-        <p>Outils › « Export comptable du mois… » : un fichier Excel au <b>plan comptable marocain</b>, une ligne par écriture. Le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel (Sage ou un autre). Le mode comptable, lui, garantit une suite de factures propre.</p>
+        <p>Outils › « Export comptable du mois… » : un fichier Excel au <b>plan comptable marocain</b>, une ligne par écriture. Le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel (Sage ou un autre). Le mode comptable, lui, garantit une suite de factures propre.</p>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span><b>5 onglets</b> : Récap, Ventes, Encaissements, Achats et fournisseurs, Stock fin de mois</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Chaque BL = une facture : client 3421, ventes 7111 en HT, TVA 4455 ; chèques et effets 3425, banque 5141, caisse 5161, achats 6111, fournisseurs 4411</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Équilibré</b> : chaque onglet vérifie que le débit est égal au crédit</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Numéros de factures <b>donnés par DigiGestion</b>, sans trou ni doublon ; un BL s'annule (il garde son numéro), il ne se supprime plus</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>ICE et IF</b> sur les fiches clients et fournisseurs, imprimés sur la facture ; comptes modifiables si votre comptable en veut d'autres</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Désactivé par défaut : sans comptable, DigiGestion marche exactement comme avant</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>5 onglets</b> : Récap, Ventes, Encaissements, Achats et fournisseurs, Stock fin de mois</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Chaque BL = une facture : client 3421, ventes 7111 en HT, TVA 4455 ; chèques et effets 3425, banque 5141, caisse 5161, achats 6111, fournisseurs 4411</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Équilibré</b> : chaque onglet vérifie que le débit est égal au crédit</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Numéros de factures <b>donnés par DigiGestion</b>, sans trou ni doublon ; un BL s'annule (il garde son numéro), il ne se supprime plus</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>ICE et IF</b> sur les fiches clients et fournisseurs, imprimés sur la facture ; comptes modifiables si votre comptable en veut d'autres</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Désactivé par défaut : sans comptable, DigiGestion marche exactement comme avant</span></li>
         </ul>
         <div class="seg seg-sub" role="group" aria-label="Écran du mode comptable">
           <button type="button" data-compta-shot="doc_export_comptable" aria-pressed="true">Le fichier Excel</button>
@@ -369,18 +371,17 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
   <section class="sec">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Documents</span>
         <h2>Des documents qui ont de l'allure</h2>
-        <p class="lead">Bon de livraison, facture, devis, bon de commande et bon de retour : bandeau de couleur, votre logo, cadre client, totaux HT / TVA / TTC au centime près, montant en toutes lettres, cases de signature, pied de page avec RC, IF, ICE. Aperçu avec zoom, PDF ou impression.</p>
+        <p class="lead">Bon de livraison, facture, devis, bon de commande et bon de retour : bandeau de couleur, votre logo, cadre client, totaux HT / TVA / TTC au centime près, montant en toutes lettres, cases de signature, pied de page avec RC, IF, ICE. Aperçu avec zoom, PDF ou impression.</p>
         <ul class="chips">
-          <li><svg><use href="#i-eye-off"/></svg><b>Masquer avant d'imprimer</b> : prix et montants, TVA, logo, nom de l'entreprise, pied de page</li>
-          <li><svg><use href="#i-search"/></svg><b>Zoom</b> dans l'aperçu : Ctrl + molette, page entière ou largeur</li>
-          <li><svg><use href="#i-box"/></svg>Chaque ligne affiche son unité, <b>« m »</b> ou <b>« u. »</b></li>
+          <li><svg><use href="#i-eye-off"/></svg><b>Masquer avant d'imprimer</b> : prix et montants, TVA, logo, nom de l'entreprise, pied de page</li>
+          <li><svg><use href="#i-search"/></svg><b>Zoom</b> dans l'aperçu : Ctrl + molette, page entière ou largeur</li>
+          <li><svg><use href="#i-box"/></svg>Chaque ligne affiche son unité, <b>« m »</b> ou <b>« u. »</b></li>
         </ul>
       </div>
       <div class="docs">
         <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_bl.webp" alt="Bon de livraison imprimé" loading="lazy" width="910" height="1123"></div><figcaption><b>Bon de livraison</b> · métrage, pièces, net à payer</figcaption></figure>
-        <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_facture.webp" alt="Facture imprimée avec TVA et montant en lettres" loading="lazy" width="910" height="1022"></div><figcaption><b>Facture</b> · HT, TVA, TTC et « Quatorze mille dix dirhams »</figcaption></figure>
+        <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_facture.webp" alt="Facture imprimée avec TVA et montant en lettres" loading="lazy" width="910" height="1022"></div><figcaption><b>Facture</b> · HT, TVA, TTC et « Quatorze mille dix dirhams »</figcaption></figure>
         <figure class="rv"><div class="paper"><img class="zoomable" src="/img/doc_bc.webp" alt="Bon de commande imprimé" loading="lazy" width="910" height="1036"></div><figcaption><b>Bon de commande</b> · livraison prévue, signatures</figcaption></figure>
       </div>
     </div>
@@ -389,24 +390,23 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
   <section class="sec" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Outils inclus</span>
         <h2>Les petits outils qui évitent les grosses erreurs</h2>
       </div>
       <div class="grid-tools">
-        <div class="tool tool-new rv"><h4><svg><use href="#i-lock"/></svg>Clôture de période</h4><p>Verrouille les mois terminés : plus de vieux BL modifié par erreur. Chaque mois se rouvre seul, quand vous voulez.</p><span class="path">Outils › Clôture de période</span></div>
+        <div class="tool tool-new rv"><h4><svg><use href="#i-lock"/></svg>Clôture de période</h4><p>Verrouille les mois terminés : plus de vieux BL modifié par erreur. Chaque mois se rouvre seul, quand vous voulez.</p><span class="path">Outils › Clôture de période</span></div>
         <div class="tool tool-new rv"><h4><svg><use href="#i-excel"/></svg>Tout vers Excel</h4><p>Le tableau affiché, avec ses filtres et son tri, en vrai fichier Excel. Montants en nombres, dates en dates.</p><span class="path">Fichier › Exporter le tableau (Ctrl+E)</span></div>
         <div class="tool tool-new rv"><h4><svg><use href="#i-import"/></svg>Modèles d'import</h4><p>Un fichier Excel avec les bonnes colonnes, des exemples et un mode d'emploi, dans chaque écran d'import.</p><span class="path">Écran d'import › Télécharger un modèle…</span></div>
         <div class="tool tool-new rv"><h4><svg><use href="#i-mobile"/></svg>Scan par téléphone</h4><p>Chèques, effets et BL lus tout seuls. Vous vérifiez, vous validez.</p><span class="path">Outils › Scan par téléphone…</span></div>
         <div class="tool rv"><h4><svg><use href="#i-history"/></svg>Journal des modifications</h4><p>Qui a créé, modifié ou supprimé quoi, et quand. Le contenu d'une opération supprimée reste lisible.</p><span class="path">Outils › Journal des modifications</span></div>
         <div class="tool rv"><h4><svg><use href="#i-search"/></svg>Contrôle des données</h4><p>Repère les dates illisibles, les impayés sans chèque correspondant, les livraisons sans activité.</p><span class="path">Outils › Contrôle des données</span></div>
-        <div class="tool rv"><h4><svg><use href="#i-tag"/></svg>Renommer / fusionner un article</h4><p>Corrige un nom partout (opérations, BL, tarifs, stock). Deux doublons ? Ils sont fusionnés, stock additionné.</p><span class="path">Outils › Renommer / fusionner</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-tag"/></svg>Renommer / fusionner un article</h4><p>Corrige un nom partout (opérations, BL, tarifs, stock). Deux doublons ? Ils sont fusionnés, stock additionné.</p><span class="path">Outils › Renommer / fusionner</span></div>
         <div class="tool rv"><h4><svg><use href="#i-import"/></svg>Imports Excel</h4><p>Clients (avec solde et instance de départ), échéances, correspondance article/activité, tarifs, stock initial.</p><span class="path">Fichier › Importer…</span></div>
         <div class="tool rv"><h4><svg><use href="#i-file"/></svg>Export complet</h4><p>Toutes vos données (clients, opérations, échéancier, tarifs) dans un seul fichier Excel lisible sans le logiciel.</p><span class="path">Fichier › Exporter toutes les données</span></div>
         <div class="tool rv"><h4><svg><use href="#i-list"/></svg>Classement par activité</h4><p>Rattache en lot les anciennes livraisons à une activité pour un chiffre d'affaires bien ventilé.</p><span class="path">Outils › Classer les opérations</span></div>
         <div class="tool rv"><h4><svg><use href="#i-box"/></svg>Toutes les unités</h4><p>Pièce, set, kilo, litre, mètre, carton… Chaque article a son unité, jusque sur les documents imprimés.</p><span class="path">Articles › Modifier…</span></div>
         <div class="tool rv"><h4><svg><use href="#i-users"/></svg>Commerciaux &amp; villes</h4><p>Rattachez chaque client à un commercial et filtrez le CA, les soldes et les statistiques par commercial.</p><span class="path">Paramètres › Listes</span></div>
         <div class="tool rv"><h4><svg><use href="#i-plus"/></svg>Nouvel article partout</h4><p>Un article créé dans DigiClient est aussi créé dans DigiStock, directement dans les dépôts choisis.</p><span class="path">Paramètres › Listes › Articles › Ajouter…</span></div>
-        <div class="tool rv"><h4><svg><use href="#i-cal"/></svg>Année de travail</h4><p>Choisissez l'année en bas du menu : chaque page n'affiche qu'elle. Le solde du 31/12 est reporté tout seul.</p><span class="path">Menu de gauche › Année de travail</span></div>
+        <div class="tool rv"><h4><svg><use href="#i-cal"/></svg>Année de travail</h4><p>Choisissez l'année en bas du menu : chaque page n'affiche qu'elle. Le solde du 31/12 est reporté tout seul.</p><span class="path">Menu de gauche › Année de travail</span></div>
         <div class="tool rv"><h4><svg><use href="#i-truck"/></svg>Types de livraison</h4><p>Camion, Maroc Express, CTM, Retrait sur place… votre propre liste, proposée dans chaque BL.</p><span class="path">Paramètres › Listes › Types de livraison</span></div>
         <div class="tool rv"><h4><svg><use href="#i-bolt"/></svg>Recalcul des soldes</h4><p>Recalcule en une fois les soldes et instances de tous les clients, après un import par exemple.</p><span class="path">Outils › Recalculer tous les soldes</span></div>
       </div>
@@ -425,7 +425,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
     </div>
     <div><h5>Le logiciel</h5><a href="/digiclient/">DigiClient</a><a href="/digistock/">DigiStock</a><a href="/scan/">Scan par téléphone</a><a href="/multiposte/">Réseau &amp; sécurité</a><a href="/captures/">Captures</a></div>
     <div><h5>Essayer</h5><a href="/simulateurs/">Simulateurs</a><a href="/astuces/">Astuces</a><a href="/guide/">Guide des imports</a><a href="/tarifs/">Licences</a><a class="dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener">Télécharger pour Windows</a></div>
-    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;word-break:break-all">digiclientstock@gmail.com</span><a href="/contact/">Écrire un message</a></div>
+    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;font-size:13.5px;letter-spacing:-.01em">digiclientstock@gmail.com</span><a href="/contact/">Écrire un message</a></div>
     <div class="legal"><span>© <span id="yr">2026</span> DigiGestion — DigiClient &amp; DigiStock. Tous droits réservés.</span><span><a href="/digiclient/" hreflang="fr" lang="fr" data-lang-lien="fr">Français</a> · <a href="/en/digiclient/" hreflang="en" lang="en" data-lang-lien="en">English</a> · <a href="/darija/digiclient/" hreflang="ar-MA" lang="ary" data-lang-lien="ary">الدارجة</a></span><span>Captures réalisées avec des données de démonstration fictives.</span></div>
   </div>
 </footer>
@@ -441,7 +441,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
 </div>
 <div class="toast" id="toast" role="status"></div>
 <!-- =============================== ASSISTANT =============================== -->
-<button class="ai-fab" id="aiFab" type="button" aria-label="Une question sur DigiGestion ?" aria-controls="aiPanel" aria-expanded="false"><span class="ai-dot"></span><svg><use href="#i-bolt"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
+<button class="ai-fab" id="aiFab" type="button" aria-label="Une question sur DigiGestion ?" aria-controls="aiPanel" aria-expanded="false"><svg><use href="#i-bubble"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
 <section class="ai-panel" id="aiPanel" role="dialog" aria-label="Assistant DigiGestion" hidden>
   <header class="ai-head">
     <span class="mark" aria-hidden="true">D</span>

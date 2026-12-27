@@ -10,3 +10,4 @@
 - Chemins absolus (`/img/…`, `/video/…`, `/langue/…`).
 - Écrire « DigiGestion », jamais « Digi » seul (sauf les vrais chemins de fichiers). L'application téléphone s'appelle « DigiGestion » (ancien nom : Digi Scan).
 - `version.json` et `telechargement/` servent aux mises à jour des clients : n'y toucher que pour publier une version.
+- Design (revu le 27/12/2026) : pas d'étiquette au-dessus des titres, pas de rangées de petites cartes identiques, pas de texte en dégradé. Les captures doivent rester lisibles sur téléphone (classe `glisse`, posée par le script). Accueil, `#nouveautes` : quatre nouveautés en grand au plus, les autres dans le `<details class="plus">`.

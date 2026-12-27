@@ -1,15 +1,15 @@
-<!doctype html><!-- Fabriqué par outils/generer_site.py, ne pas modifier. cd8834720ffb -->
+<!doctype html><!-- Fabriqué par outils/generer_site.py, ne pas modifier. 6f1c5b7a25a5 -->
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gestion de stock par dépôt et inventaire : DigiStock</title>
 <script>
-window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71e77";
+window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=b16421a2";
 (function(){var q,l;try{q=(location.search.match(/[?&]lang=(fr|en|ary)\b/)||[])[1];if(q)localStorage.setItem("digi-langue",q);l=localStorage.getItem("digi-langue");}catch(e){}l=q||l;var p={en:"/en/",ary:"/darija/"}[l]||"/";if(p!=="/"){location.replace(p+"digistock/"+location.hash);return;}if(q)history.replaceState(null,"",location.pathname+location.hash);try{var t=localStorage.getItem("digi-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%231fb5b8%22/%3E%3Cstop offset=%221%22 stop-color=%22%2300708f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2238%22 fill=%22white%22 text-anchor=%22middle%22%3ED%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="/img/icone-180.png">
 <link rel="preload" href="/polices/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/polices/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/site.css?v=43910340">
+<link rel="stylesheet" href="/site.css?v=43cb5bbe">
 <meta name="theme-color" content="#06232c">
 <meta name="description" content="Le stock de chaque dépôt à jour après chaque livraison : mouvements, transferts, inventaire valorisé, seuils, codes-barres, achats et fournisseurs.">
 <link rel="canonical" href="https://digiclientstock.com/digistock/">
@@ -31,7 +31,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DigiGestion", "item": "https://digiclientstock.com/"}, {"@type": "ListItem", "position": 2, "name": "DigiStock", "item": "https://digiclientstock.com/digistock/"}]}]}
 </script>
-<script defer src="/js/site.js?v=10fc9a11"></script>
+<script defer src="/js/site.js?v=8a2b6c84"></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/telechargement/*","/modeles/*","/video/*","/img/*"]}}]},"eagerness":"moderate"}]}</script>
 </head><body data-page="digistock">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -45,6 +45,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
     <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
     <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
     <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4a1 1 0 011-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+    <symbol id="i-bubble" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1121 11.5z"/><path d="M9.6 9.2a2.5 2.5 0 114 2c-.8.6-1.4 1-1.4 1.9M12.2 15.9v.01"/></symbol>
     <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
     <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
     <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></symbol>
@@ -118,35 +119,36 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
     <h1>Votre stock, dépôt par dépôt, à l'unité près.</h1>
     <p class="lead">Neuf pages (Stock, Articles, Mouvements, Transferts, Historique article, Réapprovisionnement, Inventaire, Comptage, Fournisseurs) pour savoir ce que vous avez, où il se trouve, et combien il vaut.</p>
   </div>
+  <nav class="saut" aria-label="Sur cette page"><div class="wrap"><a href="#ds-stock">Stock</a><a href="#ds-mouvements">Mouvements</a><a href="#ds-reapprovisionnement">Réapprovisionnement</a><a href="#ds-inventaire-valorise">Inventaire valorisé</a><a href="#ds-fournisseurs">Fournisseurs</a><a href="#ds-transferts">Transferts</a><a href="#ds-historique-article">Historique article</a><a href="#ds-codes-barres">Codes-barres</a><a href="#ds-comptage-pertes">Comptage &amp; pertes</a></div></nav>
   <div class="wrap">
-    <div class="feat">
+    <div id="ds-stock" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Stock</span>
         <h2>Quantité actuelle de chaque article, dans chaque dépôt</h2>
-        <p>Magasin, dépôt, entrepôt : choisissez-en un ou voyez-les tous. Chaque article a son unité (pièce, set, kilo, litre, mètre, carton…), son seuil et sa quantité défectueuse, à part.</p>
+        <p>Magasin, dépôt, entrepôt : choisissez-en un ou voyez-les tous. Chaque article a son unité (pièce, set, kilo, litre, mètre, carton…), son seuil et sa quantité défectueuse, à part.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span>Recherche instantanée, ou <b>scannez le code-barres</b></span></li>
           <li><svg><use href="#i-check"/></svg><span>Les quantités sous le seuil ressortent en rouge</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Import du stock initial depuis Excel ou CSV : la bonne feuille est trouvée seule</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Import du stock initial depuis Excel ou CSV : la bonne feuille est trouvée seule</span></li>
           <li><svg><use href="#i-check"/></svg><span>Le même stock sur tous les postes et tous les comptes, vérifié chaque minute</span></li>
         </ul>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_stock" src="/img/ds_stock.webp" alt="Stock par article et par dépôt" loading="lazy" width="1800" height="1075"></div>
     </div>
-    <div class="feat flip">
+    <div id="ds-mouvements" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Mouvements</span>
-        <h2>Entrées, sorties, casse : chaque mètre a une trace</h2>
+        <h2>Entrées, sorties, casse : chaque mètre a une trace</h2>
         <p>Filtrez par type (entrées, sorties, casse, ajustements), article, dépôt et période, avec le total des entrées et des sorties. La date se tape au clavier ou se choisit dans le calendrier. Les sorties liées à une livraison DigiClient apparaissent avec le client et le N° BL, et se corrigent depuis la livraison.</p>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span>Type <b>Casse/Perte</b> avec motif obligatoire : Cassé, Abîmé, Périmé, Volé, Autre</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Suppression d'un mouvement manuel : son effet sur le stock est annulé</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Type <b>Casse/Perte</b> avec motif obligatoire : Cassé, Abîmé, Périmé, Volé, Autre</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Suppression d'un mouvement manuel : son effet sur le stock est annulé</span></li>
           <li><svg><use href="#i-check"/></svg><span>Un mouvement n'est jamais appliqué deux fois, même reçu deux fois par le réseau</span></li>
         </ul>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_mouvements" src="/img/ds_mouvements.webp" alt="Historique des mouvements de stock" loading="lazy" width="1800" height="1075"></div>
     </div>
-    <div class="feat">
+    <div id="ds-reapprovisionnement" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Réapprovisionnement</span>
         <h2>La liste de commande se fait toute seule</h2>
@@ -154,29 +156,29 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_reappro" src="/img/ds_reappro.webp" alt="Articles à réapprovisionner" loading="lazy" width="1800" height="1075"></div>
     </div>
-    <div class="feat flip">
+    <div id="ds-inventaire-valorise" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Inventaire valorisé</span>
         <h2>La valeur de votre stock, pour vous et votre comptable</h2>
         <p>Quantité × prix de revient, dépôt par dépôt ou tous dépôts confondus. Double-cliquez sur un prix de revient pour le corriger.</p>
         <ul class="checks">
-          <li><svg><use href="#i-check"/></svg><span><b>Inventaire à une date</b> : la quantité de chaque article telle qu'elle était à la fin de ce jour (aujourd'hui par défaut)</span></li>
-          <li><svg><use href="#i-check"/></svg><span>En bas, le <b>total par unité</b> : « 1 234,50 m · 56 pièces », aussi à l'impression et dans Excel</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Inventaire à une date</b> : la quantité de chaque article telle qu'elle était à la fin de ce jour (aujourd'hui par défaut)</span></li>
+          <li><svg><use href="#i-check"/></svg><span>En bas, le <b>total par unité</b> : « 1 234,50 m · 56 pièces », aussi à l'impression et dans Excel</span></li>
           <li><svg><use href="#i-check"/></svg><span>Un article sans prix de revient est signalé, jamais valorisé à zéro par erreur</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Aperçu avec zoom, impression et PDF ; les articles à 0 ne sont ni imprimés ni exportés</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Aperçu avec zoom, impression et PDF ; les articles à 0 ne sont ni imprimés ni exportés</span></li>
         </ul>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_inventaire" src="/img/ds_inventaire.webp" alt="Inventaire valorisé" loading="lazy" width="1800" height="1075"></div>
     </div>
-    <div class="feat">
+    <div id="ds-fournisseurs" class="feat">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Fournisseurs</span>
+        <span class="eyebrow">Fournisseurs</span>
         <h2>Tout le suivi côté achat</h2>
-        <p>Pour la période choisie : ce que vous avez acheté à chaque fournisseur, ce que vous avez réglé, ce que vous lui devez encore et les chèques pas encore débités.</p>
+        <p>Pour la période choisie : ce que vous avez acheté à chaque fournisseur, ce que vous avez réglé, ce que vous lui devez encore et les chèques pas encore débités.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span><b>Facture de plusieurs articles</b> en une fois, dernier prix d'achat proposé, règlement du jour possible</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Règlements</b> en espèces, chèque, effet ou virement ; « Marquer débité » quand le chèque passe</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Fiche fournisseur</b> : ce que vous devez en une ligne, relevé de compte, puis prix moyen et dernier prix par article</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Règlements</b> en espèces, chèque, effet ou virement ; « Marquer débité » quand le chèque passe</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Fiche fournisseur</b> : ce que vous devez en une ligne, relevé de compte, puis prix moyen et dernier prix par article</span></li>
           <li><svg><use href="#i-check"/></svg><span><b>Chiffre d'affaires</b> par fournisseur et par mois, avec la part de chacun</span></li>
           <li><svg><use href="#i-check"/></svg><span>Solde de départ (ce que vous lui deviez avant DigiGestion)</span></li>
         </ul>
@@ -187,31 +189,31 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
       </div>
     </div>
 
-    <div class="feat flip" style="margin-top:40px">
+    <div id="ds-transferts" class="feat flip" style="margin-top:40px">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Transferts</span>
+        <span class="eyebrow">Transferts</span>
         <h2>D'un dépôt à l'autre en une saisie</h2>
         <p>Sortie du dépôt de départ et entrée dans celui d'arrivée en même temps, avec un numéro T-… Supprimer le transfert remet tout comme avant.</p>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_transferts" src="/img/ds_transferts.webp" alt="Transferts entre dépôts" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat">
+    <div id="ds-historique-article" class="feat">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Historique article</span>
+        <span class="eyebrow">Historique article</span>
         <h2>La vie d'un article, du premier achat à la dernière vente</h2>
-        <p>Stock au début, entrées, sorties, différence, stock à la fin, et le détail ligne par ligne : achats, livraisons, retours, transferts, casse, comptages.</p>
+        <p>Stock au début, entrées, sorties, différence, stock à la fin, et le détail ligne par ligne : achats, livraisons, retours, transferts, casse, comptages.</p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span><b>Prix moyen d'achat</b> pondéré par les quantités, premier, dernier, plus bas, plus haut</span></li>
-          <li><svg><use href="#i-check"/></svg><span>« Utiliser comme prix de revient » en un clic</span></li>
+          <li><svg><use href="#i-check"/></svg><span>« Utiliser comme prix de revient » en un clic</span></li>
         </ul>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_historique" src="/img/ds_historique.webp" alt="Historique d'un article et prix moyen d'achat" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="ds-codes-barres" class="feat flip">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Codes-barres</span>
+        <span class="eyebrow">Codes-barres</span>
         <h2>Douchette et étiquettes</h2>
         <p>Scannez le code du fournisseur (EAN-13, EAN-8, UPC…) ou créez le vôtre en un clic. La douchette marche dans le BL, le bon de retour, le devis, les mouvements, les achats, les transferts et la recherche.</p>
         <ul class="checks">
@@ -224,11 +226,11 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
         <div class="paper"><img class="zoomable" src="/img/doc_etiquettes.webp" alt="Planche d'étiquettes code-barres" loading="lazy" width="910" height="528"></div>
       </div>
     </div>
-    <div class="feat flip">
+    <div id="ds-comptage-pertes" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Comptage &amp; pertes</span>
         <h2>Le stock réel face au stock théorique</h2>
-        <p>Saisissez la quantité comptée : l'écart est calculé et l'ajustement enregistré. Le <b>Bilan des pertes</b> liste toutes les casses d'une période avec leur valeur au prix de revient, pour justifier l'écart au comptable.</p>
+        <p>Saisissez la quantité comptée : l'écart est calculé et l'ajustement enregistré. Le <b>Bilan des pertes</b> liste toutes les casses d'une période avec leur valeur au prix de revient, pour justifier l'écart au comptable.</p>
       </div>
       <div class="shot-stack rv">
         <div class="win"><img class="shot zoomable" data-shot="ds_comptage" src="/img/ds_comptage.webp" alt="Comptage physique" loading="lazy" width="1800" height="1075"></div>
@@ -257,7 +259,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
     </div>
     <div><h5>Le logiciel</h5><a href="/digiclient/">DigiClient</a><a href="/digistock/">DigiStock</a><a href="/scan/">Scan par téléphone</a><a href="/multiposte/">Réseau &amp; sécurité</a><a href="/captures/">Captures</a></div>
     <div><h5>Essayer</h5><a href="/simulateurs/">Simulateurs</a><a href="/astuces/">Astuces</a><a href="/guide/">Guide des imports</a><a href="/tarifs/">Licences</a><a class="dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener">Télécharger pour Windows</a></div>
-    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;word-break:break-all">digiclientstock@gmail.com</span><a href="/contact/">Écrire un message</a></div>
+    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;font-size:13.5px;letter-spacing:-.01em">digiclientstock@gmail.com</span><a href="/contact/">Écrire un message</a></div>
     <div class="legal"><span>© <span id="yr">2026</span> DigiGestion — DigiClient &amp; DigiStock. Tous droits réservés.</span><span><a href="/digistock/" hreflang="fr" lang="fr" data-lang-lien="fr">Français</a> · <a href="/en/digistock/" hreflang="en" lang="en" data-lang-lien="en">English</a> · <a href="/darija/digistock/" hreflang="ar-MA" lang="ary" data-lang-lien="ary">الدارجة</a></span><span>Captures réalisées avec des données de démonstration fictives.</span></div>
   </div>
 </footer>
@@ -273,7 +275,7 @@ window.DIGI_LANG="fr";window.DIGI_BASE="/";window.DIGI_AIDE="/js/aide.js?v=2be71
 </div>
 <div class="toast" id="toast" role="status"></div>
 <!-- =============================== ASSISTANT =============================== -->
-<button class="ai-fab" id="aiFab" type="button" aria-label="Une question sur DigiGestion ?" aria-controls="aiPanel" aria-expanded="false"><span class="ai-dot"></span><svg><use href="#i-bolt"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
+<button class="ai-fab" id="aiFab" type="button" aria-label="Une question sur DigiGestion ?" aria-controls="aiPanel" aria-expanded="false"><svg><use href="#i-bubble"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
 <section class="ai-panel" id="aiPanel" role="dialog" aria-label="Assistant DigiGestion" hidden>
   <header class="ai-head">
     <span class="mark" aria-hidden="true">D</span>

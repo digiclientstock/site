@@ -122,6 +122,14 @@ def traduire(corps, dico, absents):
     return "".join(t.sortie)
 
 
+def insecables(corps):
+    """Typographie française : « », ?, !, : et ; ne se retrouvent jamais seuls au début d'une ligne."""
+    morceaux = re.split(r"(<(?:script|style|option|textarea|code)\b.*?</(?:script|style|option|textarea|code)>|<!--.*?-->|<[^>]+>)", corps, flags=re.S)
+    for i in range(0, len(morceaux), 2):
+        morceaux[i] = re.sub(r"« ", "«\u00a0", re.sub(r" (?=[»?!:;])", "\u00a0", morceaux[i]))
+    return "".join(morceaux)
+
+
 # ------------------------------------------------------------------ lecture de la source
 def entre(texte, debut, fin):
     i = texte.index(debut) + len(debut)
@@ -159,7 +167,8 @@ def reponses(astuces, langue, dico):
             corps += "<ol>%s</ol>" % "".join("<li>%s</li>" % e(s, quote=False) for s in etapes)
         groupes.setdefault(cat, []).append(
             '<details id="%s"><summary>%s</summary><div class="a">%s</div></details>' % (x["id"], e(titre, quote=False), corps + fin))
-    return "\n".join('<div class="qr"><h3>%s</h3>\n<div class="faq">\n%s\n</div></div>' % (e(c, quote=False), "\n".join(l)) for c, l in groupes.items())
+    return "\n".join('<details class="qr"%s><summary><h3>%s</h3><span>%d</span></summary>\n<div class="faq">\n%s\n</div></details>'
+                     % ("" if i else " open", e(c, quote=False), len(l), "\n".join(l)) for i, (c, l) in enumerate(groupes.items()))
 
 
 # ------------------------------------------------------------------ écriture
@@ -291,6 +300,8 @@ def main():
             if langue != "fr":
                 texte = traduire(texte, dicos[langue], absents[langue])
             texte = texte.replace("<!--TOUTES_LES_REPONSES-->", reponses(astuces, langue, dicos[langue]))
+            if langue == "fr":
+                texte = insecables(texte)
             # Liens entre les pages
             texte = re.sub(r'href="#\w+" data-astuce="([\w-]+)"', lambda m: 'href="%s#%s" data-astuce="%s"' % (adresse(langue, "astuces"), m[1], m[1]), texte)
             texte = re.sub(r'href="#(%s)"' % "|".join(PAGES), lambda m: 'href="%s"' % adresse(langue, m[1]), texte)

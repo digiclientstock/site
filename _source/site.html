@@ -85,7 +85,7 @@ button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--aqua);outline-offset:2px;border-radius:6px}
 .wrap{max-width:var(--max);margin:0 auto;padding-inline:clamp(16px,4vw,32px)}
 .mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
-.eyebrow{font:600 12.5px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.eyebrow{font:600 16px/1.3 var(--f-body);color:var(--teal)}
 .lead{font-size:clamp(17px,1.5vw,19.5px);color:var(--ink-2);max-width:62ch}
 .sec{padding-block:clamp(56px,8vw,104px)}
 .sec-head{display:grid;gap:14px;margin-bottom:clamp(28px,4vw,48px);max-width:760px}
@@ -94,8 +94,8 @@ button{font:inherit;color:inherit}
 /* ---------- Boutons ---------- */
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:16px;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;text-decoration:none!important;white-space:nowrap}
 .btn svg{width:20px;height:20px;flex:none}
-.btn-primary{background:linear-gradient(135deg,var(--aqua),#0a8aa3);color:#04161c;box-shadow:0 10px 30px -10px rgba(31,181,184,.75)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px rgba(31,181,184,.9)}
+.btn-primary{background:#2cc0c2;color:#04161c}
+.btn-primary:hover{background:#5cd6d7}
 .btn-ghost{background:transparent;color:inherit;border-color:currentColor}
 .btn-ghost:hover{transform:translateY(-2px);background:rgba(127,200,205,.12)}
 .btn-solid{background:var(--teal-strong);color:var(--paper)}
@@ -136,11 +136,8 @@ button{font:inherit;color:inherit}
 .hero canvas.zellige{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.55}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:center;padding-block:clamp(48px,4.6vw,88px) clamp(56px,7vw,110px)}
 .hero h1{font-size:clamp(38px,3.7vw,62px);font-weight:800;letter-spacing:-.035em}
-.hero h1 .hl{background:linear-gradient(100deg,#7fe3e4,var(--aqua) 40%,#f3c06b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .hl{color:#7fe3e4}
 .hero .lead{color:var(--on-hero-2);margin-top:20px}
-.hero .eyebrow{color:#7fe3e4;display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid rgba(127,227,228,.28);border-radius:999px;background:rgba(127,227,228,.06);margin-bottom:18px;letter-spacing:.04em;font-size:12px;line-height:1.3}
-.hero .eyebrow i{width:8px;height:8px;border-radius:50%;background:#5fe3a0;box-shadow:0 0 0 0 rgba(95,227,160,.7);animation:ping 2s infinite}
-@keyframes ping{70%{box-shadow:0 0 0 9px rgba(95,227,160,0)}100%{box-shadow:0 0 0 0 rgba(95,227,160,0)}}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .hero .ctas .btn-ghost{color:var(--on-hero);border-color:rgba(232,244,245,.35)}
 .hero-meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;color:var(--on-hero-2);font-size:14px}
@@ -162,19 +159,16 @@ button{font:inherit;color:inherit}
 
 .hero-stage{position:relative;perspective:1600px}
 .hero-stage .win{transform:rotateY(-9deg) rotateX(4deg) rotateZ(.5deg);transform-style:preserve-3d;transition:transform .25s ease-out;will-change:transform}
-.float{position:absolute;z-index:3;display:flex;gap:11px;align-items:center;background:rgba(9,40,49,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(127,227,228,.22);border-radius:14px;padding:11px 14px;color:var(--on-hero);font-size:13px;box-shadow:0 18px 40px -16px rgba(0,0,0,.7);animation:bob 6s ease-in-out infinite}
+.float{position:absolute;z-index:3;display:flex;gap:11px;align-items:center;background:rgba(9,40,49,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(127,227,228,.22);border-radius:14px;padding:11px 14px;color:var(--on-hero);font-size:13px;box-shadow:0 18px 40px -16px rgba(0,0,0,.7)}
 .float b{display:block;font:700 15px/1.2 var(--f-mono)}
 .float small{color:var(--on-hero-2);font-size:12px}
 .float .dot{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
 .float .dot svg{width:18px;height:18px}
-.f1{left:-26px;bottom:16%;animation-delay:-1s}
-.f2{right:-14px;top:-18px;animation-delay:-3s}
-.f3{right:8%;bottom:-24px;animation-delay:-4.5s}
-@keyframes bob{50%{transform:translateY(-8px)}}
+.f1{left:-26px;bottom:16%}
 @media (max-width:900px){
   .hero .wrap{grid-template-columns:1fr}
   .hero-stage .win{transform:none}
-  .f1{left:6px}.f2{right:6px}
+  .f1{left:6px}
 }
 
 /* Vidéo de présentation dans le héros : téléphone posé devant la fenêtre */
@@ -190,7 +184,7 @@ button{font:inherit;color:inherit}
 .hv.son:hover .hv-pill{opacity:1}
 .hv .t2{display:none}.hv.son .t1{display:none}.hv.son .t2{display:inline}
 .hv-bar{position:absolute;left:0;bottom:0;height:4px;width:0;background:linear-gradient(90deg,#7fe3e4,#f3c06b);pointer-events:none}
-.hero-stage.has-vid .f1{left:-20px;bottom:0}.hero-stage.has-vid .f2{right:auto;left:3%;top:-6px}.hero-stage.has-vid .f3{display:none}
+.hero-stage.has-vid .f1{left:-20px;bottom:0}
 @media (max-width:900px){
   .hero-stage.has-vid{padding:0;display:grid;justify-items:center}
   .hero-stage.has-vid .win,.hero-stage.has-vid .float{display:none}
@@ -198,34 +192,12 @@ button{font:inherit;color:inherit}
   .hero .wrap{gap:0}
   .hero .wrap>div:first-child{display:contents}
   .hero .wrap>div:first-child>*{order:2}
-  .hero .wrap>div:first-child>.eyebrow,.hero .wrap>div:first-child>h1{order:0}
+  .hero .wrap>div:first-child>h1{order:0}
   .hero .wrap>div:first-child>.ctas{order:0;margin-top:20px}
-  .hero .wrap>div:first-child>.eyebrow{justify-self:start;margin-bottom:14px;letter-spacing:.05em;font-size:11.5px;line-height:1.3}
   .hero-stage.has-vid{order:1;margin:26px 0 8px}
 }
 @media (min-width:901px){.hero-stage.has-vid{align-self:start;margin-top:56px}}
 @media (max-width:520px){.float{display:none}}
-
-/* ---------- Bande chiffres ---------- */
-.stats{border-block:1px solid var(--line);background:var(--card)}
-.stats .wrap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
-.stat{padding:26px 18px;border-left:1px solid var(--line);display:grid;gap:4px}
-.stat:first-child{border-left:0}
-.stat b{font:800 clamp(28px,3vw,38px)/1 var(--f-display);color:var(--teal-strong);letter-spacing:-.02em}
-.stat > span{color:var(--ink-2);font-size:14px;line-height:1.35}
-@media (max-width:900px){.stats .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}.stat:nth-child(4){border-left:0}.stat{border-top:1px solid var(--line)}.stat:nth-child(-n+3){border-top:0}}
-@media (max-width:520px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(odd){border-left:0}.stat:nth-child(4){border-left:1px solid var(--line)}.stat:nth-child(3){border-top:1px solid var(--line)}}
-
-/* ---------- Problèmes / solutions ---------- */
-.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.pain{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:grid;gap:14px;align-content:start;transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
-.pain:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--aqua) 55%,var(--line))}
-.pain .q{font:600 14px/1.4 var(--f-body);color:var(--danger);display:flex;gap:8px;align-items:flex-start}
-.pain .q svg{width:18px;height:18px;flex:none;margin-top:1px}
-.pain h3{font-size:22px;font-weight:700}
-.pain p{color:var(--ink-2)}
-.pain .tag{justify-self:start;font:600 12.5px/1 var(--f-body);padding:7px 10px;border-radius:8px;background:color-mix(in srgb,var(--aqua) 14%,transparent);color:var(--teal-strong)}
-@media (max-width:900px){.pains{grid-template-columns:1fr}}
 
 /* ---------- Visite guidée ---------- */
 .tour{display:grid;grid-template-columns:260px minmax(0,1fr);gap:26px;align-items:start}
@@ -275,9 +247,6 @@ button{font:inherit;color:inherit}
 .module .btn{justify-self:start;color:var(--on-hero);border-color:rgba(232,244,245,.4)}
 .link-pair{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .liaison{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;border:1.5px dashed color-mix(in srgb,var(--teal) 45%,var(--line));border-radius:16px;padding:18px 22px;background:var(--card)}
-.liaison .flow{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--teal-strong);flex-wrap:wrap}
-.liaison .flow i{display:inline-block;width:60px;height:2px;background:repeating-linear-gradient(90deg,var(--aqua) 0 8px,transparent 8px 14px);background-size:28px 2px;animation:dash 1s linear infinite}
-@keyframes dash{to{background-position:28px 0}}
 @media (max-width:900px){.modules{grid-template-columns:1fr}.liaison{grid-template-columns:1fr}}
 
 /* ---------- Étapes ---------- */
@@ -464,7 +433,7 @@ input[type=range]{width:100%;accent-color:var(--teal)}
 .plan li svg{width:17px;height:17px;color:var(--ok);margin-top:3px}
 .plan.best{border:2px solid var(--aqua);background:linear-gradient(180deg,color-mix(in srgb,var(--aqua) 10%,var(--card)),var(--card) 40%)}
 .plan .ribbon{position:absolute;top:-12px;left:24px;font:700 12px/1 var(--f-body);letter-spacing:.06em;padding:7px 10px;border-radius:7px;background:var(--saffron);color:#231300}
-.plan .btn{justify-content:center}
+.plan .btn{justify-content:center;padding-inline:12px;font-size:15px}
 @media (max-width:1000px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.plans{grid-template-columns:1fr}}
 .incl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
@@ -603,7 +572,7 @@ table.g-cols tr:last-child td{border-bottom:0}
 .nw.big img{width:100%;height:210px;object-fit:cover;object-position:top left;border-bottom:1px solid var(--line);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .nw.big:hover img{transform:scale(1.04)}
 .nw.big > div{padding:16px 18px 18px;display:grid;gap:8px}
-.nw-tag{justify-self:start;font:700 11.5px/1 var(--f-body);letter-spacing:.1em;text-transform:uppercase;padding:6px 9px;border-radius:7px;background:color-mix(in srgb,var(--saffron) 18%,transparent);color:color-mix(in srgb,var(--saffron) 42%,var(--ink))}
+.nw-tag{justify-self:start;font:700 13px/1 var(--f-body);padding:6px 9px;border-radius:7px;background:color-mix(in srgb,var(--saffron) 18%,transparent);color:color-mix(in srgb,var(--saffron) 42%,var(--ink))}
 @media (max-width:1000px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.news{grid-template-columns:1fr}.nw.big{grid-column:auto}}
 
@@ -671,47 +640,6 @@ table.bl.bc{min-width:560px}
 .as-none{padding:16px 18px;color:var(--ink-2)}
 .as-try{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:760px}
 .as-wrap{display:grid;gap:28px;padding-bottom:80px}
-.as-progress{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;font-weight:600;color:var(--ink-2);max-width:760px;width:100%;justify-self:center}
-.as-progress b{color:var(--teal-strong);font-size:20px}
-.as-bar{height:10px;border-radius:6px;background:color-mix(in srgb,var(--ink) 9%,transparent);overflow:hidden}
-.as-bar i{display:block;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--aqua),var(--saffron));transition:width .6s cubic-bezier(.2,.7,.2,1)}
-.as-badge{font:800 12.5px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;padding:8px 11px;border-radius:999px;background:var(--saffron);color:#231300}
-.as-badge.pop{animation:pop .6s cubic-bezier(.2,1.6,.4,1)}
-@keyframes pop{0%{transform:scale(.4)}100%{transform:scale(1)}}
-.as-hint{text-align:center;color:var(--ink-3);font-size:14px;margin-top:-14px}
-.as-swipe{display:none}
-@media (max-width:600px){.as-swipe{display:inline}}
-.flips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-@media (max-width:1000px){.flips{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:600px){.flips{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;grid-template-rows:auto auto;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}.flip{scroll-snap-align:start}.flip-in{height:220px}}
-.flip{--c:var(--teal);display:grid;gap:8px;scroll-margin-top:110px}
-.flip.c1{--c:#0a8aa3}.flip.c2{--c:#1e8a4c}.flip.c3{--c:#7b4fc4}.flip.c4{--c:#c97c12}.flip.c5{--c:#b8456b}.flip.c6{--c:#3b6fd1}.flip.c7{--c:#0f9d8c}.flip.c8{--c:#6b7a86}.flip.c9{--c:#9a5b2b}
-.flip-in{all:unset;cursor:pointer;position:relative;display:block;height:220px;perspective:1100px;border-radius:18px}
-.flip-in:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
-.flip-f,.flip-b{position:absolute;inset:0;border-radius:18px;padding:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .6s cubic-bezier(.3,.7,.2,1);display:flex;flex-direction:column}
-.flip-f{background:var(--card);border:1px solid var(--line);gap:12px;justify-content:space-between}
-.flip-in:hover .flip-f{border-color:var(--c);box-shadow:0 14px 34px -18px var(--c);transform:translateY(-4px)}
-.flip-ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 15%,transparent);color:var(--c)}
-.flip-ic svg{width:26px;height:26px}
-.flip-q{font:700 19px/1.25 var(--f-display);color:var(--ink);letter-spacing:-.01em}
-.flip-cat{font:700 11px/1 var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:color-mix(in srgb,var(--c) 68%,var(--ink))}
-.flip-seen{position:absolute;top:14px;right:14px;width:24px;height:24px;border-radius:50%;display:none;place-items:center;background:var(--c);color:#fff}
-.flip-seen svg{width:14px;height:14px}
-.flip.seen .flip-seen{display:grid}
-.flip-b{background:linear-gradient(160deg,var(--c),color-mix(in srgb,var(--c) 60%,#04161c));color:#fff;transform:rotateY(180deg);gap:10px}
-.flip-bq{font:700 14px/1.3 var(--f-body);opacity:.85}
-.flip-b ol{margin:0;padding:0;list-style:none;counter-reset:fs;display:grid;gap:8px}
-.flip-b li{counter-increment:fs;display:grid;grid-template-columns:24px 1fr;gap:8px;font:600 14.5px/1.35 var(--f-body)}
-.flip-b li::before{content:counter(fs);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.22);font:700 12px/1 var(--f-mono)}
-.flip.on .flip-f{transform:rotateY(-180deg)}
-.flip.on .flip-b{transform:rotateY(0)}
-.flip.flash .flip-in{animation:flash 1.6s ease}
-.flip-acts{display:flex;gap:8px;justify-content:center;min-height:30px;opacity:0;transform:translateY(-4px);transition:.25s;pointer-events:none}
-.flip.on .flip-acts{opacity:1;transform:none;pointer-events:auto}
-.flip-a{all:unset;cursor:pointer;font:600 13px/1 var(--f-body);padding:8px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-2)}
-.flip-a:hover{border-color:var(--c);color:var(--ink)}
-.flip-a:focus-visible{outline:3px solid var(--aqua)}
-@media (prefers-reduced-motion:reduce){.flip-b{transform:none;opacity:0}.flip.on .flip-b{opacity:1}.flip.on .flip-f{transform:none;opacity:0}}
 .as-more{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;padding:24px 26px;border-radius:20px;background:var(--hero);color:var(--on-hero)}
 .as-more h3{font-size:24px}
 .as-more p{color:var(--on-hero-2);margin-top:6px}
@@ -735,14 +663,12 @@ table.bl.bc{min-width:560px}
 .ai-alt{font-size:13.5px;color:var(--ink-2)}
 .ai-msg.rev{animation:msgIn .45s cubic-bezier(.2,.7,.2,1)}
 @keyframes msgIn{from{opacity:0;transform:translateY(8px)}}
-@media (max-width:560px){.as-progress{grid-template-columns:1fr auto}.as-bar{grid-column:1/-1;grid-row:2}.flip-in{height:210px}}
 
 /* ---------- Assistant ---------- */
 .ai-fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:90;display:inline-flex;align-items:center;gap:10px;padding:13px 18px 13px 14px;border:0;border-radius:999px;cursor:pointer;background:linear-gradient(135deg,var(--aqua),#0a7f99);color:#04161c;font:700 15px/1 var(--f-body);box-shadow:0 14px 34px -12px rgba(10,127,153,.85);transition:transform .2s,opacity .2s}
 .ai-fab:hover{transform:translateY(-3px)}
 .ai-fab svg{width:20px;height:20px}
 .ai-fab.hide{opacity:0;pointer-events:none;transform:translateY(10px)}
-.ai-dot{width:9px;height:9px;border-radius:50%;background:#e9fff6;box-shadow:0 0 0 0 rgba(233,255,246,.8);animation:ping 2s infinite}
 .ai-panel{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:95;width:min(410px,calc(100vw - 32px));height:min(620px,calc(100vh - 110px));display:grid;grid-template-rows:auto 1fr auto auto;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 70px -20px rgba(4,22,28,.55);overflow:hidden;animation:aiIn .28s cubic-bezier(.2,.7,.2,1)}
 .ai-panel[hidden]{display:none!important}
 @keyframes aiIn{from{opacity:0;transform:translateY(14px) scale(.98)}}
@@ -793,8 +719,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv.pre{transform:none;opacity:1}}
 /* ---------- 1.24 : nouveautés ---------- */
 .tabs a.tab-new::before{content:"";position:absolute;top:7px;right:3px;width:7px;height:7px;border-radius:50%;background:var(--saffron)}
-.hero a.eyebrow-link{text-decoration:none!important;transition:background .2s,border-color .2s}
-.hero a.eyebrow-link:hover{background:rgba(127,227,228,.14);border-color:rgba(127,227,228,.5)}
 .news-also{margin-top:18px;color:var(--ink-2);font-size:15px;max-width:90ch}
 .steps-after{display:flex;gap:10px;align-items:center;margin-top:16px;color:var(--ink-2);font-size:15.5px}
 .steps-after svg{width:20px;height:20px;color:var(--teal);flex:none}
@@ -811,7 +735,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
 .scan-intro{display:grid;gap:18px;align-content:start}
 .scan-intro .eyebrow{color:#7fe3e4}
 .scan-intro h1{font-size:clamp(34px,4.6vw,60px);font-weight:800;letter-spacing:-.03em}
-.scan-intro h1 .hl{background:linear-gradient(100deg,#7fe3e4,var(--aqua) 40%,#f3c06b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.scan-intro h1 .hl{color:#7fe3e4}
 .scan-intro .lead{color:var(--on-hero-2)}
 .scan-intro .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .scan-intro .btn-ghost{color:var(--on-hero);border-color:rgba(232,244,245,.35)}
@@ -926,6 +850,136 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 .ai-wa:hover{filter:brightness(1.08)}
 .ai-wa svg{width:17px;height:17px}
 .plan .save{align-self:flex-start;font:700 12px/1 var(--f-body);padding:6px 9px;border-radius:999px;background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
+/* ---------- Refonte du 27/12/2026 ---------- */
+/* Les trois soucis : la phrase du patron en grand, la réponse montrée avec les chiffres de la démonstration */
+.soucis .sec-head{margin-bottom:clamp(8px,1.5vw,20px)}
+.souci{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,5vw,72px);align-items:center;padding-block:clamp(34px,5vw,64px);border-top:1px solid var(--line)}
+.souci:first-of-type{border-top:0}
+.souci-txt{display:grid;gap:14px}
+.souci h3{font-size:clamp(25px,2.7vw,36px);font-weight:700;line-height:1.14}
+.souci p{color:var(--ink-2);max-width:56ch}
+.souci-ch{grid-template-columns:minmax(0,1fr);gap:26px}
+.souci-ch .souci-txt{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px clamp(22px,5vw,72px);align-items:end}
+.cheques{--bord:max(clamp(16px,4vw,32px),calc((100vw - var(--max))/2 + 32px));list-style:none;display:flex;gap:14px;margin:0 calc(50% - 50vw);padding:6px var(--bord) 20px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--bord);scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--teal) 45%,transparent) transparent}
+.cheque{flex:0 0 268px;scroll-snap-align:start;display:grid;gap:4px;padding:15px 18px 13px;border-radius:5px;color:#0b2f2b;border:1px solid #b9d0c6;
+  background:repeating-radial-gradient(circle at 104% 130%,transparent 0 7px,rgba(0,112,143,.09) 7px 8px),linear-gradient(#e9f3ec,#dcebe3);box-shadow:0 10px 22px -16px rgba(6,35,44,.55)}
+.cq-quand{font:700 17px/1.2 var(--f-body);color:#285a54}
+.cheque.tot{border-color:#dba85a;background:repeating-radial-gradient(circle at 104% 130%,transparent 0 7px,rgba(190,110,10,.1) 7px 8px),linear-gradient(#fdf3df,#f8e6c4)}
+.cheque.tot .cq-quand{color:#8a4b00}
+.cq-mt{justify-self:start;font:700 27px/1.15 var(--f-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.cq-nom{font-weight:600;font-size:15.5px;margin-top:8px}
+.cq-bas{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#3b5a55;border-top:1px solid rgba(11,47,43,.2);padding-top:8px;margin-top:4px}
+.cq-no{font-family:var(--f-mono);font-size:12.5px}
+.souci .cq-total{font-size:17px;max-width:none}
+.cq-total b{color:var(--ink);font-variant-numeric:tabular-nums}
+.cq-total .tot{color:color-mix(in srgb,var(--saffron) 45%,var(--ink))}
+.mvt{width:100%;border-collapse:collapse;font-size:16.5px}
+.mvt caption{text-align:start;font-weight:700;padding-bottom:10px}
+.mvt th{font-weight:400;text-align:start;color:var(--ink-2)}
+.mvt th,.mvt td{padding:12px 0;border-top:1px solid var(--line)}
+.mvt td{text-align:end;font:600 17px/1.3 var(--f-mono);white-space:nowrap}
+.mvt .so td{color:var(--danger)}
+.mvt .re th,.mvt .re td{border-top:2px solid var(--ink);color:var(--ink);font-weight:700;padding-top:16px}
+.mvt .re td{font:800 34px/1 var(--f-display)}
+.postes{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);align-items:center}
+.poste{display:grid;gap:3px;padding:20px;border-radius:12px;background:var(--hero);color:var(--on-hero);border:1px solid var(--line)}
+.poste b{font-size:14px;font-weight:600;color:#7fe3e4;margin-bottom:12px}
+.poste span{font-size:15px;color:var(--on-hero-2)}
+.poste strong{font:700 clamp(17px,1.9vw,24px)/1.2 var(--f-display);justify-self:start;font-variant-numeric:tabular-nums}
+.postes-lien{display:grid;place-items:center;color:var(--teal)}
+.postes-lien svg{width:26px;height:26px}
+.demo-note{font-size:14px;color:var(--ink-3)}
+@media (max-width:800px){.souci,.souci-ch .souci-txt{grid-template-columns:minmax(0,1fr)}.cheque{flex-basis:248px}}
+@media (max-width:480px){.postes{grid-template-columns:minmax(0,1fr)}.postes-lien{height:44px}.poste{grid-template-columns:1fr auto;align-items:baseline;padding:16px}.poste b{grid-column:1/-1;margin-bottom:4px}}
+
+/* Bande sombre de la visite guidée : mêmes composants, couleurs de nuit */
+.nuit{--ink:#e8f4f5;--ink-2:#a9c8cd;--ink-3:#8fb2b8;--paper:#06232c;--card:#0f3d4a;--line:#1d4c59;--teal:#7fe3e4;--teal-strong:#7fe3e4;background:var(--hero);color:var(--ink);padding-top:clamp(56px,8vw,104px)}
+
+/* Listes sans cartes */
+.proof{background:none;border:0;box-shadow:none;padding:0;align-items:start}
+.proof-story{font-size:clamp(24px,2.9vw,36px);line-height:1.2;text-wrap:pretty}
+.step{background:none;border:0;border-top:2px solid var(--ink);border-radius:0;padding:18px 0 0}
+.step::before{color:var(--teal);font-size:32px}
+.plus{margin-top:22px;border-block:1px solid var(--line)}
+.plus>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0;font-weight:700;font-size:18px}
+.plus>summary::-webkit-details-marker,.qr>summary::-webkit-details-marker{display:none}
+.plus>summary::after,.qr>summary::after{content:"";width:11px;height:11px;border:solid var(--teal);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s;flex:none;margin:-5px 6px 0}
+.plus[open]>summary::after,.qr[open]>summary::after{transform:rotate(-135deg);margin-top:5px}
+.news-l{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}
+.news-l .nw{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:16px 0;grid-template-columns:26px minmax(0,1fr);gap:4px 12px}
+.news-l .nw:hover{transform:none;box-shadow:none}
+.news-l .nw:hover h3{text-decoration:underline;text-underline-offset:3px}
+.news-l .nw>svg{width:22px;height:22px;grid-row:1/3}
+.news-l .nw>*{grid-column:2}.news-l .nw>svg{grid-column:1}
+.plus .news-also{padding-bottom:22px}
+@media (max-width:1000px){.news-l{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.news-l{grid-template-columns:minmax(0,1fr)}}
+
+/* Sommaire collant des pages DigiClient et DigiStock */
+.saut{position:sticky;top:calc(68px + env(safe-area-inset-top,0px));z-index:20;background:var(--paper);border-block:1px solid var(--line)}
+.saut .wrap{display:flex;gap:4px 22px;overflow-x:auto;scrollbar-width:none}
+.saut .wrap::-webkit-scrollbar{display:none}
+.saut a{white-space:nowrap;padding:13px 0;font-weight:600;font-size:15px;color:var(--ink-2)}
+.saut a:hover{color:var(--ink)}
+.feat[id]{scroll-margin-top:118px}
+.saut+.wrap>.feat:first-child{border-top:0}
+.feat{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.feat.flip{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.shot-stack .win+.win{position:relative;width:64%;right:auto;bottom:auto;margin:-15% 0 0 auto;box-shadow:0 18px 44px -18px rgba(0,0,0,.6)}
+.shot-stack .win:first-child{width:92%}
+
+/* Titre à gauche, questions à droite */
+.cote{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+.cote .sec-head{margin:0;position:sticky;top:100px}
+.faq{max-width:none;gap:0}
+.faq details{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0}
+.faq details p{max-width:70ch}
+
+/* Aide : les réponses rangées par thème */
+.qr-sec{padding-top:0}
+.qr-sec>h2{font-size:clamp(26px,3vw,36px);margin-bottom:18px}
+.qr{display:block;margin:0;border-top:1px solid var(--line)}
+.qr:last-child{border-bottom:1px solid var(--line)}
+.qr>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;padding:19px 0}
+.qr>summary h3{font-size:clamp(20px,2vw,24px);margin:0}
+.qr>summary span{color:var(--ink-3);font-weight:600;margin-inline-end:auto}
+.qr .faq{padding:0 0 22px;padding-inline-start:clamp(0px,3vw,36px)}
+.qr .faq details:last-child{border-bottom:0}
+.qr .faq summary{font-size:16.5px;font-weight:600;padding:13px 0}
+
+/* Bouton d'aide : discret, dans la marge */
+.ai-fab{padding:0;width:54px;height:54px;justify-content:center;background:var(--card);color:var(--teal-strong);border:1.5px solid color-mix(in srgb,var(--teal) 40%,var(--line));box-shadow:0 8px 22px -10px rgba(6,35,44,.5)}
+.ai-fab svg{width:25px;height:25px}
+.ai-fab-t{position:absolute;inset-inline-end:62px;white-space:nowrap;padding:9px 13px;border-radius:9px;background:var(--ink);color:var(--paper);font-size:14px;opacity:0;pointer-events:none;transition:opacity .15s}
+.ai-fab:hover .ai-fab-t,.ai-fab:focus-visible .ai-fab-t{opacity:1}
+
+/* Téléphone : les captures restent à une taille lisible, on les fait glisser du doigt */
+@media (max-width:760px){
+  .shot-stack .win:first-child,.shot-stack .win+.win{width:100%;margin:14px 0 0}
+  .glisse{overflow-x:auto!important;overflow-y:hidden!important;max-height:310px;scrollbar-width:none;overscroll-behavior-x:contain;box-shadow:0 0 0 1px var(--line),var(--shadow)}
+  .glisse::-webkit-scrollbar{display:none}
+  .glisse img{width:860px!important;max-width:none!important;height:auto!important}
+  .glisse .win-bar{position:sticky;left:0;width:100%}
+  .glisse .tour-frame{width:860px}
+  .nw.big img{width:860px;max-width:none;height:210px}
+  .nw.big img[data-shot=ds_stock]{margin-left:-480px}
+  [dir=rtl] .nw.big img{margin-left:0}
+  .lightbox .stage{overflow:auto;place-items:center start}
+  .lightbox img{max-width:none;max-height:none;height:min(74dvh,640px);width:auto}
+  .cote{grid-template-columns:minmax(0,1fr)}.cote .sec-head{position:static}
+  .module .thumb{display:none}
+  .hero-stage.has-vid{margin-top:30px}
+}
+.cq-quand::first-letter{text-transform:uppercase}
+.cta-band p a{color:#7fe3e4}
+.feat .paylist{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:901px){.tour-list button{padding-block:5px;font-size:15.5px}}
+.checks li[hidden]{display:none}
+@media (max-width:900px){.feat,.feat.flip{grid-template-columns:minmax(0,1fr)}.feat>*{min-width:0}}
+.nw.big{grid-template-columns:minmax(0,1fr)}
+[dir=rtl] .mvt td{text-align:left}
+.voir-plus{all:unset;cursor:pointer;justify-self:start;padding:11px 0;font-weight:600;color:var(--teal);text-decoration:underline;text-underline-offset:4px}
+.voir-plus:focus-visible{outline:3px solid var(--aqua)}
 </style>
 </head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -939,6 +993,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
     <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
     <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
     <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4a1 1 0 011-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+    <symbol id="i-bubble" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1121 11.5z"/><path d="M9.6 9.2a2.5 2.5 0 114 2c-.8.6-1.4 1-1.4 1.9M12.2 15.9v.01"/></symbol>
     <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
     <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
     <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></symbol>
@@ -1011,9 +1066,8 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
     <canvas class="zellige" id="zellige" aria-hidden="true"></canvas>
     <div class="wrap">
       <div>
-        <span class="eyebrow"><i></i>Logiciel de gestion pour grossistes et négociants au Maroc</span>
         <h1>Vos clients, vos chèques et votre stock. <span class="hl">Enfin au même endroit.</span></h1>
-        <p class="lead">DigiGestion réunit deux logiciels en un : <b>DigiClient</b> pour les livraisons, paiements, échéances et factures, et <b>DigiStock</b> pour vos dépôts et votre inventaire. Pensé pour les grossistes, négociants et fabricants marocains, en dirhams, à la pièce, au kilo, au litre, au mètre ou au carton. En français, en anglais ou en arabe.</p>
+        <p class="lead">Le logiciel de gestion des grossistes et négociants au Maroc : livraisons, paiements, échéances, factures et dépôts, en dirhams.</p>
         <div class="ctas">
           <a class="btn btn-primary dl-link only-desk" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg>Essai gratuit 1 mois</a>
           <a class="btn btn-primary only-mob wa-demo" href="https://wa.me/212678651359?text=Bonjour%2C%20je%20voudrais%20essayer%20DigiGestion%20%28essai%20gratuit%201%20mois%29.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Essai gratuit sur WhatsApp</a>
@@ -1037,31 +1091,73 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
           <button class="hv-btn" type="button" aria-label="Regarder la vidéo avec le son"><span class="hv-pill"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span class="t1">Regarder avec le son</span><span class="t2">Couper le son</span></span></button>
           <span class="hv-bar" id="heroVidBar"></span>
         </div>
-        <div class="float f2"><span class="dot" style="background:rgba(95,227,160,.16);color:#5fe3a0"><svg><use href="#i-swap"/></svg></span><div><b>Synchronisé</b><small>3 postes · il y a 12 s</small></div></div>
         <div class="float f1"><span class="dot" style="background:rgba(243,192,107,.16);color:#f3c06b"><svg><use href="#i-cal"/></svg></span><div><b>16 320 DH</b><small>Échéances à 7 jours</small></div></div>
-        <div class="float f3"><span class="dot" style="background:rgba(127,227,228,.16);color:#7fe3e4"><svg><use href="#i-scan"/></svg></span><div><b>9 800,00 DH</b><small>Chèque scanné · Matériaux du Nord</small></div></div>
       </div>
     </div>
   </div>
 
-  <div class="stats">
+  <section class="sec soucis">
     <div class="wrap">
-      <div class="stat"><b class="count" data-to="2">2</b><span>modules dans un seul programme</span></div>
-      <div class="stat"><b>1 mois</b><span>d'essai gratuit, avec toutes les fonctions</span></div>
-      <div class="stat"><b class="count" data-to="3">3</b><span>langues : français, anglais, arabe</span></div>
-      <div class="stat"><b><span class="count" data-to="15">15</span> s</b><span>entre deux synchronisations</span></div>
-      <div class="stat"><b class="count" data-to="1">1</b><span>clic pour valider un chèque scanné</span></div>
-      <div class="stat"><b>0 DH</b><span>de serveur cloud à payer</span></div>
+      <div class="sec-head rv">
+        <h2>Les trois soucis du négoce, réglés par le logiciel.</h2>
+      </div>
+      <article class="souci souci-ch">
+        <div class="souci-txt">
+          <h3>« Ce chèque, il tombait quand déjà ? »</h3>
+          <p>L'Échéancier liste chaque chèque et effet en attente, tous clients confondus. Les retards passent en rouge et une alerte cliquable reste affichée en bas de l'écran.</p>
+        </div>
+        <ul class="cheques" tabindex="0" aria-label="Exemple d'échéancier : huit chèques et effets à encaisser">
+          <li class="cheque tot"><span class="cq-quand">aujourd'hui</span><span class="cq-mt" dir="ltr">5 120 DH</span><span class="cq-nom">Maison Zineb Déco</span><span class="cq-bas"><span>Chèque à échéance</span><span class="cq-no" dir="ltr">N° 410396</span></span></li>
+          <li class="cheque tot"><span class="cq-quand">dans 2 jours</span><span class="cq-mt" dir="ltr">6 400 DH</span><span class="cq-nom">Quincaillerie Atlas</span><span class="cq-bas"><span>Chèque à échéance</span><span class="cq-no" dir="ltr">N° 410438</span></span></li>
+          <li class="cheque tot"><span class="cq-quand">dans 5 jours</span><span class="cq-mt" dir="ltr">3 900 DH</span><span class="cq-nom">Bazar Al Andalous</span><span class="cq-bas"><span>Chèque à échéance</span><span class="cq-no" dir="ltr">N° 410445</span></span></li>
+          <li class="cheque tot"><span class="cq-quand">dans 6 jours</span><span class="cq-mt" dir="ltr">900 DH</span><span class="cq-nom">Bazar Al Andalous</span><span class="cq-bas"><span>Chèque à échéance</span><span class="cq-no" dir="ltr">N° 410403</span></span></li>
+          <li class="cheque"><span class="cq-quand">dans 9 jours</span><span class="cq-mt" dir="ltr">19 550 DH</span><span class="cq-nom">Matériaux du Nord</span><span class="cq-bas"><span>Effet</span><span class="cq-no" dir="ltr">N° 410410</span></span></li>
+          <li class="cheque"><span class="cq-quand">dans 15 jours</span><span class="cq-mt" dir="ltr">3 800 DH</span><span class="cq-nom">Salon Royal</span><span class="cq-bas"><span>Chèque à échéance</span><span class="cq-no" dir="ltr">N° 410417</span></span></li>
+          <li class="cheque"><span class="cq-quand">dans 18 jours</span><span class="cq-mt" dir="ltr">1 440 DH</span><span class="cq-nom">Supérette Oasis</span><span class="cq-bas"><span>Effet</span><span class="cq-no" dir="ltr">N° 410424</span></span></li>
+          <li class="cheque"><span class="cq-quand">dans 32 jours</span><span class="cq-mt" dir="ltr">15 000 DH</span><span class="cq-nom">Maison Zineb Déco</span><span class="cq-bas"><span>Chèque à échéance</span><span class="cq-no" dir="ltr">N° 410431</span></span></li>
+        </ul>
+        <p class="cq-total"><b>56 110 DH</b> <span>à encaisser, dont</span> <b class="tot">16 320 DH</b> <span>dans les 7 jours</span></p>
+      </article>
+      <article class="souci">
+        <div class="souci-txt">
+          <h3>« Le stock dit 300&nbsp;m, il en reste 120. »</h3>
+          <p>Une livraison saisie dans DigiClient sort automatiquement du dépôt choisi dans DigiStock. Modifiez ou supprimez-la : le stock est rectifié tout seul.</p>
+        </div>
+        <table class="mvt">
+          <caption>Tissu satin, dépôt principal</caption>
+          <tbody>
+            <tr><th scope="row">En stock ce matin</th><td dir="ltr">300 m</td></tr>
+            <tr class="so"><th scope="row">Bon de livraison 2600104</th><td dir="ltr">− 100 m</td></tr>
+            <tr class="so"><th scope="row">Bon de livraison 2600105</th><td dir="ltr">− 80 m</td></tr>
+            <tr class="re"><th scope="row">Reste au dépôt</th><td dir="ltr">120 m</td></tr>
+          </tbody>
+        </table>
+      </article>
+      <article class="souci">
+        <div class="souci-txt">
+          <h3>« Mon employé n'a pas les mêmes chiffres. »</h3>
+          <p>Le magasin et le bureau travaillent sur les mêmes données, synchronisées toutes les 15 secondes sur votre réseau local. Internet coupé ? On continue, tout repart au retour.</p>
+        </div>
+        <div class="postes">
+          <div class="poste"><b>Le bureau</b><span>Bazar Al Andalous</span><strong dir="ltr">10 157,50 DH</strong></div>
+          <div class="postes-lien" aria-hidden="true"><svg><use href="#i-refresh"/></svg></div>
+          <div class="poste"><b>Le magasin</b><span>Bazar Al Andalous</span><strong dir="ltr">10 157,50 DH</strong></div>
+        </div>
+      </article>
+      <p class="demo-note">Exemples avec des noms et des chiffres fictifs.</p>
+      <div class="ctas-mid rv">
+          <a class="btn btn-primary dl-link only-desk" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg>Essai gratuit 1 mois</a>
+          <a class="btn btn-primary only-mob wa-demo" href="https://wa.me/212678651359?text=Bonjour%2C%20je%20voudrais%20essayer%20DigiGestion%20%28essai%20gratuit%201%20mois%29.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Essai gratuit sur WhatsApp</a>
+          <a class="btn btn-ghost only-desk wa-demo" href="https://wa.me/212678651359?text=Bonjour%2C%20je%20voudrais%20essayer%20DigiGestion%20%28essai%20gratuit%201%20mois%29.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Une démo sur WhatsApp</a>
+      </div>
     </div>
-  </div>
-
+  </section>
 
   <section class="sec proof-sec">
     <div class="wrap">
       <!-- À compléter dès que le client est d'accord : sa phrase entre guillemets, son prénom, son métier et sa ville. -->
       <div class="proof rv">
         <div class="proof-main">
-          <span class="eyebrow">Le meilleur test : comparer</span>
           <p class="proof-story">Un de nos premiers clients travaillait avec un autre logiciel de gestion. Il a utilisé les deux en parallèle pendant un mois. <b>Puis il a gardé uniquement DigiGestion.</b></p>
           <p class="proof-sub">Faites le même test chez vous : 1 mois gratuit, avec vos vrais clients et vos vrais chèques.</p>
         </div>
@@ -1074,42 +1170,32 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
     </div>
   </section>
 
-  <section class="sec" style="padding-top:0">
+  <section class="sec nuit">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Pourquoi DigiGestion</span>
-        <h2>Les trois soucis du négoce, réglés par le logiciel.</h2>
-        <p class="lead">Un classeur Excel et la mémoire du patron ne suffisent plus quand les chèques s'accumulent et que la marchandise sort de trois dépôts.</p>
+        <h2>Faites le tour du logiciel, écran par écran.</h2>
+        <p class="lead">Ce sont les vrais écrans de DigiGestion, avec une entreprise de démonstration (Atlas Distribution, noms et chiffres fictifs).</p>
       </div>
-      <div class="pains">
-        <article class="pain rv">
-          <span class="q"><svg><use href="#i-warn"/></svg>« Ce chèque, il tombait quand déjà ? »</span>
-          <h3>Plus aucun chèque oublié</h3>
-          <p>L'Échéancier liste chaque chèque et effet en attente, tous clients confondus. Les retards passent en rouge et une alerte cliquable reste affichée en bas de l'écran.</p>
-          <span class="tag">Échéancier · Alerte retard</span>
-        </article>
-        <article class="pain rv">
-          <span class="q"><svg><use href="#i-warn"/></svg>« Le stock dit 300 m, il en reste 120. »</span>
-          <h3>Un stock juste, sans double saisie</h3>
-          <p>Une livraison saisie dans DigiClient sort automatiquement du dépôt choisi dans DigiStock. Modifiez ou supprimez-la : le stock est rectifié tout seul.</p>
-          <span class="tag">Liaison automatique</span>
-        </article>
-        <article class="pain rv">
-          <span class="q"><svg><use href="#i-warn"/></svg>« Mon employé n'a pas les mêmes chiffres. »</span>
-          <h3>Tous les postes à jour</h3>
-          <p>Le magasin et le bureau travaillent sur les mêmes données, synchronisées toutes les 15 secondes sur votre réseau local. Internet coupé ? On continue, tout repart au retour.</p>
-          <span class="tag">Multi-postes · Hors ligne</span>
-        </article>
-      </div>
-      <div class="ctas-mid rv">
-          <a class="btn btn-primary dl-link only-desk" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener"><svg><use href="#i-win"/></svg>Essai gratuit 1 mois</a>
-          <a class="btn btn-primary only-mob wa-demo" href="https://wa.me/212678651359?text=Bonjour%2C%20je%20voudrais%20essayer%20DigiGestion%20%28essai%20gratuit%201%20mois%29.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Essai gratuit sur WhatsApp</a>
-          <a class="btn btn-ghost only-desk wa-demo" href="https://wa.me/212678651359?text=Bonjour%2C%20je%20voudrais%20essayer%20DigiGestion%20%28essai%20gratuit%201%20mois%29.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Une démo sur WhatsApp</a>
+      <div class="tour" id="tour">
+        <div class="tour-list" role="tablist" aria-label="Écrans du logiciel" id="tourList"></div>
+        <div class="tour-view">
+          <div class="win" id="tourWin">
+            <div class="win-bar"><span class="wmark" aria-hidden="true">D</span><span id="tourTitle">DigiGestion</span><div class="ctrl"><span><svg viewBox="0 0 10 10"><path d="M0 5h10" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10" stroke="currentColor"/></svg></span></div></div>
+            <div class="tour-frame" id="tourFrame"><img class="shot zoomable" id="tourImg" src="/img/dc_accueil.webp" alt="" width="1800" height="1075"></div>
+          </div>
+          <div class="tour-cap">
+            <div><h3 id="tourH">Tableau de bord</h3><p id="tourP"></p></div>
+            <div class="seg" role="group" aria-label="Thème du logiciel">
+              <button type="button" data-shot-theme="light" aria-pressed="true">Clair</button>
+              <button type="button" data-shot-theme="dark" aria-pressed="false">Sombre</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="comparer" style="padding-top:0">
+  <section class="sec" id="comparer">
     <div class="wrap">
       <div class="sec-head rv">
         <h2>Cahier, Excel ou DigiGestion ?</h2>
@@ -1134,73 +1220,34 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
   <section class="sec" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Visite guidée</span>
-        <h2>Faites le tour du logiciel, écran par écran.</h2>
-        <p class="lead">Ce sont les vrais écrans de DigiGestion, avec une entreprise de démonstration (Atlas Distribution, noms et chiffres fictifs).</p>
-      </div>
-      <div class="tour" id="tour">
-        <div class="tour-list" role="tablist" aria-label="Écrans du logiciel" id="tourList"></div>
-        <div class="tour-view">
-          <div class="win" id="tourWin">
-            <div class="win-bar"><span class="wmark" aria-hidden="true">D</span><span id="tourTitle">DigiGestion</span><div class="ctrl"><span><svg viewBox="0 0 10 10"><path d="M0 5h10" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10" stroke="currentColor"/></svg></span></div></div>
-            <div class="tour-frame" id="tourFrame"><img class="shot zoomable" id="tourImg" src="/img/dc_accueil.webp" alt="" width="1800" height="1075"></div>
-          </div>
-          <div class="tour-cap">
-            <div><h3 id="tourH">Tableau de bord</h3><p id="tourP"></p></div>
-            <div class="seg" role="group" aria-label="Thème du logiciel">
-              <button type="button" data-shot-theme="light" aria-pressed="true">Clair</button>
-              <button type="button" data-shot-theme="dark" aria-pressed="false">Sombre</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="eyebrow">Deux modules, une licence</span>
         <h2>Un seul programme, deux métiers.</h2>
         <p class="lead">À l'ouverture, l'écran d'accueil affiche votre entreprise, votre fond d'écran et deux boutons. Chaque module a sa propre base ; une seule sauvegarde contient les deux.</p>
       </div>
       <div class="modules">
         <article class="module rv">
-          <span class="eyebrow" style="color:#7fe3e4">Clients · Paiements · Documents</span>
           <h3>DigiClient</h3>
           <p>Toute la relation client : du bon de livraison à l'encaissement du dernier chèque.</p>
           <ul>
             <li><svg><use href="#i-check"/></svg>Devis, bons de commande, BL, retours et factures en PDF</li>
             <li><svg><use href="#i-check"/></svg>Chèques, effets et BL scannés avec le téléphone</li>
-            <li><svg><use href="#i-check"/></svg>Livraisons partielles, plusieurs commandes dans un seul BL, BL annulé</li>
             <li><svg><use href="#i-check"/></svg>Solde, instance (chèques et effets pas encore encaissés) et total impayé de chaque client</li>
             <li><svg><use href="#i-check"/></svg>Échéancier, impayés représentés, avoirs, encaissements</li>
-            <li><svg><use href="#i-check"/></svg>Chiffre d'affaires, Informations, meilleur client noté /100</li>
           </ul>
           <div class="thumb"><img src="/img/dc_clients.webp" alt="Liste des clients dans DigiClient" width="1800" height="1075"></div>
           <a class="btn btn-ghost" href="#digiclient">Tout DigiClient <svg><use href="#i-right"/></svg></a>
         </article>
         <article class="module stock rv">
-          <span class="eyebrow" style="color:#f3c06b">Dépôts · Mouvements · Inventaire</span>
           <h3>DigiStock</h3>
           <p>Ce que vous avez, où, et combien ça vaut. Dépôt par dépôt, chaque article dans son unité.</p>
           <ul>
             <li><svg><use href="#i-check"/></svg>Stock par article et par dépôt, en temps réel</li>
             <li><svg><use href="#i-check"/></svg>Seuils de réapprovisionnement et alertes</li>
-            <li><svg><use href="#i-check"/></svg>Pièces défectueuses comptées à part, dans le même dépôt</li>
             <li><svg><use href="#i-check"/></svg>Inventaire valorisé au prix de revient, à la date choisie</li>
-            <li><svg><use href="#i-check"/></svg>Transferts entre dépôts, historique et prix moyen d'achat</li>
             <li><svg><use href="#i-check"/></svg>Fournisseurs : achats, règlements, solde dû, relevé</li>
-            <li><svg><use href="#i-check"/></svg>Codes-barres, douchette et étiquettes à imprimer</li>
           </ul>
           <div class="thumb"><img src="/img/ds_stock.webp" alt="Stock par dépôt dans DigiStock" width="1800" height="1075"></div>
           <a class="btn btn-ghost" href="#digistock">Tout DigiStock <svg><use href="#i-right"/></svg></a>
         </article>
-        <div class="liaison rv">
-          <svg style="width:30px;height:30px;color:var(--teal)"><use href="#i-bolt"/></svg>
-          <div><b>Les deux modules se parlent.</b> <span style="color:var(--ink-2)">Une livraison avec une « Source » retire la marchandise du dépôt. Un avoir marchandise avec « Retour vers » la remet en stock.</span></div>
-          <div class="flow">DigiClient <i></i> DigiStock</div>
-        </div>
       </div>
     </div>
   </section>
@@ -1208,7 +1255,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
   <section class="sec" id="langues" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Trois langues</span>
         <h2>Français, English, العربية.</h2>
         <p class="lead">Chaque ordinateur choisit la sienne : le patron en français, le magasinier en arabe, sur les mêmes données. Les factures et les bons peuvent être dans une autre langue que les écrans, montant en lettres compris.</p>
       </div>
@@ -1230,7 +1276,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
   <section class="sec" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Démarrer</span>
         <h2>Installé et prêt en quelques minutes.</h2>
       </div>
       <div class="steps">
@@ -1245,43 +1290,47 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
   <section class="sec" id="nouveautes" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Les nouveautés</span>
-        <h2>Chaque article dans son unité. Vos chèques scannés avec le téléphone.</h2>
+        <h2>Les nouveautés</h2>
         <p class="lead">DigiGestion évolue presque chaque semaine, et les mises à jour s'installent toutes seules. Voici ce qui est arrivé récemment.</p>
       </div>
       <div class="news">
         <a class="nw big rv" href="#astuces" data-astuce="as-unites">
           <img data-shot="dlg_bon_livraison" src="/img/dlg_bon_livraison.webp" alt="Bon de livraison : farine en kilos, huile en litres, service à thé au set, tissu au mètre" loading="lazy" width="1704" height="672">
-          <div><span class="nw-tag">Nouveau · Unités</span><h3>Kilo, litre, set, mètre : sur le même bon</h3><p>Chaque ligne prend l'unité de son article. Le BL, la facture et le devis l'écrivent à côté de la quantité, avec un total par unité.</p></div>
+          <div><span class="nw-tag">Unités</span><h3>Kilo, litre, set, mètre : sur le même bon</h3><p>Chaque ligne prend l'unité de son article. Le BL, la facture et le devis l'écrivent à côté de la quantité, avec un total par unité.</p></div>
         </a>
         <a class="nw big rv" href="#astuces" data-astuce="as-defectueux">
           <img data-shot="ds_stock" src="/img/ds_stock.webp" alt="Stock par dépôt avec la colonne Défectueux" loading="lazy" width="1800" height="1075">
-          <div><span class="nw-tag">Nouveau · Stock</span><h3>Les pièces défectueuses à part</h3><p>17 en bon état et 3 cassées, dans le même dépôt : comptées à part, jamais proposées comme stock à vendre.</p></div>
+          <div><span class="nw-tag">Stock</span><h3>Les pièces défectueuses à part</h3><p>17 en bon état et 3 cassées, dans le même dépôt : comptées à part, jamais proposées comme stock à vendre.</p></div>
         </a>
         <a class="nw big rv" href="#astuces" data-astuce="as-export-comptable">
           <img data-shot="doc_export_comptable" src="/img/doc_export_comptable.webp" alt="Export comptable du mois : une ligne par écriture, compte, client, ICE, débit et crédit" loading="lazy" width="1728" height="771">
-          <div><span class="nw-tag">Nouveau · Export comptable</span><h3>Le mois envoyé au comptable en un clic</h3><p>Ventes, encaissements, achats et stock dans un seul fichier Excel, au plan comptable marocain. Le comptable le lit tel quel ou l'importe dans son logiciel.</p></div>
+          <div><span class="nw-tag">Export comptable</span><h3>Le mois envoyé au comptable en un clic</h3><p>Ventes, encaissements, achats et stock dans un seul fichier Excel, au plan comptable marocain. Le comptable le lit tel quel ou l'importe dans son logiciel.</p></div>
         </a>
         <a class="nw big rv" href="#scan">
           <img data-shot="dlg_scan_cheque" src="/img/dlg_scan_cheque.webp" alt="Chèque scanné par téléphone : l'image à gauche, les champs déjà remplis à droite" loading="lazy" width="1548" height="900">
           <div><span class="nw-tag">Scan par téléphone</span><h3>Le téléphone devient votre scanner</h3><p>Photographiez un chèque, un effet ou un BL : tout se remplit seul dans DigiClient. Vous vérifiez, vous cliquez « Valider ».</p></div>
         </a>
-        <a class="nw rv" href="#astuces" data-astuce="as-langue"><svg><use href="#i-list"/></svg><h3>Français, anglais, arabe</h3><p>Une langue par ordinateur, et une autre pour les documents imprimés si vous voulez.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-fiche-fournisseur"><svg><use href="#i-users"/></svg><h3>Fiche fournisseur allégée</h3><p>Ce que vous devez en une ligne, puis le relevé de compte ou les articles achetés.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-demonstration"><svg><use href="#i-bulb"/></svg><h3>Essayer et apprendre</h3><p>« Essayer avec des données d'exemple », sans licence : six visites guidées montrent où cliquer, ou explorez librement. Tout s'efface à la fermeture.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-reprise-donnees"><svg><use href="#i-import"/></svg><h3>Reprendre vos données</h3><p>Donnez votre fichier Excel ou l'export de votre ancien logiciel, tel quel. DigiGestion propose les colonnes, vous vérifiez, vous importez.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-nouvelle-annee"><svg><use href="#i-refresh"/></svg><h3>Passage à 2027</h3><p>Chaque fiche repart d'une ligne de report et rappelle les impayés et chèques en attente de 2026.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-consultation-telephone"><svg><use href="#i-bulb"/></svg><h3>Vos chiffres sur le téléphone</h3><p>Dans l'application DigiGestion du téléphone : stock qui dort, clients qui ne commandent plus, marges, fiche de chaque client. Lecture seule, consultable PC éteint.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-achat-nouvel-article"><svg><use href="#i-cart"/></svg><h3>Acheter un nouvel article</h3><p>Un article jamais acheté ? Une seule fenêtre : fiche complète, activité, prix et quantité par dépôt. Créé partout, acheté, prêt à livrer.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-entree-cheque"><svg><use href="#i-bolt"/></svg><h3>Chèque retrouvé avec Entrée</h3><p>Le numéro d'un chèque déjà saisi, puis Entrée : montant, mode et échéance se remplissent tout seuls.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-annuler-bl"><svg><use href="#i-ban"/></svg><h3>Annuler un BL</h3><p>Le client se désiste ? Le BL garde son numéro, ne compte plus, la marchandise revient en stock.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-informations"><svg><use href="#i-bulb"/></svg><h3>Onglet Informations</h3><p>Clients à relancer, clients à risque, stock qui dort, marge par article, comparaison avec l'an dernier.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-mode-comptable"><svg><use href="#i-lock"/></svg><h3>Mode comptable</h3><p>Numéros de factures donnés par DigiGestion, sans trou ni doublon. Un BL s'annule, il ne se supprime plus.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-menus-onglets"><svg><use href="#i-list"/></svg><h3>Menus rangés par thème</h3><p>Fichier et Outils s'ouvrent dans une fenêtre à onglets : Sauvegarde, Importer, Exporter… chaque bouton dit ce qu'il fait.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-guide"><svg><use href="#i-bulb"/></svg><h3>Guide complet (F1)</h3><p>Aide › « Guide de DigiGestion » : chaque écran, chaque bouton et « Comment faire… », avec une recherche.</p></a>
-        <a class="nw rv" href="#astuces" data-astuce="as-maj"><svg><use href="#i-refresh"/></svg><h3>Mises à jour automatiques</h3><p>La nouvelle version se télécharge seule et s'installe maintenant ou à la fermeture. Vos données ne bougent pas.</p></a>
       </div>
-      <p class="news-also rv">Toujours inclus : ICE et IF sur les fiches clients et fournisseurs, total impayé dans la fiche client, tout tableau vers Excel (Ctrl+E), sauvegarde automatique sur Google Drive, page Articles, devis et bons de commande, livraisons partielles, plusieurs commandes dans un BL, suivi fournisseurs, codes-barres, transferts entre dépôts, synchronisation toutes les 15 secondes. <a href="#digiclient">Tout DigiClient</a> · <a href="#digistock">Tout DigiStock</a> · <a href="#astuces">Toutes les astuces</a></p>
+      <details class="plus">
+        <summary>Voir toutes les nouveautés récentes</summary>
+        <div class="news news-l">
+        <a class="nw" href="#astuces" data-astuce="as-langue"><svg><use href="#i-list"/></svg><h3>Français, anglais, arabe</h3><p>Une langue par ordinateur, et une autre pour les documents imprimés si vous voulez.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-fiche-fournisseur"><svg><use href="#i-users"/></svg><h3>Fiche fournisseur allégée</h3><p>Ce que vous devez en une ligne, puis le relevé de compte ou les articles achetés.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-demonstration"><svg><use href="#i-bulb"/></svg><h3>Essayer et apprendre</h3><p>« Essayer avec des données d'exemple », sans licence : six visites guidées montrent où cliquer, ou explorez librement. Tout s'efface à la fermeture.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-reprise-donnees"><svg><use href="#i-import"/></svg><h3>Reprendre vos données</h3><p>Donnez votre fichier Excel ou l'export de votre ancien logiciel, tel quel. DigiGestion propose les colonnes, vous vérifiez, vous importez.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-nouvelle-annee"><svg><use href="#i-refresh"/></svg><h3>Passage à 2027</h3><p>Chaque fiche repart d'une ligne de report et rappelle les impayés et chèques en attente de 2026.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-consultation-telephone"><svg><use href="#i-bulb"/></svg><h3>Vos chiffres sur le téléphone</h3><p>Dans l'application DigiGestion du téléphone : stock qui dort, clients qui ne commandent plus, marges, fiche de chaque client. Lecture seule, consultable PC éteint.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-achat-nouvel-article"><svg><use href="#i-cart"/></svg><h3>Acheter un nouvel article</h3><p>Un article jamais acheté ? Une seule fenêtre : fiche complète, activité, prix et quantité par dépôt. Créé partout, acheté, prêt à livrer.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-entree-cheque"><svg><use href="#i-bolt"/></svg><h3>Chèque retrouvé avec Entrée</h3><p>Le numéro d'un chèque déjà saisi, puis Entrée : montant, mode et échéance se remplissent tout seuls.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-annuler-bl"><svg><use href="#i-ban"/></svg><h3>Annuler un BL</h3><p>Le client se désiste ? Le BL garde son numéro, ne compte plus, la marchandise revient en stock.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-informations"><svg><use href="#i-bulb"/></svg><h3>Onglet Informations</h3><p>Clients à relancer, clients à risque, stock qui dort, marge par article, comparaison avec l'an dernier.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-mode-comptable"><svg><use href="#i-lock"/></svg><h3>Mode comptable</h3><p>Numéros de factures donnés par DigiGestion, sans trou ni doublon. Un BL s'annule, il ne se supprime plus.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-menus-onglets"><svg><use href="#i-list"/></svg><h3>Menus rangés par thème</h3><p>Fichier et Outils s'ouvrent dans une fenêtre à onglets : Sauvegarde, Importer, Exporter… chaque bouton dit ce qu'il fait.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-guide"><svg><use href="#i-bulb"/></svg><h3>Guide complet (F1)</h3><p>Aide › « Guide de DigiGestion » : chaque écran, chaque bouton et « Comment faire… », avec une recherche.</p></a>
+        <a class="nw" href="#astuces" data-astuce="as-maj"><svg><use href="#i-refresh"/></svg><h3>Mises à jour automatiques</h3><p>La nouvelle version se télécharge seule et s'installe maintenant ou à la fermeture. Vos données ne bougent pas.</p></a>
+        </div>
+      <p class="news-also">Toujours inclus : ICE et IF sur les fiches clients et fournisseurs, total impayé dans la fiche client, tout tableau vers Excel (Ctrl+E), sauvegarde automatique sur Google Drive, page Articles, devis et bons de commande, livraisons partielles, plusieurs commandes dans un BL, suivi fournisseurs, codes-barres, transferts entre dépôts, synchronisation toutes les 15 secondes. <a href="#digiclient">Tout DigiClient</a> · <a href="#digistock">Tout DigiStock</a> · <a href="#astuces">Toutes les astuces</a></p>
+      </details>
     </div>
   </section>
 
@@ -1309,8 +1358,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
     <h1>Chaque dirham suivi, de la livraison à l'encaissement.</h1>
     <p class="lead">Onze pages (Accueil, Clients, Fiche client, Opérations, Devis et commandes, Échéancier, Chiffre d'affaires, Statistiques, Informations, Articles, Tarifs), le scan des chèques par téléphone et tous les outils pour tenir les comptes de vos clients sans erreur.</p>
   </div>
+  <nav class="saut" aria-label="Sur cette page"><div class="wrap"><a href="#dc-accueil">Accueil</a><a href="#dc-fiche-client">Fiche client</a><a href="#dc-bon-de-livraison-multi-articles">Bon de livraison multi-articles</a><a href="#dc-devis-et-commandes">Devis et commandes</a><a href="#dc-bon-de-retour">Bon de retour</a><a href="#dc-paiements">Paiements</a><a href="#dc-echeancier">Échéancier</a><a href="#dc-chiffre-d-affaires-statistiques">Chiffre d'affaires &amp; statistiques</a><a href="#dc-tarifs">Tarifs</a><a href="#dc-page-articles">Page Articles</a><a href="#dc-saisie-rapide">Saisie rapide</a><a href="#dc-bl-annule-en-attente-et-sans-suite">BL annulé, en attente et sans suite</a><a href="#dc-informations">Informations</a><a href="#dc-mode-comptable-et-export-du-mois">Mode comptable et export du mois</a></div></nav>
   <div class="wrap">
-    <div class="feat">
+    <div id="dc-accueil" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Accueil</span>
         <h2>Votre journée en un coup d'œil</h2>
@@ -1326,7 +1376,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="dc_accueil" src="/img/dc_accueil.webp" alt="Tableau de bord DigiClient" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-fiche-client" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Fiche client</span>
         <h2>L'historique complet, avec le solde à chaque ligne</h2>
@@ -1344,7 +1394,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="dc_fiche" src="/img/dc_fiche.webp" alt="Fiche client avec historique coloré" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat">
+    <div id="dc-bon-de-livraison-multi-articles" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Bon de livraison multi-articles</span>
         <h2>Un bon, plusieurs articles, un seul « Enregistrer »</h2>
@@ -1365,9 +1415,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="dlg_bon_livraison" src="/img/dlg_bon_livraison.webp" alt="Saisie d'un bon de livraison multi-articles" loading="lazy" width="1704" height="672"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-devis-et-commandes" class="feat flip">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Devis et commandes</span>
+        <span class="eyebrow">Devis et commandes</span>
         <h2>Du devis au bon de livraison, sans ressaisie</h2>
         <p>Préparez un devis ou un bon de commande : client, articles, prix spéciaux proposés tout seuls, date de validité ou de livraison prévue. Rien ne bouge dans le solde ni dans le stock tant que la marchandise n'est pas partie.</p>
         <ul class="checks">
@@ -1385,9 +1435,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
     </div>
 
-    <div class="feat" style="margin-top:40px">
+    <div id="dc-bon-de-retour" class="feat" style="margin-top:40px">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Bon de retour</span>
+        <span class="eyebrow">Bon de retour</span>
         <h2>Le client rend de la marchandise</h2>
         <p>Plusieurs articles d'un coup, comme un BL. Le solde du client baisse et la marchandise revient dans le dépôt choisi (« Retour vers »). Numéro proposé R-2026-0001, impression « Bon de retour ».</p>
       </div>
@@ -1395,7 +1445,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
     </div>
 
 
-    <div class="feat flip">
+    <div id="dc-paiements" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Paiements</span>
         <h2>Chèques, effets, espèces : tout est tracé</h2>
@@ -1419,7 +1469,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="dlg_reglements" src="/img/dlg_reglements.webp" alt="Saisie de plusieurs paiements en une fois" loading="lazy" width="1500" height="672"></div>
     </div>
 
-    <div class="feat">
+    <div id="dc-echeancier" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Échéancier</span>
         <h2>Tous les chèques à venir, triés par date</h2>
@@ -1435,7 +1485,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="dc_echeancier" src="/img/dc_echeancier.webp" alt="Échéancier des chèques et effets" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-chiffre-d-affaires-statistiques" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Chiffre d'affaires &amp; statistiques</span>
         <h2>Qui achète, qui paie, et en combien de temps</h2>
@@ -1454,7 +1504,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
     </div>
 
-    <div class="feat" style="margin-top:40px">
+    <div id="dc-tarifs" class="feat" style="margin-top:40px">
       <div class="txt rv">
         <span class="eyebrow">Tarifs</span>
         <h2>Prix de base et prix spécial par client</h2>
@@ -1468,9 +1518,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="dc_tarifs" src="/img/dc_tarifs.webp" alt="Grille de tarifs par client" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-page-articles" class="feat flip">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Page Articles</span>
+        <span class="eyebrow">Page Articles</span>
         <h2>Tous vos articles au même endroit</h2>
         <p>Une ligne par article : catégorie, unité, stock total et stock de chaque dépôt, prix de base, nombre de prix spéciaux, seuil, prix de revient, code-barres. La même page existe dans DigiClient et dans DigiStock.</p>
         <ul class="checks">
@@ -1487,7 +1537,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
     </div>
 
-    <div class="feat">
+    <div id="dc-saisie-rapide" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Saisie rapide</span>
         <h2>La page Opérations pour les journées chargées</h2>
@@ -1496,9 +1546,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="dc_operation" src="/img/dc_operation.webp" alt="Onglet Opération : saisie du jour" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="dc-bl-annule-en-attente-et-sans-suite" class="feat flip">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · BL annulé, en attente et sans suite</span>
+        <span class="eyebrow">BL annulé, en attente et sans suite</span>
         <h2>Le client se désiste ? Rien ne se perd, rien ne se compte en trop.</h2>
         <p>Fiche client › « Bon de livraison ▾ » › « Annuler ce BL », avec un motif si vous voulez. Les devis et commandes oubliés, eux, ne disparaissent plus : ils sont tous réunis dans une seule fenêtre.</p>
         <ul class="checks">
@@ -1513,9 +1563,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="dlg_en_attente" src="/img/dlg_en_attente.webp" alt="Fenêtre « En attente et sans suite » : devis et commandes en attente depuis X jours" loading="lazy" width="1380" height="744"></div>
     </div>
 
-    <div class="feat">
+    <div id="dc-informations" class="feat">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Informations</span>
+        <span class="eyebrow">Informations</span>
         <h2>Ce que vos chiffres ne vous disent pas tout seuls</h2>
         <p>Des indicateurs simples, lisibles d'un coup d'œil, qui ne sont pas déjà sur l'accueil. Trois onglets : Clients, Articles et stock, Tendances.</p>
         <ul class="checks">
@@ -1534,9 +1584,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" id="infoShot" data-shot="dc_informations" src="/img/dc_informations.webp" alt="Onglet Informations : clients qui ne commandent plus, clients à risque, concentration du chiffre d'affaires" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip" id="comptable">
+    <div id="dc-mode-comptable-et-export-du-mois" class="feat flip" id="comptable">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Mode comptable et export du mois</span>
+        <span class="eyebrow">Mode comptable et export du mois</span>
         <h2>Vos chiffres du mois, prêts pour votre comptable</h2>
         <p>Outils › « Export comptable du mois… » : un fichier Excel au <b>plan comptable marocain</b>, une ligne par écriture. Le même format pour tous les comptables : il le lit tel quel ou l'importe dans son logiciel (Sage ou un autre). Le mode comptable, lui, garantit une suite de factures propre.</p>
         <ul class="checks">
@@ -1560,7 +1610,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
   <section class="sec">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Documents</span>
         <h2>Des documents qui ont de l'allure</h2>
         <p class="lead">Bon de livraison, facture, devis, bon de commande et bon de retour : bandeau de couleur, votre logo, cadre client, totaux HT / TVA / TTC au centime près, montant en toutes lettres, cases de signature, pied de page avec RC, IF, ICE. Aperçu avec zoom, PDF ou impression.</p>
         <ul class="chips">
@@ -1580,7 +1629,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
   <section class="sec" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Outils inclus</span>
         <h2>Les petits outils qui évitent les grosses erreurs</h2>
       </div>
       <div class="grid-tools">
@@ -1612,8 +1660,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
     <h1>Votre stock, dépôt par dépôt, à l'unité près.</h1>
     <p class="lead">Neuf pages (Stock, Articles, Mouvements, Transferts, Historique article, Réapprovisionnement, Inventaire, Comptage, Fournisseurs) pour savoir ce que vous avez, où il se trouve, et combien il vaut.</p>
   </div>
+  <nav class="saut" aria-label="Sur cette page"><div class="wrap"><a href="#ds-stock">Stock</a><a href="#ds-mouvements">Mouvements</a><a href="#ds-reapprovisionnement">Réapprovisionnement</a><a href="#ds-inventaire-valorise">Inventaire valorisé</a><a href="#ds-fournisseurs">Fournisseurs</a><a href="#ds-transferts">Transferts</a><a href="#ds-historique-article">Historique article</a><a href="#ds-codes-barres">Codes-barres</a><a href="#ds-comptage-pertes">Comptage &amp; pertes</a></div></nav>
   <div class="wrap">
-    <div class="feat">
+    <div id="ds-stock" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Stock</span>
         <h2>Quantité actuelle de chaque article, dans chaque dépôt</h2>
@@ -1627,7 +1676,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_stock" src="/img/ds_stock.webp" alt="Stock par article et par dépôt" loading="lazy" width="1800" height="1075"></div>
     </div>
-    <div class="feat flip">
+    <div id="ds-mouvements" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Mouvements</span>
         <h2>Entrées, sorties, casse : chaque mètre a une trace</h2>
@@ -1640,7 +1689,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_mouvements" src="/img/ds_mouvements.webp" alt="Historique des mouvements de stock" loading="lazy" width="1800" height="1075"></div>
     </div>
-    <div class="feat">
+    <div id="ds-reapprovisionnement" class="feat">
       <div class="txt rv">
         <span class="eyebrow">Réapprovisionnement</span>
         <h2>La liste de commande se fait toute seule</h2>
@@ -1648,7 +1697,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_reappro" src="/img/ds_reappro.webp" alt="Articles à réapprovisionner" loading="lazy" width="1800" height="1075"></div>
     </div>
-    <div class="feat flip">
+    <div id="ds-inventaire-valorise" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Inventaire valorisé</span>
         <h2>La valeur de votre stock, pour vous et votre comptable</h2>
@@ -1662,9 +1711,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_inventaire" src="/img/ds_inventaire.webp" alt="Inventaire valorisé" loading="lazy" width="1800" height="1075"></div>
     </div>
-    <div class="feat">
+    <div id="ds-fournisseurs" class="feat">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Fournisseurs</span>
+        <span class="eyebrow">Fournisseurs</span>
         <h2>Tout le suivi côté achat</h2>
         <p>Pour la période choisie : ce que vous avez acheté à chaque fournisseur, ce que vous avez réglé, ce que vous lui devez encore et les chèques pas encore débités.</p>
         <ul class="checks">
@@ -1681,18 +1730,18 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
     </div>
 
-    <div class="feat flip" style="margin-top:40px">
+    <div id="ds-transferts" class="feat flip" style="margin-top:40px">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Transferts</span>
+        <span class="eyebrow">Transferts</span>
         <h2>D'un dépôt à l'autre en une saisie</h2>
         <p>Sortie du dépôt de départ et entrée dans celui d'arrivée en même temps, avec un numéro T-… Supprimer le transfert remet tout comme avant.</p>
       </div>
       <div class="win rv"><img class="shot zoomable" data-shot="ds_transferts" src="/img/ds_transferts.webp" alt="Transferts entre dépôts" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat">
+    <div id="ds-historique-article" class="feat">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Historique article</span>
+        <span class="eyebrow">Historique article</span>
         <h2>La vie d'un article, du premier achat à la dernière vente</h2>
         <p>Stock au début, entrées, sorties, différence, stock à la fin, et le détail ligne par ligne : achats, livraisons, retours, transferts, casse, comptages.</p>
         <ul class="checks">
@@ -1703,9 +1752,9 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       <div class="win rv"><img class="shot zoomable" data-shot="ds_historique" src="/img/ds_historique.webp" alt="Historique d'un article et prix moyen d'achat" loading="lazy" width="1800" height="1075"></div>
     </div>
 
-    <div class="feat flip">
+    <div id="ds-codes-barres" class="feat flip">
       <div class="txt rv">
-        <span class="eyebrow">Nouveau · Codes-barres</span>
+        <span class="eyebrow">Codes-barres</span>
         <h2>Douchette et étiquettes</h2>
         <p>Scannez le code du fournisseur (EAN-13, EAN-8, UPC…) ou créez le vôtre en un clic. La douchette marche dans le BL, le bon de retour, le devis, les mouvements, les achats, les transferts et la recherche.</p>
         <ul class="checks">
@@ -1718,7 +1767,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
         <div class="paper"><img class="zoomable" src="/img/doc_etiquettes.webp" alt="Planche d'étiquettes code-barres" loading="lazy" width="910" height="528"></div>
       </div>
     </div>
-    <div class="feat flip">
+    <div id="ds-comptage-pertes" class="feat flip">
       <div class="txt rv">
         <span class="eyebrow">Comptage &amp; pertes</span>
         <h2>Le stock réel face au stock théorique</h2>
@@ -1745,7 +1794,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
   <div class="scan-hero">
     <div class="wrap">
       <div class="scan-intro">
-        <span class="eyebrow">Nouveau · Scan par téléphone</span>
         <h1>Un chèque photographié, <span class="hl">un paiement enregistré.</span></h1>
         <p class="lead">Votre téléphone sert de scanner. Le chèque, l'effet ou le bon de livraison arrive tout seul dans DigiClient : l'image à gauche, les champs déjà remplis à droite. Vous vérifiez, vous cliquez « Valider ». Rien n'est enregistré sans ce clic.</p>
         <div class="seg scan-doc" role="group" aria-label="Document à scanner">
@@ -1854,7 +1902,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 <!-- =============================== MULTI-POSTES =============================== -->
 <section class="page" id="p-multiposte" data-page="multiposte">
   <div class="wrap page-hero">
-    <span class="eyebrow">Réseau, comptes &amp; sauvegardes</span>
     <h1>Plusieurs postes, un seul jeu de données. Chez vous.</h1>
     <p class="lead">Le poste principal héberge les données sur votre réseau local. Les autres postes s'y connectent et se synchronisent toutes les 15 secondes. Pas d'abonnement cloud, pas de serveur à louer.</p>
   </div>
@@ -1980,7 +2027,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 <!-- =============================== GUIDE DES IMPORTS =============================== -->
 <section class="page" id="p-guide" data-page="guide">
   <div class="wrap page-hero">
-    <span class="eyebrow">Guide des imports</span>
     <h1>Vos fichiers Excel dans DigiGestion, sans ligne refusée.</h1>
     <p class="lead">Les 5 fichiers que DigiGestion sait importer, avec le nom exact de chaque colonne, ce qu'il faut écrire dedans et ce qui fait refuser une ligne. Vous pouvez aussi vérifier votre fichier ici avant de l'importer. Les modèles sont aussi dans le logiciel : bouton « Télécharger un modèle… » dans chaque écran d'import, avec une feuille « Mode d'emploi ».</p>
   </div>
@@ -2280,7 +2326,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 <section class="page" id="p-astuces" data-page="astuces">
   <div class="as-hero">
     <div class="wrap">
-      <span class="eyebrow">Astuces</span>
       <h1>Comment je fais pour… ?</h1>
       <p class="lead">Tapez ce que vous voulez faire. La réponse arrive tout de suite, en 3 étapes.</p>
       <div class="as-find">
@@ -2299,13 +2344,10 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
   </div>
 
   <div class="wrap as-wrap">
-    <div class="as-progress" aria-live="polite">
-      <div><b id="asCount">0</b> / <span id="asTotal">20</span> astuces découvertes</div>
-      <div class="as-bar"><i id="asBar"></i></div>
-      <span class="as-badge" id="asBadge" hidden>Expert DigiGestion</span>
-    </div>
-    <p class="as-hint">Cliquez sur une carte pour la retourner.<span class="as-swipe"> Faites glisser pour voir les autres.</span></p>
-    <div class="flips" id="asCards"></div>
+    <section class="qr-sec" id="asRep">
+      <h2>Toutes les réponses</h2>
+      <!--TOUTES_LES_REPONSES-->
+    </section>
 
     <div class="sim rv" id="simBC">
       <div class="sim-head"><h3>Mini-jeu : livrez cette commande en plusieurs fois</h3><span class="badge">Même logique que le logiciel</span></div>
@@ -2335,10 +2377,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
       </div>
     </div>
 
-    <section class="qr-sec">
-      <h2>Toutes les réponses</h2>
-      <!--TOUTES_LES_REPONSES-->
-    </section>
 
     <div class="as-more">
       <div>
@@ -2360,7 +2398,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 <!-- =============================== SIMULATEURS =============================== -->
 <section class="page" id="p-simulateurs" data-page="simulateurs">
   <div class="wrap page-hero">
-    <span class="eyebrow">Simulateurs</span>
     <h1>Essayez la logique de DigiGestion, ici, maintenant.</h1>
     <p class="lead">Ces simulateurs reprennent les règles de calcul du logiciel : prix suggérés, remises, TVA sur prix TTC, montant en lettres, solde et instance, débit du stock. Les données sont fictives.</p>
   </div>
@@ -2451,7 +2488,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 <!-- =============================== CAPTURES =============================== -->
 <section class="page" id="p-captures" data-page="captures">
   <div class="wrap page-hero">
-    <span class="eyebrow">Captures d'écran</span>
     <h1>Tous les écrans, sans retouche.</h1>
     <p class="lead">Captures réelles de DigiGestion avec une entreprise de démonstration (Atlas Distribution, noms et chiffres fictifs). Cliquez pour agrandir, flèches du clavier pour naviguer.</p>
   </div>
@@ -2474,7 +2510,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 <!-- =============================== TARIFS =============================== -->
 <section class="page" id="p-tarifs" data-page="tarifs">
   <div class="wrap page-hero">
-    <span class="eyebrow">Licences</span>
     <h1>Une licence, les deux modules, toutes les fonctions.</h1>
     <p class="lead">Pas de version « limitée » : chaque licence débloque DigiClient et DigiStock en entier. Choisissez simplement la durée.</p>
   </div>
@@ -2526,8 +2561,8 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
     </div>
   </div>
   <section class="sec">
-    <div class="wrap">
-      <div class="sec-head rv"><span class="eyebrow">Questions fréquentes</span><h2>Ce qu'on nous demande souvent</h2></div>
+    <div class="wrap cote">
+      <div class="sec-head"><h2>Ce qu'on nous demande souvent</h2></div>
       <div class="faq">
         <details><summary>Faut-il une connexion internet ?</summary><p>Non pour le travail de tous les jours : DigiGestion fonctionne sur votre ordinateur et votre réseau local, et la licence se vérifie sans internet. Internet sert seulement au scan par téléphone, aux mises à jour automatiques, à la copie sur Google Drive et au VPN entre deux agences. Sans internet, tout le reste marche comme avant.</p></details>
         <details><summary>Puis-je scanner mes chèques avec mon téléphone ?</summary><p>Oui. Le chèque, l'effet ou le bon de livraison photographié arrive dans DigiClient déjà rempli : montant, numéro, échéance, client. Vous vérifiez, puis vous cliquez « Valider » : rien n'est enregistré sans ce clic. Le scan a besoin d'internet. <a href="#scan">Voir comment ça marche</a>.</p></details>
@@ -2548,7 +2583,6 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 <!-- =============================== CONTACT =============================== -->
 <section class="page" id="p-contact" data-page="contact">
   <div class="wrap page-hero">
-    <span class="eyebrow">Contact &amp; assistance</span>
     <h1>Une question ? Un essai ? Écrivez-nous.</h1>
     <p class="lead">Réponse rapide par WhatsApp ou par e-mail. Pour activer votre licence, joignez simplement le code machine affiché par DigiGestion.</p>
   </div>
@@ -2630,7 +2664,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
     </div>
     <div><h5>Le logiciel</h5><a href="#digiclient">DigiClient</a><a href="#digistock">DigiStock</a><a href="#scan">Scan par téléphone</a><a href="#multiposte">Réseau &amp; sécurité</a><a href="#captures">Captures</a></div>
     <div><h5>Essayer</h5><a href="#simulateurs">Simulateurs</a><a href="#astuces">Astuces</a><a href="#guide">Guide des imports</a><a href="#tarifs">Licences</a><a class="dl-link" href="https://digiclientstock.com/telechargement/Installer_Digi.exe" target="_blank" rel="noopener">Télécharger pour Windows</a></div>
-    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;word-break:break-all">digiclientstock@gmail.com</span><a href="#contact">Écrire un message</a></div>
+    <div><h5>Contact</h5><span class="mono" style="display:block;padding:3px 0">06 78 65 13 59</span><span style="display:block;padding:3px 0;font-size:13.5px;letter-spacing:-.01em">digiclientstock@gmail.com</span><a href="#contact">Écrire un message</a></div>
     <div class="legal"><span>© <span id="yr">2026</span> DigiGestion — DigiClient &amp; DigiStock. Tous droits réservés.</span><span><a href="/" hreflang="fr" lang="fr" data-lang-lien="fr">Français</a> · <a href="/en/" hreflang="en" lang="en" data-lang-lien="en">English</a> · <a href="/darija/" hreflang="ar-MA" lang="ary" data-lang-lien="ary">الدارجة</a></span><span>Captures réalisées avec des données de démonstration fictives.</span></div>
   </div>
 </footer>
@@ -2646,7 +2680,7 @@ table.comp tbody td{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10
 </div>
 <div class="toast" id="toast" role="status"></div>
 <!-- =============================== ASSISTANT =============================== -->
-<button class="ai-fab" id="aiFab" type="button" aria-label="Une question sur DigiGestion ?" aria-controls="aiPanel" aria-expanded="false"><span class="ai-dot"></span><svg><use href="#i-bolt"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
+<button class="ai-fab" id="aiFab" type="button" aria-label="Une question sur DigiGestion ?" aria-controls="aiPanel" aria-expanded="false"><svg><use href="#i-bubble"/></svg><span class="ai-fab-t">Une question sur DigiGestion ?</span></button>
 <section class="ai-panel" id="aiPanel" role="dialog" aria-label="Assistant DigiGestion" hidden>
   <header class="ai-head">
     <span class="mark" aria-hidden="true">D</span>
@@ -3951,10 +3985,7 @@ var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySel
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 var KB = window.DIGI_KB || [];
 var byId = {}; KB.forEach(function(x){ byId[x.id]=x; });
-var ORDER=["as-consultation-telephone","as-menus-onglets","as-guide","as-export-comptable","as-mode-comptable","as-compta-bl-bloque","as-numero-facture","as-ice","as-compta-logiciel","as-compta-achats","as-compta-comptes","as-compta-lire","as-scan","as-annuler-bl","as-representer","as-maj","as-informations","as-cloture","as-en-attente","as-masquer","as-excel","as-partiel","as-regrouper","as-drive","as-articles","as-devis","as-encaisser","as-impaye","as-paiements","as-retour","as-transfert","as-douchette","as-etiquettes","as-note","as-annee","as-comptes","as-horsligne","as-four","as-reglement-four","as-numero","as-design"];
-var CARDS = KB.filter(function(x){ return x.q; }).sort(function(a,b){ var i=ORDER.indexOf(a.id), j=ORDER.indexOf(b.id); return (i<0?99:i)-(j<0?99:j); });
 var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-var CAT_COL = {"Commandes & livraisons":"c1","Paiements & chèques":"c2","Clients & soldes":"c3","Stock & articles":"c4","Fournisseurs":"c5","Réseau & comptes":"c6","Sauvegardes":"c7","Confort & affichage":"c8","Comptabilité":"c9"};
 function shot(name){ var dark=document.querySelector('[data-shot-theme="dark"][aria-pressed="true"]'); return "/img/"+name+(dark && name.indexOf("doc_")!==0 ? "_dark":"")+".webp"; }
 function zoom(name, title){ var img=document.createElement("img"); img.className="zoomable"; img.src=shot(name); img.alt=title||""; img.style.display="none"; var host=$(".page"); host.appendChild(img); img.click(); setTimeout(function(){ img.remove(); },50); }
 
@@ -3977,34 +4008,7 @@ function search(text){
 }
 window.digiSearch=search;
 
-/* ================= Cartes à retourner ================= */
-var seen={}; try{ seen=JSON.parse(localStorage.getItem("digi-astuces")||"{}")||{}; }catch(e){ seen={}; }
-function saveSeen(){ try{ localStorage.setItem("digi-astuces", JSON.stringify(seen)); }catch(e){} }
-function progress(){
-  var n=CARDS.filter(function(x){ return seen[x.id]; }).length;
-  $("#asCount").textContent=n; $("#asTotal").textContent=CARDS.length; $("#asBar").style.width=(n/CARDS.length*100)+"%";
-  var b=$("#asBadge"); var was=!b.hidden; b.hidden = n<CARDS.length; if(!b.hidden && !was && n===CARDS.length && !reduce){ b.classList.add("pop"); }
-}
-var cards=$("#asCards");
-if(cards){
-  CARDS.forEach(function(x){
-    var c=document.createElement("div"); c.className="flip "+(CAT_COL[x.cat]||"c1"); c.id="card-"+x.id; c.dataset.id=x.id;
-    c.innerHTML='<button type="button" class="flip-in" aria-expanded="false">'+
-      '<span class="flip-f"><span class="flip-ic"><svg><use href="#'+x.ic+'"/></svg></span><span class="flip-q">'+esc(x.q)+'</span><span class="flip-cat">'+esc(x.cat)+'</span><span class="flip-seen" aria-hidden="true"><svg><use href="#i-check"/></svg></span></span>'+
-      '<span class="flip-b"><span class="flip-bq">'+esc(x.q)+'</span><ol>'+x.b.map(function(s){ return '<li>'+esc(s)+'</li>'; }).join("")+'</ol></span>'+
-      '</button><div class="flip-acts">'+(x.img?'<button type="button" class="flip-a" data-zoom="'+x.img+'">Voir l\'écran</button>':'')+'<button type="button" class="flip-a" data-more="'+x.id+'">Plus de détails</button></div>';
-    cards.appendChild(c);
-  });
-  cards.addEventListener("click", function(e){
-    var z=e.target.closest("[data-zoom]"); if(z){ zoom(z.dataset.zoom, byId[z.closest(".flip").dataset.id].t); return; }
-    var m=e.target.closest("[data-more]"); if(m){ openFiche(m.dataset.more); return; }
-    var b=e.target.closest(".flip-in"); if(!b) return;
-    var c=b.parentNode, on=c.classList.toggle("on"); b.setAttribute("aria-expanded", on?"true":"false");
-    if(on && !seen[c.dataset.id]){ seen[c.dataset.id]=1; saveSeen(); c.classList.add("seen"); progress(); }
-  });
-  CARDS.forEach(function(x){ if(seen[x.id]){ var c=$("#card-"+x.id); if(c) c.classList.add("seen"); } });
-  progress();
-}
+var cards=$("#asRep");   // présent seulement sur la page Aide
 
 /* ================= Fiche complète (fenêtre) ================= */
 var modal=$("#asModal"), lastFocus=null;
@@ -4050,15 +4054,11 @@ if(q){
 
 /* ================= Liens « astuce » depuis tout le site ================= */
 function openAstuce(id){
-  var card=document.getElementById("card-"+id);
-  var go=function(){
-    if(card){ card.scrollIntoView({behavior: reduce?"auto":"smooth", block:"center"}); setTimeout(function(){ if(!card.classList.contains("on")) $(".flip-in",card).click(); card.classList.add("flash"); setTimeout(function(){ card.classList.remove("flash"); },1600); }, reduce?0:450); }
-    else openFiche(id);
-  };
-  if(cards) go(); else location.href=window.DIGI_BASE+"astuces/#"+id;
+  if(!cards) location.href=window.DIGI_BASE+"astuces/#"+id;
+  else if(location.hash==="#"+id) viser(); else location.hash=id;
 }
 /* Une adresse /astuces/#as-… ouvre la réponse complète, écrite dans la page. */
-function viser(){ var d=document.getElementById(location.hash.slice(1)); if(d&&d.tagName==="DETAILS"){ d.open=true; d.scrollIntoView({block:"start",behavior:"instant"}); } else if(byId[location.hash.slice(1)]) openFiche(location.hash.slice(1)); }
+function viser(){ var d=document.getElementById(location.hash.slice(1)); if(d&&d.tagName==="DETAILS"){ d.closest(".qr").open=true; d.open=true; d.scrollIntoView({block:"start",behavior:"instant"}); } else if(byId[location.hash.slice(1)]) openFiche(location.hash.slice(1)); }
 if(cards){ if(document.readyState==="complete") viser(); else addEventListener("load",viser); addEventListener("hashchange",viser); }
 window.digiOpenAstuce=openAstuce;
 document.addEventListener("click", function(e){
@@ -4280,19 +4280,21 @@ function observeReveal(){
   });
 }
 
-/* ------------------------------ Compteurs ------------------------------ */
-var counted=false;
-function runCounters(){
-  if(counted||reduce) return; counted=true;
-  $$(".count").forEach(function(el){
-    var to=+el.getAttribute("data-to"), t0=null, d=1400;
-    function step(ts){ if(!t0) t0=ts; var p=Math.min(1,(ts-t0)/d), v=Math.round(to*(1-Math.pow(1-p,3)));
-      el.textContent = el.getAttribute("data-sep") ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g," ") : v;
-      if(p<1) requestAnimationFrame(step); }
-    requestAnimationFrame(step);
-  });
-}
-if("IntersectionObserver" in window && $(".stats")){ var co=new IntersectionObserver(function(e){ if(e[0].isIntersecting){ runCounters(); co.disconnect(); } }); co.observe($(".stats")); }
+/* ------- Téléphone : captures à faire glisser, ouvertes après le menu du logiciel ------- */
+if(matchMedia("(max-width:760px)").matches) $$(".feat .win, #tourWin, .langues-vues .win:first-child").forEach(function(w){
+  if(!$("img",w)) return;
+  w.classList.add("glisse"); w.tabIndex=0;
+  if(/_/.test($("img",w).getAttribute("src")) && !/dlg_|doc_|\/ar_/.test($("img",w).src)) w.scrollLeft=130;
+});
+/* … et les longues listes montrent d'abord l'essentiel. */
+if(matchMedia("(max-width:760px)").matches) $$(".feat .checks").forEach(function(l){
+  var reste=$$("li",l).slice(3); if(reste.length<2) return;
+  reste.forEach(function(x){ x.hidden=true; });
+  var b=document.createElement("button"); b.type="button"; b.className="voir-plus"; b.textContent="Voir tous les détails";
+  b.addEventListener("click", function(){ reste.forEach(function(x){ x.hidden=false; }); b.remove(); });
+  l.after(b);
+});
+
 
 /* --------------------- Héros : vidéo de présentation --------------------- */
 (function(){

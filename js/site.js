@@ -1,4 +1,4 @@
-/* Fabriqué par outils/generer_site.py, ne pas modifier. 10fc9a11fc8a */
+/* Fabriqué par outils/generer_site.py, ne pas modifier. 8a2b6c840f06 */
 (function(){
 "use strict";
 document.documentElement.classList.add("js");
@@ -71,19 +71,21 @@ function observeReveal(){
   });
 }
 
-/* ------------------------------ Compteurs ------------------------------ */
-var counted=false;
-function runCounters(){
-  if(counted||reduce) return; counted=true;
-  $$(".count").forEach(function(el){
-    var to=+el.getAttribute("data-to"), t0=null, d=1400;
-    function step(ts){ if(!t0) t0=ts; var p=Math.min(1,(ts-t0)/d), v=Math.round(to*(1-Math.pow(1-p,3)));
-      el.textContent = el.getAttribute("data-sep") ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g," ") : v;
-      if(p<1) requestAnimationFrame(step); }
-    requestAnimationFrame(step);
-  });
-}
-if("IntersectionObserver" in window && $(".stats")){ var co=new IntersectionObserver(function(e){ if(e[0].isIntersecting){ runCounters(); co.disconnect(); } }); co.observe($(".stats")); }
+/* ------- Téléphone : captures à faire glisser, ouvertes après le menu du logiciel ------- */
+if(matchMedia("(max-width:760px)").matches) $$(".feat .win, #tourWin, .langues-vues .win:first-child").forEach(function(w){
+  if(!$("img",w)) return;
+  w.classList.add("glisse"); w.tabIndex=0;
+  if(/_/.test($("img",w).getAttribute("src")) && !/dlg_|doc_|\/ar_/.test($("img",w).src)) w.scrollLeft=130;
+});
+/* … et les longues listes montrent d'abord l'essentiel. */
+if(matchMedia("(max-width:760px)").matches) $$(".feat .checks").forEach(function(l){
+  var reste=$$("li",l).slice(3); if(reste.length<2) return;
+  reste.forEach(function(x){ x.hidden=true; });
+  var b=document.createElement("button"); b.type="button"; b.className="voir-plus"; b.textContent="Voir tous les détails";
+  b.addEventListener("click", function(){ reste.forEach(function(x){ x.hidden=false; }); b.remove(); });
+  l.after(b);
+});
+
 
 /* --------------------- Héros : vidéo de présentation --------------------- */
 (function(){
