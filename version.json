@@ -1,7 +1,8 @@
 {
-  "version": "1.33.0",
-  "message": "Nouveau : DigiGestion en français, en anglais ou en arabe (Outils › Paramètres › Affichage). Chaque ligne d'un bon suit l'unité de son article.",
+  "version": "1.34.0",
+  "message": "Nouveau : sécurité renforcée. Sauvegarder ailleurs, restaurer et tout exporter sont réservés à l'administrateur. Mot de passe oublié : sur le poste principal seulement.",
   "lien": "https://digiclientstock.com",
   "installateur": "https://digiclientstock.com/telechargement/Installer_Digi.exe",
-  "sha256": "bee18de7814a8808729fc82eab7565ee00af7ebdf21dcf5a5687cf340d963693"
+  "sha256": "ceca197cb9e20b29aff4eb1c4ef52095c8f70d45f4dd8a24e4c6e34caea005cb",
+  "signature": "E5z3NErAS9P0Bg5IS7iMOii9iqEyHpLjRsDB1YhFks/TKC3iEDsJm57EP/mKTSVhTq+W9InR5Fl9guQO5tOGDg=="
 }
