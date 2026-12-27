@@ -6,6 +6,7 @@
 - Un script ne tourne que si ses éléments sont sur la page : tester leur présence avant de s'en servir.
 - Un texte français changé doit aussi changer de clé dans `langue/en.json` et `langue/ary.json`, sinon il reste en français dans les deux autres langues.
 - Nouvelle version du logiciel : bloc « GUIDE DE DIGIGESTION », fiches `DIGI_KB`, section `#nouveautes`, réponse « quoi de neuf » et `softwareVersion` se changent dans `_source/site.html`. Prix changés : aussi `_source/pages.json`, `_source/presentation.txt` et les messages WhatsApp.
+- `google4dbb73af6ce596b7.html` prouve à Google que le site est à Ali (Search Console) : ne pas le supprimer.
 - Chemins absolus (`/img/…`, `/video/…`, `/langue/…`).
 - Écrire « DigiGestion », jamais « Digi » seul (sauf « Digi Scan » et les vrais chemins de fichiers).
 - `version.json` et `telechargement/` servent aux mises à jour des clients : n'y toucher que pour publier une version.
